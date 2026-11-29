@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-11-08T03:11:48.507Z",
-  "totalIssues": 45,
-  "totalOrgs": 19,
-  "totalLabels": 57,
+  "generatedAt": "2026-11-29T11:46:51.564Z",
+  "totalIssues": 134,
+  "totalOrgs": 60,
+  "totalLabels": 196,
   "topOrganizations": [
-    "AFLplusplus",
-    "AnkiDroid",
-    "ArduPilot",
+    "Oppia Foundation",
+    "FreeCAD",
+    "Meshery",
+    "omegaUp",
     "Boa",
-    "C2SI",
-    "cBioPortal for Cancer Genomics",
-    "checkstyle",
-    "CircuitVerse.org",
-    "DBpedia",
-    "OpenAstronomy"
+    "rocket.chat",
+    "TARDIS RT Collaboration",
+    "stdlib",
+    "LLVM Compiler Infrastructure",
+    "ArduPilot"
   ]
 }
