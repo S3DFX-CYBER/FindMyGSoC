@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-11-29T11:46:51.564Z",
+  "generatedAt": "2026-11-30T13:21:23.546Z",
   "totalIssues": 134,
   "totalOrgs": 60,
-  "totalLabels": 196,
+  "totalLabels": 190,
   "topOrganizations": [
-    "Oppia Foundation",
-    "FreeCAD",
-    "Meshery",
-    "omegaUp",
-    "Boa",
-    "rocket.chat",
-    "TARDIS RT Collaboration",
-    "stdlib",
     "LLVM Compiler Infrastructure",
-    "ArduPilot"
+    "Oppia Foundation",
+    "Submitty",
+    "FLARE",
+    "AFLplusplus",
+    "FOSSology",
+    "Meshery",
+    "FreeCAD",
+    "omegaUp",
+    "Boa"
   ]
 }
