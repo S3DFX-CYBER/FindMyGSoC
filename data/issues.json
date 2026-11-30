@@ -1,9 +1,210 @@
 {
-  "updated_at": "2026-11-29T11:46:51.512Z",
+  "updated_at": "2026-11-30T13:21:23.503Z",
   "source_org_count": 183,
   "checked_org_count": 183,
   "total_issues": 134,
   "issues": [
+    {
+      "org": "LLVM Compiler Infrastructure",
+      "github": "llvm/llvm-project",
+      "logo": "https://avatars.githubusercontent.com/llvm",
+      "title": "[Clang][ICE] crashes when enum class is based on a decltype depending on a static class member",
+      "url": "https://github.com/llvm/llvm-project/issues/114124",
+      "repo": "llvm/llvm-project",
+      "labels": [
+        "good first issue",
+        "clang:frontend",
+        "confirmed",
+        "crash",
+        "regression:18",
+        "need-regression-test"
+      ],
+      "comments": 13,
+      "created_at": "2024-10-29T20:25:45Z",
+      "updated_at": "2026-11-30T13:15:49Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "[Feature Request]: Migrate acceptance tests for site-moderator from Puppeteer to Playwright",
+      "url": "https://github.com/oppia/oppia/issues/26838",
+      "repo": "oppia/oppia",
+      "labels": [
+        "good first issue",
+        "enhancement",
+        "Impact: Medium",
+        "Work: Medium"
+      ],
+      "comments": 31,
+      "created_at": "2026-07-19T16:07:46Z",
+      "updated_at": "2026-11-30T13:12:54Z",
+      "language": null
+    },
+    {
+      "org": "LLVM Compiler Infrastructure",
+      "github": "llvm/llvm-project",
+      "logo": "https://avatars.githubusercontent.com/llvm",
+      "title": "Clang frontend C++ crash when using std::numeric_limits without header",
+      "url": "https://github.com/llvm/llvm-project/issues/63497",
+      "repo": "llvm/llvm-project",
+      "labels": [
+        "good first issue",
+        "clang:frontend",
+        "crash-on-invalid",
+        "confirmed",
+        "need-regression-test"
+      ],
+      "comments": 7,
+      "created_at": "2023-06-24T22:43:41Z",
+      "updated_at": "2026-11-30T10:49:28Z",
+      "language": null
+    },
+    {
+      "org": "LLVM Compiler Infrastructure",
+      "github": "llvm/llvm-project",
+      "logo": "https://avatars.githubusercontent.com/llvm",
+      "title": "Clang crash (ICE) on partial specialization with template<int N, int... Args> for template<auto V> since clang 18",
+      "url": "https://github.com/llvm/llvm-project/issues/138657",
+      "repo": "llvm/llvm-project",
+      "labels": [
+        "good first issue",
+        "clang:frontend",
+        "crash-on-invalid",
+        "need-regression-test"
+      ],
+      "comments": 10,
+      "created_at": "2025-05-06T08:53:23Z",
+      "updated_at": "2026-11-30T10:03:54Z",
+      "language": null
+    },
+    {
+      "org": "Submitty",
+      "github": "Submitty/Submitty",
+      "logo": "https://avatars.githubusercontent.com/Submitty",
+      "title": "include name of original author & editor in notification of edited post",
+      "url": "https://github.com/Submitty/Submitty/issues/13365",
+      "repo": "Submitty/Submitty",
+      "labels": [
+        "bug",
+        "good first issue",
+        "Discussion Forum / Live Chat",
+        "Notifications / Email"
+      ],
+      "comments": 5,
+      "created_at": "2026-09-17T14:42:32Z",
+      "updated_at": "2026-11-30T07:02:05Z",
+      "language": null
+    },
+    {
+      "org": "FLARE",
+      "github": "mandiant/capa",
+      "logo": "https://avatars.githubusercontent.com/mandiant",
+      "title": "linter pass that checks nursery rule namespaces against existing directory structure",
+      "url": "https://github.com/mandiant/capa/issues/3112",
+      "repo": "mandiant/capa",
+      "labels": [
+        "enhancement",
+        "good first issue",
+        "help wanted"
+      ],
+      "comments": 6,
+      "created_at": "2026-06-19T10:20:59Z",
+      "updated_at": "2026-11-30T05:40:33Z",
+      "language": null
+    },
+    {
+      "org": "AFLplusplus",
+      "github": "AFLplusplus/AFLplusplus",
+      "logo": "https://avatars.githubusercontent.com/AFLplusplus",
+      "title": "Unify environment variable handling ",
+      "url": "https://github.com/AFLplusplus/AFLplusplus/issues/1564",
+      "repo": "AFLplusplus/AFLplusplus",
+      "labels": [
+        "help wanted",
+        "good first issue"
+      ],
+      "comments": 10,
+      "created_at": "2022-10-21T11:28:23Z",
+      "updated_at": "2026-11-30T05:35:20Z",
+      "language": null
+    },
+    {
+      "org": "FOSSology",
+      "github": "fossology/fossology",
+      "logo": "https://avatars.githubusercontent.com/fossology",
+      "title": "Fix FOSSology agent tests",
+      "url": "https://github.com/fossology/fossology/issues/2084",
+      "repo": "fossology/fossology",
+      "labels": [
+        "bug",
+        "good first issue"
+      ],
+      "comments": 9,
+      "created_at": "2021-08-19T18:18:25Z",
+      "updated_at": "2026-11-30T05:35:17Z",
+      "language": null
+    },
+    {
+      "org": "Meshery",
+      "github": "meshery/meshery",
+      "logo": "https://avatars.githubusercontent.com/meshery",
+      "title": "[Template] Create a Mind Map template",
+      "url": "https://github.com/meshery/meshery/issues/12455",
+      "repo": "meshery/meshery",
+      "labels": [
+        "kind/enhancement",
+        "help wanted",
+        "good first issue",
+        "issue/willfix",
+        "component/extensions",
+        "type/visual-design"
+      ],
+      "comments": 16,
+      "created_at": "2024-10-22T14:51:07Z",
+      "updated_at": "2026-11-30T05:25:41Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "Fix pylint problems",
+      "url": "https://github.com/oppia/oppia/issues/12912",
+      "repo": "oppia/oppia",
+      "labels": [
+        "good first issue",
+        "enhancement",
+        "Impact: Medium",
+        "Work: Low"
+      ],
+      "comments": 214,
+      "created_at": "2021-05-25T13:41:19Z",
+      "updated_at": "2026-11-30T00:46:23Z",
+      "language": null
+    },
+    {
+      "org": "Meshery",
+      "github": "meshery/meshery",
+      "logo": "https://avatars.githubusercontent.com/meshery",
+      "title": "[Catalog] Publish Cloudnative Apps to Catalog",
+      "url": "https://github.com/meshery/meshery/issues/9282",
+      "repo": "meshery/meshery",
+      "labels": [
+        "kind/enhancement",
+        "help wanted",
+        "good first issue",
+        "kind/epic",
+        "issue/willfix",
+        "kubernetes",
+        "component/catalog"
+      ],
+      "comments": 17,
+      "created_at": "2023-11-01T20:10:44Z",
+      "updated_at": "2026-11-29T16:32:07Z",
+      "language": null
+    },
     {
       "org": "Oppia Foundation",
       "github": "oppia/oppia",
@@ -17,28 +218,9 @@
         "Impact: High",
         "Work: Medium"
       ],
-      "comments": 79,
+      "comments": 80,
       "created_at": "2025-02-06T18:01:49Z",
-      "updated_at": "2026-11-29T10:52:22Z",
-      "language": null
-    },
-    {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "Improve Stackdriver backend error logs",
-      "url": "https://github.com/oppia/oppia/issues/21841",
-      "repo": "oppia/oppia",
-      "labels": [
-        "backend",
-        "good first issue",
-        "bug",
-        "Impact: High",
-        "Work: Low"
-      ],
-      "comments": 45,
-      "created_at": "2025-02-03T05:41:25Z",
-      "updated_at": "2026-11-29T10:03:54Z",
+      "updated_at": "2026-11-29T14:35:59Z",
       "language": null
     },
     {
@@ -72,42 +254,6 @@
       "comments": 1,
       "created_at": "2026-11-28T14:26:02Z",
       "updated_at": "2026-11-29T09:27:47Z",
-      "language": null
-    },
-    {
-      "org": "Meshery",
-      "github": "meshery/meshery",
-      "logo": "https://avatars.githubusercontent.com/meshery",
-      "title": "[Catalog] Publish GlusterFS",
-      "url": "https://github.com/meshery/meshery/issues/9286",
-      "repo": "meshery/meshery",
-      "labels": [
-        "kind/enhancement",
-        "help wanted",
-        "good first issue",
-        "issue/willfix",
-        "component/catalog"
-      ],
-      "comments": 13,
-      "created_at": "2023-11-01T20:42:23Z",
-      "updated_at": "2026-11-29T08:14:57Z",
-      "language": null
-    },
-    {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "[Feature Request]: Enforce the strict type checks",
-      "url": "https://github.com/oppia/oppia/issues/23496",
-      "repo": "oppia/oppia",
-      "labels": [
-        "frontend",
-        "good first issue",
-        "enhancement"
-      ],
-      "comments": 227,
-      "created_at": "2025-09-30T13:46:56Z",
-      "updated_at": "2026-11-29T05:41:13Z",
       "language": null
     },
     {
@@ -206,26 +352,6 @@
       "language": null
     },
     {
-      "org": "Meshery",
-      "github": "meshery/meshery",
-      "logo": "https://avatars.githubusercontent.com/meshery",
-      "title": "[Template] Create a Mind Map template",
-      "url": "https://github.com/meshery/meshery/issues/12455",
-      "repo": "meshery/meshery",
-      "labels": [
-        "kind/enhancement",
-        "help wanted",
-        "good first issue",
-        "issue/willfix",
-        "component/extensions",
-        "type/visual-design"
-      ],
-      "comments": 15,
-      "created_at": "2024-10-22T14:51:07Z",
-      "updated_at": "2026-11-28T12:32:27Z",
-      "language": null
-    },
-    {
       "org": "TARDIS RT Collaboration",
       "github": "tardis-sn/tardis",
       "logo": "https://avatars.githubusercontent.com/tardis-sn",
@@ -299,45 +425,6 @@
       "language": null
     },
     {
-      "org": "LLVM Compiler Infrastructure",
-      "github": "llvm/llvm-project",
-      "logo": "https://avatars.githubusercontent.com/llvm",
-      "title": "[Clang] Assertion failure in SemaInit.cpp when parsing variable declaration with empty __asm__ label and parenthesized initializer",
-      "url": "https://github.com/llvm/llvm-project/issues/205320",
-      "repo": "llvm/llvm-project",
-      "labels": [
-        "good first issue",
-        "c",
-        "clang:frontend",
-        "confirmed",
-        "crash",
-        "inline-asm",
-        "need-regression-test"
-      ],
-      "comments": 10,
-      "created_at": "2026-06-23T11:42:48Z",
-      "updated_at": "2026-11-27T22:06:27Z",
-      "language": null
-    },
-    {
-      "org": "LLVM Compiler Infrastructure",
-      "github": "llvm/llvm-project",
-      "logo": "https://avatars.githubusercontent.com/llvm",
-      "title": "AttributedStatement not correctly handled with -Wunreachable-code",
-      "url": "https://github.com/llvm/llvm-project/issues/39721",
-      "repo": "llvm/llvm-project",
-      "labels": [
-        "good first issue",
-        "bugzilla",
-        "clang:diagnostics",
-        "need-regression-test"
-      ],
-      "comments": 9,
-      "created_at": "2019-01-18T18:27:37Z",
-      "updated_at": "2026-11-27T22:01:17Z",
-      "language": null
-    },
-    {
       "org": "ArduPilot",
       "github": "ArduPilot/ardupilot",
       "logo": "https://avatars.githubusercontent.com/ArduPilot",
@@ -350,26 +437,6 @@
       "comments": 4,
       "created_at": "2020-05-24T02:28:05Z",
       "updated_at": "2026-11-27T19:18:07Z",
-      "language": null
-    },
-    {
-      "org": "LLVM Compiler Infrastructure",
-      "github": "llvm/llvm-project",
-      "logo": "https://avatars.githubusercontent.com/llvm",
-      "title": "Presence of trailing return type in generic lambda defined within function template disables constexpr operator()",
-      "url": "https://github.com/llvm/llvm-project/issues/174514",
-      "repo": "llvm/llvm-project",
-      "labels": [
-        "good first issue",
-        "clang:frontend",
-        "lambda",
-        "constexpr",
-        "diverges-from:gcc",
-        "need-regression-test"
-      ],
-      "comments": 4,
-      "created_at": "2026-01-06T01:38:52Z",
-      "updated_at": "2026-11-27T16:26:48Z",
       "language": null
     },
     {
@@ -900,25 +967,6 @@
       "comments": 12,
       "created_at": "2021-12-29T23:13:04Z",
       "updated_at": "2026-11-21T17:03:20Z",
-      "language": null
-    },
-    {
-      "org": "Submitty",
-      "github": "Submitty/Submitty",
-      "logo": "https://avatars.githubusercontent.com/Submitty",
-      "title": "TA grading PDF & image zoom < 100%",
-      "url": "https://github.com/Submitty/Submitty/issues/13668",
-      "repo": "Submitty/Submitty",
-      "labels": [
-        "bug",
-        "TA Grading / TA UI",
-        "good first issue",
-        "Image/PDF Annotation",
-        "URGENT / PRIORITY"
-      ],
-      "comments": 2,
-      "created_at": "2026-11-21T00:15:42Z",
-      "updated_at": "2026-11-21T11:05:11Z",
       "language": null
     },
     {
@@ -1477,23 +1525,6 @@
       "language": null
     },
     {
-      "org": "FOSSology",
-      "github": "fossology/fossology",
-      "logo": "https://avatars.githubusercontent.com/fossology",
-      "title": "delagent confusing status message",
-      "url": "https://github.com/fossology/fossology/issues/249",
-      "repo": "fossology/fossology",
-      "labels": [
-        "bug",
-        "Category: Delagent",
-        "good first issue"
-      ],
-      "comments": 11,
-      "created_at": "2015-01-09T05:55:03Z",
-      "updated_at": "2026-10-31T10:17:59Z",
-      "language": null
-    },
-    {
       "org": "Swift",
       "github": "swiftlang/swift",
       "logo": "https://avatars.githubusercontent.com/swiftlang",
@@ -1557,23 +1588,6 @@
       "comments": 3,
       "created_at": "2026-02-20T13:19:34Z",
       "updated_at": "2026-10-26T14:37:55Z",
-      "language": null
-    },
-    {
-      "org": "FLARE",
-      "github": "mandiant/capa",
-      "logo": "https://avatars.githubusercontent.com/mandiant",
-      "title": "linter pass that checks nursery rule namespaces against existing directory structure",
-      "url": "https://github.com/mandiant/capa/issues/3112",
-      "repo": "mandiant/capa",
-      "labels": [
-        "enhancement",
-        "good first issue",
-        "help wanted"
-      ],
-      "comments": 6,
-      "created_at": "2026-06-19T10:20:59Z",
-      "updated_at": "2026-10-25T01:47:22Z",
       "language": null
     },
     {
@@ -1734,22 +1748,6 @@
       "language": null
     },
     {
-      "org": "OpenELIS Global",
-      "github": "DIGI-UW/OpenELIS-Global-2",
-      "logo": "https://avatars.githubusercontent.com/DIGI-UW",
-      "title": "test: drop BaseWebContextSensitiveTest from 7 pure-logic tests that never use Spring",
-      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/4394",
-      "repo": "DIGI-UW/OpenELIS-Global-2",
-      "labels": [
-        "good first issue",
-        "needs triage"
-      ],
-      "comments": 6,
-      "created_at": "2026-09-23T09:53:14Z",
-      "updated_at": "2026-10-03T09:43:47Z",
-      "language": null
-    },
-    {
       "org": "German Center for Open Source AI",
       "github": "openml/openml-python",
       "logo": "https://avatars.githubusercontent.com/openml",
@@ -1907,6 +1905,21 @@
       "comments": 6,
       "created_at": "2018-04-26T15:13:27Z",
       "updated_at": "2026-08-29T06:52:58Z",
+      "language": null
+    },
+    {
+      "org": "OpenELIS Global",
+      "github": "DIGI-UW/OpenELIS-Global-2",
+      "logo": "https://avatars.githubusercontent.com/DIGI-UW",
+      "title": "PostgreSQL Type Mismatch Error in CronSchedulerServiceTest",
+      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/2628",
+      "repo": "DIGI-UW/OpenELIS-Global-2",
+      "labels": [
+        "good first issue"
+      ],
+      "comments": 5,
+      "created_at": "2026-01-27T13:23:53Z",
+      "updated_at": "2026-08-26T23:28:48Z",
       "language": null
     },
     {
@@ -2218,22 +2231,6 @@
       "comments": 13,
       "created_at": "2021-10-01T12:09:28Z",
       "updated_at": "2026-02-21T08:39:31Z",
-      "language": null
-    },
-    {
-      "org": "AFLplusplus",
-      "github": "AFLplusplus/AFLplusplus",
-      "logo": "https://avatars.githubusercontent.com/AFLplusplus",
-      "title": "Unify environment variable handling ",
-      "url": "https://github.com/AFLplusplus/AFLplusplus/issues/1564",
-      "repo": "AFLplusplus/AFLplusplus",
-      "labels": [
-        "help wanted",
-        "good first issue"
-      ],
-      "comments": 9,
-      "created_at": "2022-10-21T11:28:23Z",
-      "updated_at": "2026-02-19T11:23:27Z",
       "language": null
     },
     {
