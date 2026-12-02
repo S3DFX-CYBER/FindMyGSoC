@@ -1,45 +1,229 @@
 {
-  "updated_at": "2026-11-30T13:21:23.503Z",
+  "updated_at": "2026-12-01T20:48:46.575Z",
   "source_org_count": 183,
   "checked_org_count": 183,
-  "total_issues": 134,
+  "total_issues": 131,
   "issues": [
+    {
+      "org": "AFLplusplus",
+      "github": "AFLplusplus/AFLplusplus",
+      "logo": "https://avatars.githubusercontent.com/AFLplusplus",
+      "title": "Unify environment variable handling ",
+      "url": "https://github.com/AFLplusplus/AFLplusplus/issues/1564",
+      "repo": "AFLplusplus/AFLplusplus",
+      "labels": [
+        "help wanted",
+        "good first issue"
+      ],
+      "comments": 11,
+      "created_at": "2022-10-21T11:28:23Z",
+      "updated_at": "2026-12-01T18:34:00Z",
+      "language": null
+    },
+    {
+      "org": "checkstyle",
+      "github": "checkstyle/checkstyle",
+      "logo": "https://avatars.githubusercontent.com/checkstyle",
+      "title": "Extend violationBetweenAnnotationAndMethod and violationBetweenJavadocAndMethod xpath to catch comments outside MODIFIERS",
+      "url": "https://github.com/checkstyle/checkstyle/issues/22775",
+      "repo": "checkstyle/checkstyle",
+      "labels": [
+        "approved",
+        "miscellaneous",
+        "good first issue"
+      ],
+      "comments": 38,
+      "created_at": "2026-11-14T15:00:58Z",
+      "updated_at": "2026-12-01T16:39:26Z",
+      "language": null
+    },
+    {
+      "org": "AboutCode",
+      "github": "aboutcode-org/scancode-toolkit",
+      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
+      "title": "Ensure that we check the YAML syntax of license data files in tests.",
+      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/3947",
+      "repo": "aboutcode-org/scancode-toolkit",
+      "labels": [
+        "license scan",
+        "installation and packaging",
+        "easy",
+        "good first issue"
+      ],
+      "comments": 16,
+      "created_at": "2024-09-30T10:18:55Z",
+      "updated_at": "2026-12-01T16:38:59Z",
+      "language": null
+    },
     {
       "org": "LLVM Compiler Infrastructure",
       "github": "llvm/llvm-project",
       "logo": "https://avatars.githubusercontent.com/llvm",
-      "title": "[Clang][ICE] crashes when enum class is based on a decltype depending on a static class member",
-      "url": "https://github.com/llvm/llvm-project/issues/114124",
+      "title": "[CIR][AMDGPU] Implement the remaining AMDGPU target builtins in CIRGen",
+      "url": "https://github.com/llvm/llvm-project/issues/241525",
       "repo": "llvm/llvm-project",
       "labels": [
         "good first issue",
-        "clang:frontend",
-        "confirmed",
-        "crash",
-        "regression:18",
-        "need-regression-test"
+        "backend:AMDGPU",
+        "ClangIR"
       ],
-      "comments": 13,
-      "created_at": "2024-10-29T20:25:45Z",
-      "updated_at": "2026-11-30T13:15:49Z",
+      "comments": 25,
+      "created_at": "2026-11-11T20:59:48Z",
+      "updated_at": "2026-12-01T14:45:49Z",
       "language": null
     },
     {
       "org": "Oppia Foundation",
       "github": "oppia/oppia",
       "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "[Feature Request]: Migrate acceptance tests for site-moderator from Puppeteer to Playwright",
-      "url": "https://github.com/oppia/oppia/issues/26838",
+      "title": "Backend api service in frontend should return domain object instead of dict",
+      "url": "https://github.com/oppia/oppia/issues/8015",
       "repo": "oppia/oppia",
       "labels": [
+        "frontend",
+        "good first issue",
+        "code-health",
+        "Impact: Low -- ONLY DO IF GOOD FIRST ISSUE",
+        "Work: Low"
+      ],
+      "comments": 117,
+      "created_at": "2019-11-16T15:02:28Z",
+      "updated_at": "2026-12-01T14:17:44Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "[Feature Request]: Enforce the strict type checks",
+      "url": "https://github.com/oppia/oppia/issues/23496",
+      "repo": "oppia/oppia",
+      "labels": [
+        "frontend",
+        "good first issue",
+        "enhancement"
+      ],
+      "comments": 227,
+      "created_at": "2025-09-30T13:46:56Z",
+      "updated_at": "2026-12-01T14:04:13Z",
+      "language": null
+    },
+    {
+      "org": "AboutCode",
+      "github": "aboutcode-org/scancode-toolkit",
+      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
+      "title": "Report Apache Section 4 notices separately",
+      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/2708",
+      "repo": "aboutcode-org/scancode-toolkit",
+      "labels": [
+        "license scan",
+        "easy",
+        "good first issue"
+      ],
+      "comments": 8,
+      "created_at": "2021-09-22T09:27:33Z",
+      "updated_at": "2026-12-01T13:16:17Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "Implement missing domain objects with full `validate()` function.",
+      "url": "https://github.com/oppia/oppia/issues/21970",
+      "repo": "oppia/oppia",
+      "labels": [
+        "backend",
         "good first issue",
         "enhancement",
         "Impact: Medium",
-        "Work: Medium"
+        "Work: Low"
       ],
-      "comments": 31,
-      "created_at": "2026-07-19T16:07:46Z",
-      "updated_at": "2026-11-30T13:12:54Z",
+      "comments": 304,
+      "created_at": "2025-02-21T13:47:28Z",
+      "updated_at": "2026-12-01T11:14:23Z",
+      "language": null
+    },
+    {
+      "org": "FreeCAD",
+      "github": "FreeCAD/FreeCAD",
+      "logo": "https://avatars.githubusercontent.com/FreeCAD",
+      "title": "Core: `FreeCAD.closeDocument(name)` if name contains minus symbol ie `-`",
+      "url": "https://github.com/FreeCAD/FreeCAD/issues/15966",
+      "repo": "FreeCAD/FreeCAD",
+      "labels": [
+        "Type: Bug",
+        "Mod: Core",
+        "Good first issue",
+        "Status: Confirmed",
+        "Help wanted",
+        "Status: Stale"
+      ],
+      "comments": 13,
+      "created_at": "2024-08-19T11:18:16Z",
+      "updated_at": "2026-12-01T09:06:27Z",
+      "language": null
+    },
+    {
+      "org": "LLVM Compiler Infrastructure",
+      "github": "llvm/llvm-project",
+      "logo": "https://avatars.githubusercontent.com/llvm",
+      "title": "Improving performance of 2xi64 icmp slt/sgt/ult/ugt on SSE2 using 2xi64 sub",
+      "url": "https://github.com/llvm/llvm-project/issues/174214",
+      "repo": "llvm/llvm-project",
+      "labels": [
+        "good first issue",
+        "backend:X86",
+        "missed-optimization"
+      ],
+      "comments": 21,
+      "created_at": "2026-01-02T14:27:27Z",
+      "updated_at": "2026-12-01T08:50:58Z",
+      "language": null
+    },
+    {
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/78e0cfd8b6c0429a443b07fd39fa9dd53bf44d23/lib/node_modules/%40stdlib/lapack/base/dgttrf/lib/base.js#L75",
+      "url": "https://github.com/stdlib-js/stdlib/issues/17032",
+      "repo": "stdlib-js/stdlib",
+      "labels": [
+        "Good First Issue"
+      ],
+      "comments": 2,
+      "created_at": "2026-12-01T02:18:52Z",
+      "updated_at": "2026-12-01T06:16:22Z",
+      "language": null
+    },
+    {
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/78e0cfd8b6c0429a443b07fd39fa9dd53bf44d23/lib/node_modules/%40stdlib/lapack/base/dgttrf/lib/base.js#L111",
+      "url": "https://github.com/stdlib-js/stdlib/issues/17031",
+      "repo": "stdlib-js/stdlib",
+      "labels": [
+        "Good First Issue"
+      ],
+      "comments": 1,
+      "created_at": "2026-12-01T02:18:49Z",
+      "updated_at": "2026-12-01T02:18:58Z",
+      "language": null
+    },
+    {
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/develop/FAQ.md",
+      "url": "https://github.com/stdlib-js/stdlib/issues/17030",
+      "repo": "stdlib-js/stdlib",
+      "labels": [
+        "Good First Issue"
+      ],
+      "comments": 1,
+      "created_at": "2026-12-01T02:18:46Z",
+      "updated_at": "2026-12-01T02:18:56Z",
       "language": null
     },
     {
@@ -59,24 +243,6 @@
       "comments": 7,
       "created_at": "2023-06-24T22:43:41Z",
       "updated_at": "2026-11-30T10:49:28Z",
-      "language": null
-    },
-    {
-      "org": "LLVM Compiler Infrastructure",
-      "github": "llvm/llvm-project",
-      "logo": "https://avatars.githubusercontent.com/llvm",
-      "title": "Clang crash (ICE) on partial specialization with template<int N, int... Args> for template<auto V> since clang 18",
-      "url": "https://github.com/llvm/llvm-project/issues/138657",
-      "repo": "llvm/llvm-project",
-      "labels": [
-        "good first issue",
-        "clang:frontend",
-        "crash-on-invalid",
-        "need-regression-test"
-      ],
-      "comments": 10,
-      "created_at": "2025-05-06T08:53:23Z",
-      "updated_at": "2026-11-30T10:03:54Z",
       "language": null
     },
     {
@@ -112,22 +278,6 @@
       "comments": 6,
       "created_at": "2026-06-19T10:20:59Z",
       "updated_at": "2026-11-30T05:40:33Z",
-      "language": null
-    },
-    {
-      "org": "AFLplusplus",
-      "github": "AFLplusplus/AFLplusplus",
-      "logo": "https://avatars.githubusercontent.com/AFLplusplus",
-      "title": "Unify environment variable handling ",
-      "url": "https://github.com/AFLplusplus/AFLplusplus/issues/1564",
-      "repo": "AFLplusplus/AFLplusplus",
-      "labels": [
-        "help wanted",
-        "good first issue"
-      ],
-      "comments": 10,
-      "created_at": "2022-10-21T11:28:23Z",
-      "updated_at": "2026-11-30T05:35:20Z",
       "language": null
     },
     {
@@ -167,24 +317,6 @@
       "language": null
     },
     {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "Fix pylint problems",
-      "url": "https://github.com/oppia/oppia/issues/12912",
-      "repo": "oppia/oppia",
-      "labels": [
-        "good first issue",
-        "enhancement",
-        "Impact: Medium",
-        "Work: Low"
-      ],
-      "comments": 214,
-      "created_at": "2021-05-25T13:41:19Z",
-      "updated_at": "2026-11-30T00:46:23Z",
-      "language": null
-    },
-    {
       "org": "Meshery",
       "github": "meshery/meshery",
       "logo": "https://avatars.githubusercontent.com/meshery",
@@ -203,24 +335,6 @@
       "comments": 17,
       "created_at": "2023-11-01T20:10:44Z",
       "updated_at": "2026-11-29T16:32:07Z",
-      "language": null
-    },
-    {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "Implement validation job for prod models inheriting from base models",
-      "url": "https://github.com/oppia/oppia/issues/21869",
-      "repo": "oppia/oppia",
-      "labels": [
-        "good first issue",
-        "enhancement",
-        "Impact: High",
-        "Work: Medium"
-      ],
-      "comments": 80,
-      "created_at": "2025-02-06T18:01:49Z",
-      "updated_at": "2026-11-29T14:35:59Z",
       "language": null
     },
     {
@@ -254,67 +368,6 @@
       "comments": 1,
       "created_at": "2026-11-28T14:26:02Z",
       "updated_at": "2026-11-29T09:27:47Z",
-      "language": null
-    },
-    {
-      "org": "FreeCAD",
-      "github": "FreeCAD/FreeCAD",
-      "logo": "https://avatars.githubusercontent.com/FreeCAD",
-      "title": "[TechDraw] Surface Finish Symbol value cannot be changed",
-      "url": "https://github.com/FreeCAD/FreeCAD/issues/34450",
-      "repo": "FreeCAD/FreeCAD",
-      "labels": [
-        "Mod: TechDraw",
-        "Good first issue"
-      ],
-      "comments": 2,
-      "created_at": "2026-11-16T03:46:34Z",
-      "updated_at": "2026-11-29T03:20:40Z",
-      "language": null
-    },
-    {
-      "org": "omegaUp",
-      "github": "omegaup/omegaup",
-      "logo": "https://avatars.githubusercontent.com/omegaup",
-      "title": "[BUG] Traducciones poco naturales en creación y acceso a cursos (pt-BR)",
-      "url": "https://github.com/omegaup/omegaup/issues/10452",
-      "repo": "omegaup/omegaup",
-      "labels": [
-        "Good first issue"
-      ],
-      "comments": 2,
-      "created_at": "2026-10-28T21:38:29Z",
-      "updated_at": "2026-11-29T01:26:29Z",
-      "language": null
-    },
-    {
-      "org": "omegaUp",
-      "github": "omegaup/omegaup",
-      "logo": "https://avatars.githubusercontent.com/omegaup",
-      "title": "[BUG] Correcciones de ortografía y redacción en arena y concursos (pt-BR)",
-      "url": "https://github.com/omegaup/omegaup/issues/10451",
-      "repo": "omegaup/omegaup",
-      "labels": [
-        "Good first issue"
-      ],
-      "comments": 2,
-      "created_at": "2026-10-28T21:38:09Z",
-      "updated_at": "2026-11-29T01:24:49Z",
-      "language": null
-    },
-    {
-      "org": "omegaUp",
-      "github": "omegaup/omegaup",
-      "logo": "https://avatars.githubusercontent.com/omegaup",
-      "title": "[BUG] Traducciones técnicas incorrectas en mensajes de despliegue de problemas",
-      "url": "https://github.com/omegaup/omegaup/issues/10446",
-      "repo": "omegaup/omegaup",
-      "labels": [
-        "Good first issue"
-      ],
-      "comments": 2,
-      "created_at": "2026-10-28T21:36:52Z",
-      "updated_at": "2026-11-29T01:22:38Z",
       "language": null
     },
     {
@@ -388,43 +441,6 @@
       "language": null
     },
     {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "Fix JavaScript lint errors",
-      "url": "https://github.com/stdlib-js/stdlib/issues/16911",
-      "repo": "stdlib-js/stdlib",
-      "labels": [
-        "Good First Issue"
-      ],
-      "comments": 1,
-      "created_at": "2026-11-28T00:18:45Z",
-      "updated_at": "2026-11-28T00:18:53Z",
-      "language": null
-    },
-    {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "[RFC]: Improve zero-dimensional ndarray creation in tests and examples",
-      "url": "https://github.com/stdlib-js/stdlib/issues/16654",
-      "repo": "stdlib-js/stdlib",
-      "labels": [
-        "RFC",
-        "Documentation",
-        "difficulty: 1",
-        "Accepted",
-        "Good First Issue",
-        "Tracking Issue",
-        "JavaScript",
-        "Modernization"
-      ],
-      "comments": 3,
-      "created_at": "2026-11-16T08:07:10Z",
-      "updated_at": "2026-11-27T22:55:22Z",
-      "language": null
-    },
-    {
       "org": "ArduPilot",
       "github": "ArduPilot/ardupilot",
       "logo": "https://avatars.githubusercontent.com/ArduPilot",
@@ -489,28 +505,6 @@
       "comments": 39,
       "created_at": "2024-03-29T23:08:40Z",
       "updated_at": "2026-11-27T07:03:02Z",
-      "language": null
-    },
-    {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "[RFC]: Add C implementation for `@stdlib/stats/base/dists/beta/quantile`",
-      "url": "https://github.com/stdlib-js/stdlib/issues/3433",
-      "repo": "stdlib-js/stdlib",
-      "labels": [
-        "RFC",
-        "Feature",
-        "Statistics",
-        "Accepted",
-        "Good First Issue",
-        "priority: Normal",
-        "C",
-        "difficulty: 2"
-      ],
-      "comments": 4,
-      "created_at": "2024-12-11T03:27:59Z",
-      "updated_at": "2026-11-26T18:57:42Z",
       "language": null
     },
     {
@@ -812,23 +806,6 @@
       "comments": 7,
       "created_at": "2026-08-06T11:39:39Z",
       "updated_at": "2026-11-23T18:38:09Z",
-      "language": null
-    },
-    {
-      "org": "checkstyle",
-      "github": "checkstyle/checkstyle",
-      "logo": "https://avatars.githubusercontent.com/checkstyle",
-      "title": "Extend violationBetweenAnnotationAndMethod and violationBetweenJavadocAndMethod xpath to catch comments outside MODIFIERS",
-      "url": "https://github.com/checkstyle/checkstyle/issues/22775",
-      "repo": "checkstyle/checkstyle",
-      "labels": [
-        "approved",
-        "miscellaneous",
-        "good first issue"
-      ],
-      "comments": 38,
-      "created_at": "2026-11-14T15:00:58Z",
-      "updated_at": "2026-11-23T18:24:10Z",
       "language": null
     },
     {
@@ -1182,25 +1159,6 @@
       "language": null
     },
     {
-      "org": "AboutCode",
-      "github": "aboutcode-org/scancode-toolkit",
-      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
-      "title": "Parse pip cache dir",
-      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/4220",
-      "repo": "aboutcode-org/scancode-toolkit",
-      "labels": [
-        "new feature",
-        "easy",
-        "good first issue",
-        "package-formats",
-        "codeday"
-      ],
-      "comments": 7,
-      "created_at": "2025-04-02T06:44:14Z",
-      "updated_at": "2026-11-14T19:36:38Z",
-      "language": null
-    },
-    {
       "org": "The Julia Language",
       "github": "JuliaLang/julia",
       "logo": "https://avatars.githubusercontent.com/JuliaLang",
@@ -1418,25 +1376,6 @@
       "language": null
     },
     {
-      "org": "AboutCode",
-      "github": "aboutcode-org/scancode-toolkit",
-      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
-      "title": "Add more Android Bazel structured metadata",
-      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/2844",
-      "repo": "aboutcode-org/scancode-toolkit",
-      "labels": [
-        "enhancement",
-        "package scan",
-        "easy",
-        "good first issue",
-        "package-formats"
-      ],
-      "comments": 3,
-      "created_at": "2022-02-03T07:39:54Z",
-      "updated_at": "2026-11-06T05:25:39Z",
-      "language": null
-    },
-    {
       "org": "CircuitVerse.org",
       "github": "CircuitVerse/CircuitVerse",
       "logo": "https://avatars.githubusercontent.com/CircuitVerse",
@@ -1573,21 +1512,6 @@
       "comments": 7,
       "created_at": "2026-09-07T22:00:19Z",
       "updated_at": "2026-10-27T11:31:49Z",
-      "language": null
-    },
-    {
-      "org": "OpenELIS Global",
-      "github": "DIGI-UW/OpenELIS-Global-2",
-      "logo": "https://avatars.githubusercontent.com/DIGI-UW",
-      "title": "Add more data points on the validation screen",
-      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/2893",
-      "repo": "DIGI-UW/OpenELIS-Global-2",
-      "labels": [
-        "good first issue"
-      ],
-      "comments": 3,
-      "created_at": "2026-02-20T13:19:34Z",
-      "updated_at": "2026-10-26T14:37:55Z",
       "language": null
     },
     {
@@ -1936,6 +1860,22 @@
       "comments": 6,
       "created_at": "2025-05-09T01:14:13Z",
       "updated_at": "2026-08-25T06:32:39Z",
+      "language": null
+    },
+    {
+      "org": "OpenELIS Global",
+      "github": "DIGI-UW/OpenELIS-Global-2",
+      "logo": "https://avatars.githubusercontent.com/DIGI-UW",
+      "title": "Two `ResultEntryRestControllerTest` failures on `develop` (pre-existing, not introduced by OGC-1142)",
+      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/4042",
+      "repo": "DIGI-UW/OpenELIS-Global-2",
+      "labels": [
+        "good first issue",
+        "ci/cd"
+      ],
+      "comments": 2,
+      "created_at": "2026-08-11T22:34:38Z",
+      "updated_at": "2026-08-16T13:55:02Z",
       "language": null
     },
     {

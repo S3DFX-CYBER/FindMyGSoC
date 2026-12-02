@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-11-30T13:21:23.546Z",
-  "totalIssues": 134,
-  "totalOrgs": 60,
-  "totalLabels": 190,
+  "generatedAt": "2026-12-01T20:48:46.611Z",
+  "totalIssues": 131,
+  "totalOrgs": 59,
+  "totalLabels": 186,
   "topOrganizations": [
+    "AFLplusplus",
+    "checkstyle",
+    "AboutCode",
     "LLVM Compiler Infrastructure",
     "Oppia Foundation",
+    "FreeCAD",
+    "stdlib",
     "Submitty",
     "FLARE",
-    "AFLplusplus",
-    "FOSSology",
-    "Meshery",
-    "FreeCAD",
-    "omegaUp",
-    "Boa"
+    "FOSSology"
   ]
 }
