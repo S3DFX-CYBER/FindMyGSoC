@@ -1,9 +1,222 @@
 {
-  "updated_at": "2026-12-01T20:48:46.575Z",
+  "updated_at": "2026-12-03T01:59:26.462Z",
   "source_org_count": 183,
   "checked_org_count": 183,
-  "total_issues": 131,
+  "total_issues": 129,
   "issues": [
+    {
+      "org": "OpenAstronomy",
+      "github": "sunpy/sunpy",
+      "logo": "https://avatars.githubusercontent.com/sunpy",
+      "title": "Move coordinate-only functions from `map` utils to `coordinates` utils",
+      "url": "https://github.com/sunpy/sunpy/issues/8445",
+      "repo": "sunpy/sunpy",
+      "labels": [
+        "map",
+        "coordinates",
+        "Priority Low",
+        "Effort Low",
+        "Good First Issue"
+      ],
+      "comments": 8,
+      "created_at": "2025-12-03T13:47:05Z",
+      "updated_at": "2026-12-03T01:56:47Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "Implement validation job for prod models inheriting from base models",
+      "url": "https://github.com/oppia/oppia/issues/21869",
+      "repo": "oppia/oppia",
+      "labels": [
+        "good first issue",
+        "enhancement",
+        "Impact: High",
+        "Work: Medium"
+      ],
+      "comments": 81,
+      "created_at": "2025-02-06T18:01:49Z",
+      "updated_at": "2026-12-03T00:37:05Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "[Feature Request]: Migrate acceptance tests for logged-out-user from Puppeteer to Playwright",
+      "url": "https://github.com/oppia/oppia/issues/26833",
+      "repo": "oppia/oppia",
+      "labels": [
+        "good first issue",
+        "enhancement",
+        "Impact: Medium",
+        "Work: Medium"
+      ],
+      "comments": 57,
+      "created_at": "2026-07-19T16:01:51Z",
+      "updated_at": "2026-12-02T22:31:30Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "[Feature Request]: Migrate acceptance tests for topic-manager from Puppeteer to Playwright",
+      "url": "https://github.com/oppia/oppia/issues/26736",
+      "repo": "oppia/oppia",
+      "labels": [
+        "good first issue",
+        "Impact: Medium",
+        "Work: Low"
+      ],
+      "comments": 26,
+      "created_at": "2026-07-12T06:17:23Z",
+      "updated_at": "2026-12-02T21:30:12Z",
+      "language": null
+    },
+    {
+      "org": "OpenELIS Global",
+      "github": "DIGI-UW/OpenELIS-Global-2",
+      "logo": "https://avatars.githubusercontent.com/DIGI-UW",
+      "title": "Import storage locations",
+      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/3243",
+      "repo": "DIGI-UW/OpenELIS-Global-2",
+      "labels": [
+        "good first issue"
+      ],
+      "comments": 6,
+      "created_at": "2026-03-30T14:26:13Z",
+      "updated_at": "2026-12-02T19:40:45Z",
+      "language": null
+    },
+    {
+      "org": "rocket.chat",
+      "github": "RocketChat/Rocket.Chat",
+      "logo": "https://avatars.githubusercontent.com/RocketChat",
+      "title": "Omnichannel transfer comment is not wrapped to multiple lines",
+      "url": "https://github.com/RocketChat/Rocket.Chat/issues/26723",
+      "repo": "RocketChat/Rocket.Chat",
+      "labels": [
+        "area: ui/ux",
+        "hacktoberfest",
+        "good first issue"
+      ],
+      "comments": 79,
+      "created_at": "2022-08-29T10:24:21Z",
+      "updated_at": "2026-12-02T13:46:29Z",
+      "language": null
+    },
+    {
+      "org": "Meshery",
+      "github": "meshery/meshery",
+      "logo": "https://avatars.githubusercontent.com/meshery",
+      "title": "[Template] Create an UML Diagram template",
+      "url": "https://github.com/meshery/meshery/issues/12451",
+      "repo": "meshery/meshery",
+      "labels": [
+        "kind/enhancement",
+        "help wanted",
+        "good first issue",
+        "issue/willfix",
+        "component/extensions",
+        "type/visual-design"
+      ],
+      "comments": 12,
+      "created_at": "2024-10-22T14:30:55Z",
+      "updated_at": "2026-12-02T13:14:11Z",
+      "language": null
+    },
+    {
+      "org": "Meshery",
+      "github": "meshery/meshery",
+      "logo": "https://avatars.githubusercontent.com/meshery",
+      "title": "[Template] Create a Brainstorming template",
+      "url": "https://github.com/meshery/meshery/issues/12503",
+      "repo": "meshery/meshery",
+      "labels": [
+        "kind/enhancement",
+        "help wanted",
+        "good first issue",
+        "issue/willfix",
+        "component/extensions",
+        "type/visual-design"
+      ],
+      "comments": 19,
+      "created_at": "2024-10-28T14:47:23Z",
+      "updated_at": "2026-12-02T13:13:35Z",
+      "language": null
+    },
+    {
+      "org": "AnkiDroid",
+      "github": "ankidroid/Anki-Android",
+      "logo": "https://avatars.githubusercontent.com/ankidroid",
+      "title": "Cleanup edge to edge deprecations",
+      "url": "https://github.com/ankidroid/Anki-Android/issues/21780",
+      "repo": "ankidroid/Anki-Android",
+      "labels": [
+        "Good First Issue",
+        "Deprecation"
+      ],
+      "comments": 8,
+      "created_at": "2026-09-07T22:00:19Z",
+      "updated_at": "2026-12-02T12:02:03Z",
+      "language": null
+    },
+    {
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "[RFC]: replace inline NaN generation with stdlib NaN constants in C source files (tracking issue)",
+      "url": "https://github.com/stdlib-js/stdlib/issues/11743",
+      "repo": "stdlib-js/stdlib",
+      "labels": [
+        "difficulty: 1",
+        "Accepted",
+        "Good First Issue",
+        "C",
+        "Modernization"
+      ],
+      "comments": 6,
+      "created_at": "2026-04-23T15:09:32Z",
+      "updated_at": "2026-12-02T10:30:06Z",
+      "language": null
+    },
+    {
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/78e0cfd8b6c0429a443b07fd39fa9dd53bf44d23/lib/node_modules/%40stdlib/lapack/base/dgttrf/lib/base.js#L75",
+      "url": "https://github.com/stdlib-js/stdlib/issues/17032",
+      "repo": "stdlib-js/stdlib",
+      "labels": [
+        "Good First Issue"
+      ],
+      "comments": 4,
+      "created_at": "2026-12-01T02:18:52Z",
+      "updated_at": "2026-12-02T10:09:39Z",
+      "language": null
+    },
+    {
+      "org": "FreeCAD",
+      "github": "FreeCAD/FreeCAD",
+      "logo": "https://avatars.githubusercontent.com/FreeCAD",
+      "title": "Core: `FreeCAD.closeDocument(name)` if name contains minus symbol ie `-`",
+      "url": "https://github.com/FreeCAD/FreeCAD/issues/15966",
+      "repo": "FreeCAD/FreeCAD",
+      "labels": [
+        "Type: Bug",
+        "Mod: Core",
+        "Good first issue",
+        "Status: Confirmed",
+        "Help wanted"
+      ],
+      "comments": 13,
+      "created_at": "2024-08-19T11:18:16Z",
+      "updated_at": "2026-12-02T00:31:22Z",
+      "language": null
+    },
     {
       "org": "AFLplusplus",
       "github": "AFLplusplus/AFLplusplus",
@@ -73,42 +286,6 @@
       "language": null
     },
     {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "Backend api service in frontend should return domain object instead of dict",
-      "url": "https://github.com/oppia/oppia/issues/8015",
-      "repo": "oppia/oppia",
-      "labels": [
-        "frontend",
-        "good first issue",
-        "code-health",
-        "Impact: Low -- ONLY DO IF GOOD FIRST ISSUE",
-        "Work: Low"
-      ],
-      "comments": 117,
-      "created_at": "2019-11-16T15:02:28Z",
-      "updated_at": "2026-12-01T14:17:44Z",
-      "language": null
-    },
-    {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "[Feature Request]: Enforce the strict type checks",
-      "url": "https://github.com/oppia/oppia/issues/23496",
-      "repo": "oppia/oppia",
-      "labels": [
-        "frontend",
-        "good first issue",
-        "enhancement"
-      ],
-      "comments": 227,
-      "created_at": "2025-09-30T13:46:56Z",
-      "updated_at": "2026-12-01T14:04:13Z",
-      "language": null
-    },
-    {
       "org": "AboutCode",
       "github": "aboutcode-org/scancode-toolkit",
       "logo": "https://avatars.githubusercontent.com/aboutcode-org",
@@ -123,45 +300,6 @@
       "comments": 8,
       "created_at": "2021-09-22T09:27:33Z",
       "updated_at": "2026-12-01T13:16:17Z",
-      "language": null
-    },
-    {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "Implement missing domain objects with full `validate()` function.",
-      "url": "https://github.com/oppia/oppia/issues/21970",
-      "repo": "oppia/oppia",
-      "labels": [
-        "backend",
-        "good first issue",
-        "enhancement",
-        "Impact: Medium",
-        "Work: Low"
-      ],
-      "comments": 304,
-      "created_at": "2025-02-21T13:47:28Z",
-      "updated_at": "2026-12-01T11:14:23Z",
-      "language": null
-    },
-    {
-      "org": "FreeCAD",
-      "github": "FreeCAD/FreeCAD",
-      "logo": "https://avatars.githubusercontent.com/FreeCAD",
-      "title": "Core: `FreeCAD.closeDocument(name)` if name contains minus symbol ie `-`",
-      "url": "https://github.com/FreeCAD/FreeCAD/issues/15966",
-      "repo": "FreeCAD/FreeCAD",
-      "labels": [
-        "Type: Bug",
-        "Mod: Core",
-        "Good first issue",
-        "Status: Confirmed",
-        "Help wanted",
-        "Status: Stale"
-      ],
-      "comments": 13,
-      "created_at": "2024-08-19T11:18:16Z",
-      "updated_at": "2026-12-01T09:06:27Z",
       "language": null
     },
     {
@@ -185,21 +323,6 @@
       "org": "stdlib",
       "github": "stdlib-js/stdlib",
       "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/78e0cfd8b6c0429a443b07fd39fa9dd53bf44d23/lib/node_modules/%40stdlib/lapack/base/dgttrf/lib/base.js#L75",
-      "url": "https://github.com/stdlib-js/stdlib/issues/17032",
-      "repo": "stdlib-js/stdlib",
-      "labels": [
-        "Good First Issue"
-      ],
-      "comments": 2,
-      "created_at": "2026-12-01T02:18:52Z",
-      "updated_at": "2026-12-01T06:16:22Z",
-      "language": null
-    },
-    {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
       "title": "Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/78e0cfd8b6c0429a443b07fd39fa9dd53bf44d23/lib/node_modules/%40stdlib/lapack/base/dgttrf/lib/base.js#L111",
       "url": "https://github.com/stdlib-js/stdlib/issues/17031",
       "repo": "stdlib-js/stdlib",
@@ -209,21 +332,6 @@
       "comments": 1,
       "created_at": "2026-12-01T02:18:49Z",
       "updated_at": "2026-12-01T02:18:58Z",
-      "language": null
-    },
-    {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/develop/FAQ.md",
-      "url": "https://github.com/stdlib-js/stdlib/issues/17030",
-      "repo": "stdlib-js/stdlib",
-      "labels": [
-        "Good First Issue"
-      ],
-      "comments": 1,
-      "created_at": "2026-12-01T02:18:46Z",
-      "updated_at": "2026-12-01T02:18:56Z",
       "language": null
     },
     {
@@ -317,27 +425,6 @@
       "language": null
     },
     {
-      "org": "Meshery",
-      "github": "meshery/meshery",
-      "logo": "https://avatars.githubusercontent.com/meshery",
-      "title": "[Catalog] Publish Cloudnative Apps to Catalog",
-      "url": "https://github.com/meshery/meshery/issues/9282",
-      "repo": "meshery/meshery",
-      "labels": [
-        "kind/enhancement",
-        "help wanted",
-        "good first issue",
-        "kind/epic",
-        "issue/willfix",
-        "kubernetes",
-        "component/catalog"
-      ],
-      "comments": 17,
-      "created_at": "2023-11-01T20:10:44Z",
-      "updated_at": "2026-11-29T16:32:07Z",
-      "language": null
-    },
-    {
       "org": "FreeCAD",
       "github": "FreeCAD/FreeCAD",
       "logo": "https://avatars.githubusercontent.com/FreeCAD",
@@ -385,59 +472,6 @@
       "comments": 8,
       "created_at": "2023-03-20T15:49:55Z",
       "updated_at": "2026-11-28T16:19:22Z",
-      "language": null
-    },
-    {
-      "org": "rocket.chat",
-      "github": "RocketChat/Rocket.Chat",
-      "logo": "https://avatars.githubusercontent.com/RocketChat",
-      "title": "Omnichannel transfer comment is not wrapped to multiple lines",
-      "url": "https://github.com/RocketChat/Rocket.Chat/issues/26723",
-      "repo": "RocketChat/Rocket.Chat",
-      "labels": [
-        "area: ui/ux",
-        "hacktoberfest",
-        "good first issue"
-      ],
-      "comments": 78,
-      "created_at": "2022-08-29T10:24:21Z",
-      "updated_at": "2026-11-28T15:07:19Z",
-      "language": null
-    },
-    {
-      "org": "TARDIS RT Collaboration",
-      "github": "tardis-sn/tardis",
-      "logo": "https://avatars.githubusercontent.com/tardis-sn",
-      "title": "Using `tardis.__path__` to determine the TARDIS module location can break in edge cases",
-      "url": "https://github.com/tardis-sn/tardis/issues/3021",
-      "repo": "tardis-sn/tardis",
-      "labels": [
-        "good first issue",
-        "bug :lady_beetle:"
-      ],
-      "comments": 5,
-      "created_at": "2025-03-20T14:07:15Z",
-      "updated_at": "2026-11-28T09:19:13Z",
-      "language": null
-    },
-    {
-      "org": "Meshery",
-      "github": "meshery/meshery",
-      "logo": "https://avatars.githubusercontent.com/meshery",
-      "title": "[Template] Create a Design Critique template",
-      "url": "https://github.com/meshery/meshery/issues/12502",
-      "repo": "meshery/meshery",
-      "labels": [
-        "kind/enhancement",
-        "help wanted",
-        "good first issue",
-        "issue/willfix",
-        "component/extensions",
-        "type/visual-design"
-      ],
-      "comments": 20,
-      "created_at": "2024-10-28T14:41:25Z",
-      "updated_at": "2026-11-28T05:30:01Z",
       "language": null
     },
     {
@@ -775,21 +809,6 @@
       "comments": 5,
       "created_at": "2026-09-05T17:22:10Z",
       "updated_at": "2026-11-24T08:09:23Z",
-      "language": null
-    },
-    {
-      "org": "OpenELIS Global",
-      "github": "DIGI-UW/OpenELIS-Global-2",
-      "logo": "https://avatars.githubusercontent.com/DIGI-UW",
-      "title": "Import storage locations",
-      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/3243",
-      "repo": "DIGI-UW/OpenELIS-Global-2",
-      "labels": [
-        "good first issue"
-      ],
-      "comments": 5,
-      "created_at": "2026-03-30T14:26:13Z",
-      "updated_at": "2026-11-23T21:16:21Z",
       "language": null
     },
     {
@@ -1258,22 +1277,6 @@
       "language": null
     },
     {
-      "org": "Learning Equality",
-      "github": "learningequality/kolibri",
-      "logo": "https://avatars.githubusercontent.com/learningequality",
-      "title": "Wrap PasswordResetTokenGenerator in TokenGenerator instead of subclassing it",
-      "url": "https://github.com/learningequality/kolibri/issues/15769",
-      "repo": "learningequality/kolibri",
-      "labels": [
-        "DEV: backend",
-        "good first issue"
-      ],
-      "comments": 2,
-      "created_at": "2026-11-05T19:11:05Z",
-      "updated_at": "2026-11-09T11:16:36Z",
-      "language": null
-    },
-    {
       "org": "GNU Radio",
       "github": "gnuradio/gnuradio",
       "logo": "https://avatars.githubusercontent.com/gnuradio",
@@ -1412,25 +1415,6 @@
       "org": "OpenAstronomy",
       "github": "sunpy/sunpy",
       "logo": "https://avatars.githubusercontent.com/sunpy",
-      "title": "Move coordinate-only functions from `map` utils to `coordinates` utils",
-      "url": "https://github.com/sunpy/sunpy/issues/8445",
-      "repo": "sunpy/sunpy",
-      "labels": [
-        "map",
-        "coordinates",
-        "Priority Low",
-        "Effort Low",
-        "Good First Issue"
-      ],
-      "comments": 7,
-      "created_at": "2025-12-03T13:47:05Z",
-      "updated_at": "2026-11-04T10:03:50Z",
-      "language": null
-    },
-    {
-      "org": "OpenAstronomy",
-      "github": "sunpy/sunpy",
-      "logo": "https://avatars.githubusercontent.com/sunpy",
       "title": "Standardise our docstring convention on Time inputs",
       "url": "https://github.com/sunpy/sunpy/issues/2784",
       "repo": "sunpy/sunpy",
@@ -1496,22 +1480,6 @@
       "comments": 31,
       "created_at": "2026-02-18T08:05:40Z",
       "updated_at": "2026-10-27T14:18:35Z",
-      "language": null
-    },
-    {
-      "org": "AnkiDroid",
-      "github": "ankidroid/Anki-Android",
-      "logo": "https://avatars.githubusercontent.com/ankidroid",
-      "title": "Cleanup edge to edge deprecations",
-      "url": "https://github.com/ankidroid/Anki-Android/issues/21780",
-      "repo": "ankidroid/Anki-Android",
-      "labels": [
-        "Good First Issue",
-        "Deprecation"
-      ],
-      "comments": 7,
-      "created_at": "2026-09-07T22:00:19Z",
-      "updated_at": "2026-10-27T11:31:49Z",
       "language": null
     },
     {
