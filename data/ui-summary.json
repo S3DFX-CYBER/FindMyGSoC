@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-03T01:59:26.518Z",
+  "generatedAt": "2026-12-04T04:06:26.029Z",
   "totalIssues": 129,
   "totalOrgs": 57,
-  "totalLabels": 183,
+  "totalLabels": 190,
   "topOrganizations": [
-    "OpenAstronomy",
     "Oppia Foundation",
-    "OpenELIS Global",
-    "rocket.chat",
+    "Submitty",
+    "LLVM Compiler Infrastructure",
+    "GNU Radio",
     "Meshery",
-    "AnkiDroid",
-    "stdlib",
+    "checkstyle",
+    "rocket.chat",
     "FreeCAD",
-    "AFLplusplus",
-    "checkstyle"
+    "Rizin",
+    "cBioPortal for Cancer Genomics"
   ]
 }
