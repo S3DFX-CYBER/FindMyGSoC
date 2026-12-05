@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-04T04:06:26.029Z",
+  "generatedAt": "2026-12-05T11:44:40.939Z",
   "totalIssues": 129,
   "totalOrgs": 57,
-  "totalLabels": 190,
+  "totalLabels": 182,
   "topOrganizations": [
+    "FreeCAD",
+    "checkstyle",
     "Oppia Foundation",
-    "Submitty",
     "LLVM Compiler Infrastructure",
+    "The Julia Language",
+    "stdlib",
+    "Submitty",
     "GNU Radio",
     "Meshery",
-    "checkstyle",
-    "rocket.chat",
-    "FreeCAD",
-    "Rizin",
-    "cBioPortal for Cancer Genomics"
+    "rocket.chat"
   ]
 }

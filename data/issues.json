@@ -1,25 +1,215 @@
 {
-  "updated_at": "2026-12-04T04:06:25.993Z",
+  "updated_at": "2026-12-05T11:44:40.901Z",
   "source_org_count": 183,
   "checked_org_count": 183,
   "total_issues": 129,
   "issues": [
     {
+      "org": "FreeCAD",
+      "github": "FreeCAD/FreeCAD",
+      "logo": "https://avatars.githubusercontent.com/FreeCAD",
+      "title": "Angular deflection property should not be interpreted immediately while typing",
+      "url": "https://github.com/FreeCAD/FreeCAD/issues/31047",
+      "repo": "FreeCAD/FreeCAD",
+      "labels": [
+        "Mod: Core",
+        "Topic: User Interface",
+        "Good first issue"
+      ],
+      "comments": 2,
+      "created_at": "2026-06-29T15:56:02Z",
+      "updated_at": "2026-12-05T09:36:34Z",
+      "language": null
+    },
+    {
+      "org": "checkstyle",
+      "github": "checkstyle/checkstyle",
+      "logo": "https://avatars.githubusercontent.com/checkstyle",
+      "title": "Extend violationBetweenAnnotationAndMethod and violationBetweenJavadocAndMethod xpath to catch comments outside MODIFIERS",
+      "url": "https://github.com/checkstyle/checkstyle/issues/22775",
+      "repo": "checkstyle/checkstyle",
+      "labels": [
+        "approved",
+        "miscellaneous",
+        "good first issue"
+      ],
+      "comments": 40,
+      "created_at": "2026-11-14T15:00:58Z",
+      "updated_at": "2026-12-05T08:08:39Z",
+      "language": null
+    },
+    {
       "org": "Oppia Foundation",
       "github": "oppia/oppia",
       "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "[Feature Request]: Add tests to fully cover all branches of the backend code.",
-      "url": "https://github.com/oppia/oppia/issues/21308",
+      "title": "Implement missing domain objects with full `validate()` function.",
+      "url": "https://github.com/oppia/oppia/issues/21970",
       "repo": "oppia/oppia",
       "labels": [
+        "backend",
         "good first issue",
         "enhancement",
         "Impact: Medium",
         "Work: Low"
       ],
-      "comments": 285,
-      "created_at": "2024-11-20T12:43:35Z",
-      "updated_at": "2026-12-04T04:05:02Z",
+      "comments": 305,
+      "created_at": "2025-02-21T13:47:28Z",
+      "updated_at": "2026-12-05T07:17:21Z",
+      "language": null
+    },
+    {
+      "org": "LLVM Compiler Infrastructure",
+      "github": "llvm/llvm-project",
+      "logo": "https://avatars.githubusercontent.com/llvm",
+      "title": "[libc] Request for Annex K via `__STDC_WANT_LIB_EXT1__` doesn't work as expected",
+      "url": "https://github.com/llvm/llvm-project/issues/195276",
+      "repo": "llvm/llvm-project",
+      "labels": [
+        "good first issue",
+        "libc"
+      ],
+      "comments": 12,
+      "created_at": "2026-05-01T15:22:00Z",
+      "updated_at": "2026-12-05T07:14:50Z",
+      "language": null
+    },
+    {
+      "org": "The Julia Language",
+      "github": "JuliaLang/julia",
+      "logo": "https://avatars.githubusercontent.com/JuliaLang",
+      "title": "Granular `@fastmath` flags",
+      "url": "https://github.com/JuliaLang/julia/issues/49890",
+      "repo": "JuliaLang/julia",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "feature"
+      ],
+      "comments": 3,
+      "created_at": "2023-05-19T14:45:47Z",
+      "updated_at": "2026-12-05T06:16:35Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "[Feature Request]: Migrate acceptance tests for translation-reviewer from Puppeteer to Playwright",
+      "url": "https://github.com/oppia/oppia/issues/26841",
+      "repo": "oppia/oppia",
+      "labels": [
+        "good first issue",
+        "enhancement",
+        "Impact: Medium",
+        "Work: Medium"
+      ],
+      "comments": 8,
+      "created_at": "2026-07-19T16:11:09Z",
+      "updated_at": "2026-12-05T05:26:09Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "[Feature Request]: Migrate acceptance tests for curriculum-admin from Puppeteer to Playwright",
+      "url": "https://github.com/oppia/oppia/issues/26820",
+      "repo": "oppia/oppia",
+      "labels": [
+        "good first issue",
+        "enhancement",
+        "Impact: Medium",
+        "Work: Medium"
+      ],
+      "comments": 17,
+      "created_at": "2026-07-18T19:08:55Z",
+      "updated_at": "2026-12-05T05:19:50Z",
+      "language": null
+    },
+    {
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "Fix JavaScript lint errors",
+      "url": "https://github.com/stdlib-js/stdlib/issues/17167",
+      "repo": "stdlib-js/stdlib",
+      "labels": [
+        "Good First Issue"
+      ],
+      "comments": 1,
+      "created_at": "2026-12-05T00:09:34Z",
+      "updated_at": "2026-12-05T00:09:44Z",
+      "language": null
+    },
+    {
+      "org": "FreeCAD",
+      "github": "FreeCAD/FreeCAD",
+      "logo": "https://avatars.githubusercontent.com/FreeCAD",
+      "title": "[TechDraw] Surface Finish Symbol value cannot be changed",
+      "url": "https://github.com/FreeCAD/FreeCAD/issues/34450",
+      "repo": "FreeCAD/FreeCAD",
+      "labels": [
+        "Mod: TechDraw",
+        "Good first issue"
+      ],
+      "comments": 3,
+      "created_at": "2026-11-16T03:46:34Z",
+      "updated_at": "2026-12-04T19:21:21Z",
+      "language": null
+    },
+    {
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "Fix JavaScript lint errors",
+      "url": "https://github.com/stdlib-js/stdlib/issues/11936",
+      "repo": "stdlib-js/stdlib",
+      "labels": [
+        "Good First Issue"
+      ],
+      "comments": 4,
+      "created_at": "2026-05-05T00:29:16Z",
+      "updated_at": "2026-12-04T14:16:44Z",
+      "language": null
+    },
+    {
+      "org": "Submitty",
+      "github": "Submitty/Submitty",
+      "logo": "https://avatars.githubusercontent.com/Submitty",
+      "title": "peer participation for team gradeables",
+      "url": "https://github.com/Submitty/Submitty/issues/13750",
+      "repo": "Submitty/Submitty",
+      "labels": [
+        "bug",
+        "enhancement / feature request",
+        "TA Grading / TA UI",
+        "good first issue",
+        "Submission / Team Submission",
+        "Peer Grading"
+      ],
+      "comments": 2,
+      "created_at": "2026-12-03T23:21:02Z",
+      "updated_at": "2026-12-04T13:01:48Z",
+      "language": null
+    },
+    {
+      "org": "LLVM Compiler Infrastructure",
+      "github": "llvm/llvm-project",
+      "logo": "https://avatars.githubusercontent.com/llvm",
+      "title": "[Clang] Assertion failure in DiagnoseImmediateEscalatingReason: `FD->hasBody() && \"expected the function to have a body\"`",
+      "url": "https://github.com/llvm/llvm-project/issues/176710",
+      "repo": "llvm/llvm-project",
+      "labels": [
+        "good first issue",
+        "clang:frontend",
+        "crash-on-invalid",
+        "generated by fuzzer",
+        "regression:20",
+        "need-regression-test"
+      ],
+      "comments": 8,
+      "created_at": "2026-01-19T09:00:33Z",
+      "updated_at": "2026-12-04T12:31:58Z",
       "language": null
     },
     {
@@ -39,83 +229,6 @@
       "comments": 0,
       "created_at": "2026-12-03T22:40:55Z",
       "updated_at": "2026-12-04T04:01:12Z",
-      "language": null
-    },
-    {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "Backend api service in frontend should return domain object instead of dict",
-      "url": "https://github.com/oppia/oppia/issues/8015",
-      "repo": "oppia/oppia",
-      "labels": [
-        "frontend",
-        "good first issue",
-        "code-health",
-        "Impact: Low -- ONLY DO IF GOOD FIRST ISSUE",
-        "Work: Low"
-      ],
-      "comments": 119,
-      "created_at": "2019-11-16T15:02:28Z",
-      "updated_at": "2026-12-04T02:35:12Z",
-      "language": null
-    },
-    {
-      "org": "LLVM Compiler Infrastructure",
-      "github": "llvm/llvm-project",
-      "logo": "https://avatars.githubusercontent.com/llvm",
-      "title": "[Clang] Assertion failure in DiagnoseImmediateEscalatingReason: `FD->hasBody() && \"expected the function to have a body\"`",
-      "url": "https://github.com/llvm/llvm-project/issues/176710",
-      "repo": "llvm/llvm-project",
-      "labels": [
-        "good first issue",
-        "clang:frontend",
-        "crash-on-invalid",
-        "generated by fuzzer",
-        "regression:20",
-        "need-regression-test"
-      ],
-      "comments": 7,
-      "created_at": "2026-01-19T09:00:33Z",
-      "updated_at": "2026-12-03T23:29:29Z",
-      "language": null
-    },
-    {
-      "org": "Submitty",
-      "github": "Submitty/Submitty",
-      "logo": "https://avatars.githubusercontent.com/Submitty",
-      "title": "peer participation for team gradeables",
-      "url": "https://github.com/Submitty/Submitty/issues/13750",
-      "repo": "Submitty/Submitty",
-      "labels": [
-        "bug",
-        "enhancement / feature request",
-        "TA Grading / TA UI",
-        "good first issue",
-        "Submission / Team Submission",
-        "Peer Grading"
-      ],
-      "comments": 0,
-      "created_at": "2026-12-03T23:21:02Z",
-      "updated_at": "2026-12-03T23:21:02Z",
-      "language": null
-    },
-    {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "[Feature Request]: Migrate acceptance tests for translation-coordinator from Puppeteer to Playwright",
-      "url": "https://github.com/oppia/oppia/issues/26840",
-      "repo": "oppia/oppia",
-      "labels": [
-        "good first issue",
-        "enhancement",
-        "Impact: Medium",
-        "Work: Medium"
-      ],
-      "comments": 15,
-      "created_at": "2026-07-19T16:10:14Z",
-      "updated_at": "2026-12-03T20:28:31Z",
       "language": null
     },
     {
@@ -174,23 +287,6 @@
       "language": null
     },
     {
-      "org": "checkstyle",
-      "github": "checkstyle/checkstyle",
-      "logo": "https://avatars.githubusercontent.com/checkstyle",
-      "title": "Extend violationBetweenAnnotationAndMethod and violationBetweenJavadocAndMethod xpath to catch comments outside MODIFIERS",
-      "url": "https://github.com/checkstyle/checkstyle/issues/22775",
-      "repo": "checkstyle/checkstyle",
-      "labels": [
-        "approved",
-        "miscellaneous",
-        "good first issue"
-      ],
-      "comments": 38,
-      "created_at": "2026-11-14T15:00:58Z",
-      "updated_at": "2026-12-03T17:24:56Z",
-      "language": null
-    },
-    {
       "org": "LLVM Compiler Infrastructure",
       "github": "llvm/llvm-project",
       "logo": "https://avatars.githubusercontent.com/llvm",
@@ -240,27 +336,6 @@
       "comments": 26,
       "created_at": "2015-09-26T17:31:38Z",
       "updated_at": "2026-12-03T16:54:22Z",
-      "language": null
-    },
-    {
-      "org": "LLVM Compiler Infrastructure",
-      "github": "llvm/llvm-project",
-      "logo": "https://avatars.githubusercontent.com/llvm",
-      "title": "[Clang] Assertion failure in SemaInit.cpp when parsing variable declaration with empty __asm__ label and parenthesized initializer",
-      "url": "https://github.com/llvm/llvm-project/issues/205320",
-      "repo": "llvm/llvm-project",
-      "labels": [
-        "good first issue",
-        "c",
-        "clang:frontend",
-        "confirmed",
-        "crash",
-        "inline-asm",
-        "need-regression-test"
-      ],
-      "comments": 11,
-      "created_at": "2026-06-23T11:42:48Z",
-      "updated_at": "2026-12-03T16:53:17Z",
       "language": null
     },
     {
@@ -441,40 +516,6 @@
       "language": null
     },
     {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/78e0cfd8b6c0429a443b07fd39fa9dd53bf44d23/lib/node_modules/%40stdlib/lapack/base/dgttrf/lib/base.js#L75",
-      "url": "https://github.com/stdlib-js/stdlib/issues/17032",
-      "repo": "stdlib-js/stdlib",
-      "labels": [
-        "Good First Issue"
-      ],
-      "comments": 4,
-      "created_at": "2026-12-01T02:18:52Z",
-      "updated_at": "2026-12-02T10:09:39Z",
-      "language": null
-    },
-    {
-      "org": "FreeCAD",
-      "github": "FreeCAD/FreeCAD",
-      "logo": "https://avatars.githubusercontent.com/FreeCAD",
-      "title": "Core: `FreeCAD.closeDocument(name)` if name contains minus symbol ie `-`",
-      "url": "https://github.com/FreeCAD/FreeCAD/issues/15966",
-      "repo": "FreeCAD/FreeCAD",
-      "labels": [
-        "Type: Bug",
-        "Mod: Core",
-        "Good first issue",
-        "Status: Confirmed",
-        "Help wanted"
-      ],
-      "comments": 13,
-      "created_at": "2024-08-19T11:18:16Z",
-      "updated_at": "2026-12-02T00:31:22Z",
-      "language": null
-    },
-    {
       "org": "AFLplusplus",
       "github": "AFLplusplus/AFLplusplus",
       "logo": "https://avatars.githubusercontent.com/AFLplusplus",
@@ -526,21 +567,6 @@
       "language": null
     },
     {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "Fix broken Markdown link: http://patrimoine.enpc.fr/document/ENPC01_Fol_10975?image=54#bibnum",
-      "url": "https://github.com/stdlib-js/stdlib/issues/17028",
-      "repo": "stdlib-js/stdlib",
-      "labels": [
-        "Good First Issue"
-      ],
-      "comments": 1,
-      "created_at": "2026-12-01T02:18:37Z",
-      "updated_at": "2026-12-01T02:18:45Z",
-      "language": null
-    },
-    {
       "org": "Submitty",
       "github": "Submitty/Submitty",
       "logo": "https://avatars.githubusercontent.com/Submitty",
@@ -589,23 +615,6 @@
       "comments": 9,
       "created_at": "2021-08-19T18:18:25Z",
       "updated_at": "2026-11-30T05:35:17Z",
-      "language": null
-    },
-    {
-      "org": "FreeCAD",
-      "github": "FreeCAD/FreeCAD",
-      "logo": "https://avatars.githubusercontent.com/FreeCAD",
-      "title": "macOS: Finder Open With / double-click only opens .FCStd, not other supported types",
-      "url": "https://github.com/FreeCAD/FreeCAD/issues/34675",
-      "repo": "FreeCAD/FreeCAD",
-      "labels": [
-        "Mod: Core",
-        "Good first issue",
-        "OS: macOS"
-      ],
-      "comments": 0,
-      "created_at": "2026-11-28T14:35:59Z",
-      "updated_at": "2026-11-29T09:29:56Z",
       "language": null
     },
     {
@@ -1237,22 +1246,6 @@
       "comments": 11,
       "created_at": "2020-01-30T10:30:04Z",
       "updated_at": "2026-11-16T13:49:03Z",
-      "language": null
-    },
-    {
-      "org": "The Julia Language",
-      "github": "JuliaLang/julia",
-      "logo": "https://avatars.githubusercontent.com/JuliaLang",
-      "title": "Improving MethodError message for anonymous functions",
-      "url": "https://github.com/JuliaLang/julia/issues/56325",
-      "repo": "JuliaLang/julia",
-      "labels": [
-        "good first issue",
-        "error messages"
-      ],
-      "comments": 11,
-      "created_at": "2024-10-25T12:52:59Z",
-      "updated_at": "2026-11-13T13:05:26Z",
       "language": null
     },
     {
