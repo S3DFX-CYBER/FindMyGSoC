@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-05T11:44:40.939Z",
-  "totalIssues": 129,
-  "totalOrgs": 57,
-  "totalLabels": 182,
+  "generatedAt": "2026-12-06T11:42:29.570Z",
+  "totalIssues": 128,
+  "totalOrgs": 56,
+  "totalLabels": 175,
   "topOrganizations": [
     "FreeCAD",
-    "checkstyle",
     "Oppia Foundation",
+    "AnkiDroid",
+    "Kiwix",
+    "Open Food Facts",
     "LLVM Compiler Infrastructure",
+    "Submitty",
     "The Julia Language",
     "stdlib",
-    "Submitty",
-    "GNU Radio",
-    "Meshery",
-    "rocket.chat"
+    "GNU Radio"
   ]
 }

@@ -1,60 +1,253 @@
 {
-  "updated_at": "2026-12-05T11:44:40.901Z",
+  "updated_at": "2026-12-06T11:42:29.522Z",
   "source_org_count": 183,
   "checked_org_count": 183,
-  "total_issues": 129,
+  "total_issues": 128,
   "issues": [
     {
       "org": "FreeCAD",
       "github": "FreeCAD/FreeCAD",
       "logo": "https://avatars.githubusercontent.com/FreeCAD",
-      "title": "Angular deflection property should not be interpreted immediately while typing",
-      "url": "https://github.com/FreeCAD/FreeCAD/issues/31047",
+      "title": "Draft: svgDiscretization is obsolete",
+      "url": "https://github.com/FreeCAD/FreeCAD/issues/12735",
       "repo": "FreeCAD/FreeCAD",
       "labels": [
-        "Mod: Core",
-        "Topic: User Interface",
-        "Good first issue"
+        "Mod: Draft",
+        "Good first issue",
+        "File format: SVG",
+        "no-auto-close"
       ],
-      "comments": 2,
-      "created_at": "2026-06-29T15:56:02Z",
-      "updated_at": "2026-12-05T09:36:34Z",
-      "language": null
-    },
-    {
-      "org": "checkstyle",
-      "github": "checkstyle/checkstyle",
-      "logo": "https://avatars.githubusercontent.com/checkstyle",
-      "title": "Extend violationBetweenAnnotationAndMethod and violationBetweenJavadocAndMethod xpath to catch comments outside MODIFIERS",
-      "url": "https://github.com/checkstyle/checkstyle/issues/22775",
-      "repo": "checkstyle/checkstyle",
-      "labels": [
-        "approved",
-        "miscellaneous",
-        "good first issue"
-      ],
-      "comments": 40,
-      "created_at": "2026-11-14T15:00:58Z",
-      "updated_at": "2026-12-05T08:08:39Z",
+      "comments": 4,
+      "created_at": "2024-03-04T03:12:31Z",
+      "updated_at": "2026-12-06T11:39:56Z",
       "language": null
     },
     {
       "org": "Oppia Foundation",
       "github": "oppia/oppia",
       "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "Implement missing domain objects with full `validate()` function.",
-      "url": "https://github.com/oppia/oppia/issues/21970",
+      "title": "[Feature Request]: Migrate acceptance tests for topic-manager from Puppeteer to Playwright",
+      "url": "https://github.com/oppia/oppia/issues/26736",
       "repo": "oppia/oppia",
       "labels": [
-        "backend",
+        "good first issue",
+        "Impact: Medium",
+        "Work: Low"
+      ],
+      "comments": 30,
+      "created_at": "2026-07-12T06:17:23Z",
+      "updated_at": "2026-12-06T11:13:27Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "Implement validation job for prod models inheriting from base models",
+      "url": "https://github.com/oppia/oppia/issues/21869",
+      "repo": "oppia/oppia",
+      "labels": [
+        "good first issue",
+        "enhancement",
+        "Impact: High",
+        "Work: Medium"
+      ],
+      "comments": 84,
+      "created_at": "2025-02-06T18:01:49Z",
+      "updated_at": "2026-12-06T10:39:58Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "[Feature Request]: Add tests to fully cover all branches of the backend code.",
+      "url": "https://github.com/oppia/oppia/issues/21308",
+      "repo": "oppia/oppia",
+      "labels": [
         "good first issue",
         "enhancement",
         "Impact: Medium",
         "Work: Low"
       ],
-      "comments": 305,
-      "created_at": "2025-02-21T13:47:28Z",
-      "updated_at": "2026-12-05T07:17:21Z",
+      "comments": 286,
+      "created_at": "2024-11-20T12:43:35Z",
+      "updated_at": "2026-12-06T10:11:53Z",
+      "language": null
+    },
+    {
+      "org": "AnkiDroid",
+      "github": "ankidroid/Anki-Android",
+      "logo": "https://avatars.githubusercontent.com/ankidroid",
+      "title": "[Cleanup]: Add Tests to the code (`@NeedsTest`)",
+      "url": "https://github.com/ankidroid/Anki-Android/issues/13283",
+      "repo": "ankidroid/Anki-Android",
+      "labels": [
+        "Good First Issue",
+        "Keep Open",
+        "Tests"
+      ],
+      "comments": 41,
+      "created_at": "2023-02-16T21:39:59Z",
+      "updated_at": "2026-12-06T09:48:28Z",
+      "language": null
+    },
+    {
+      "org": "Kiwix",
+      "github": "kiwix/kiwix-android",
+      "logo": "https://avatars.githubusercontent.com/kiwix",
+      "title": "Settings: \"Download content only via WiFi\" repeats its title as the summary",
+      "url": "https://github.com/kiwix/kiwix-android/issues/5305",
+      "repo": "kiwix/kiwix-android",
+      "labels": [
+        "enhancement",
+        "good first issue"
+      ],
+      "comments": 6,
+      "created_at": "2026-11-19T11:29:42Z",
+      "updated_at": "2026-12-06T09:45:47Z",
+      "language": null
+    },
+    {
+      "org": "FreeCAD",
+      "github": "FreeCAD/FreeCAD",
+      "logo": "https://avatars.githubusercontent.com/FreeCAD",
+      "title": "Migrate to using Qt PDF library since current PDF import loads as image (and not as a real document)",
+      "url": "https://github.com/FreeCAD/FreeCAD/issues/14520",
+      "repo": "FreeCAD/FreeCAD",
+      "labels": [
+        "Type: Bug",
+        "Mod: Core",
+        "Good first issue",
+        "Type: Has workaround",
+        "File format: PDF",
+        "Status: Stale"
+      ],
+      "comments": 25,
+      "created_at": "2024-06-05T15:55:55Z",
+      "updated_at": "2026-12-06T08:51:49Z",
+      "language": null
+    },
+    {
+      "org": "FreeCAD",
+      "github": "FreeCAD/FreeCAD",
+      "logo": "https://avatars.githubusercontent.com/FreeCAD",
+      "title": "[TechDraw] Surface Finish Symbol value cannot be changed",
+      "url": "https://github.com/FreeCAD/FreeCAD/issues/34450",
+      "repo": "FreeCAD/FreeCAD",
+      "labels": [
+        "Mod: TechDraw",
+        "Good first issue"
+      ],
+      "comments": 4,
+      "created_at": "2026-11-16T03:46:34Z",
+      "updated_at": "2026-12-06T04:07:09Z",
+      "language": null
+    },
+    {
+      "org": "Open Food Facts",
+      "github": "openfoodfacts/openfoodfacts-server",
+      "logo": "https://avatars.githubusercontent.com/openfoodfacts",
+      "title": "Add a badge on an account to mention it's a producer account",
+      "url": "https://github.com/openfoodfacts/openfoodfacts-server/issues/9603",
+      "repo": "openfoodfacts/openfoodfacts-server",
+      "labels": [
+        "good first issue",
+        "🏭 Producers Platform"
+      ],
+      "comments": 12,
+      "created_at": "2023-12-28T12:28:46Z",
+      "updated_at": "2026-12-05T20:49:03Z",
+      "language": null
+    },
+    {
+      "org": "Open Food Facts",
+      "github": "openfoodfacts/openfoodfacts-server",
+      "logo": "https://avatars.githubusercontent.com/openfoodfacts",
+      "title": "Move all images to the deleted folder when product is deleted without deleting individual images first",
+      "url": "https://github.com/openfoodfacts/openfoodfacts-server/issues/9794",
+      "repo": "openfoodfacts/openfoodfacts-server",
+      "labels": [
+        "good first issue",
+        "👮 Moderation"
+      ],
+      "comments": 13,
+      "created_at": "2024-02-13T11:13:14Z",
+      "updated_at": "2026-12-05T18:32:12Z",
+      "language": null
+    },
+    {
+      "org": "Open Food Facts",
+      "github": "openfoodfacts/openfoodfacts-server",
+      "logo": "https://avatars.githubusercontent.com/openfoodfacts",
+      "title": "Really remove pictures when deleted by admins/moderators",
+      "url": "https://github.com/openfoodfacts/openfoodfacts-server/issues/6240",
+      "repo": "openfoodfacts/openfoodfacts-server",
+      "labels": [
+        "good first issue",
+        "🖼️ Images",
+        "⏰ Stale"
+      ],
+      "comments": 6,
+      "created_at": "2022-01-04T10:58:49Z",
+      "updated_at": "2026-12-05T18:25:40Z",
+      "language": null
+    },
+    {
+      "org": "LLVM Compiler Infrastructure",
+      "github": "llvm/llvm-project",
+      "logo": "https://avatars.githubusercontent.com/llvm",
+      "title": "[AArch64] Misaligned nontemporal load/store lower to LDNP/STNP with -strict-align enabled",
+      "url": "https://github.com/llvm/llvm-project/issues/245953",
+      "repo": "llvm/llvm-project",
+      "labels": [
+        "good first issue",
+        "backend:AArch64",
+        "miscompilation"
+      ],
+      "comments": 4,
+      "created_at": "2026-11-25T10:15:28Z",
+      "updated_at": "2026-12-05T17:20:11Z",
+      "language": null
+    },
+    {
+      "org": "Submitty",
+      "github": "Submitty/Submitty",
+      "logo": "https://avatars.githubusercontent.com/Submitty",
+      "title": "peer participation for team gradeables",
+      "url": "https://github.com/Submitty/Submitty/issues/13750",
+      "repo": "Submitty/Submitty",
+      "labels": [
+        "bug",
+        "enhancement / feature request",
+        "TA Grading / TA UI",
+        "good first issue",
+        "Submission / Team Submission",
+        "Peer Grading"
+      ],
+      "comments": 3,
+      "created_at": "2026-12-03T23:21:02Z",
+      "updated_at": "2026-12-05T16:58:04Z",
+      "language": null
+    },
+    {
+      "org": "LLVM Compiler Infrastructure",
+      "github": "llvm/llvm-project",
+      "logo": "https://avatars.githubusercontent.com/llvm",
+      "title": "[Clang] Assertion failure in DiagnoseImmediateEscalatingReason: `FD->hasBody() && \"expected the function to have a body\"`",
+      "url": "https://github.com/llvm/llvm-project/issues/176710",
+      "repo": "llvm/llvm-project",
+      "labels": [
+        "good first issue",
+        "clang:frontend",
+        "crash-on-invalid",
+        "generated by fuzzer",
+        "regression:20",
+        "need-regression-test"
+      ],
+      "comments": 8,
+      "created_at": "2026-01-19T09:00:33Z",
+      "updated_at": "2026-12-05T15:52:13Z",
       "language": null
     },
     {
@@ -91,42 +284,6 @@
       "language": null
     },
     {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "[Feature Request]: Migrate acceptance tests for translation-reviewer from Puppeteer to Playwright",
-      "url": "https://github.com/oppia/oppia/issues/26841",
-      "repo": "oppia/oppia",
-      "labels": [
-        "good first issue",
-        "enhancement",
-        "Impact: Medium",
-        "Work: Medium"
-      ],
-      "comments": 8,
-      "created_at": "2026-07-19T16:11:09Z",
-      "updated_at": "2026-12-05T05:26:09Z",
-      "language": null
-    },
-    {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "[Feature Request]: Migrate acceptance tests for curriculum-admin from Puppeteer to Playwright",
-      "url": "https://github.com/oppia/oppia/issues/26820",
-      "repo": "oppia/oppia",
-      "labels": [
-        "good first issue",
-        "enhancement",
-        "Impact: Medium",
-        "Work: Medium"
-      ],
-      "comments": 17,
-      "created_at": "2026-07-18T19:08:55Z",
-      "updated_at": "2026-12-05T05:19:50Z",
-      "language": null
-    },
-    {
       "org": "stdlib",
       "github": "stdlib-js/stdlib",
       "logo": "https://avatars.githubusercontent.com/stdlib-js",
@@ -142,22 +299,6 @@
       "language": null
     },
     {
-      "org": "FreeCAD",
-      "github": "FreeCAD/FreeCAD",
-      "logo": "https://avatars.githubusercontent.com/FreeCAD",
-      "title": "[TechDraw] Surface Finish Symbol value cannot be changed",
-      "url": "https://github.com/FreeCAD/FreeCAD/issues/34450",
-      "repo": "FreeCAD/FreeCAD",
-      "labels": [
-        "Mod: TechDraw",
-        "Good first issue"
-      ],
-      "comments": 3,
-      "created_at": "2026-11-16T03:46:34Z",
-      "updated_at": "2026-12-04T19:21:21Z",
-      "language": null
-    },
-    {
       "org": "stdlib",
       "github": "stdlib-js/stdlib",
       "logo": "https://avatars.githubusercontent.com/stdlib-js",
@@ -170,65 +311,6 @@
       "comments": 4,
       "created_at": "2026-05-05T00:29:16Z",
       "updated_at": "2026-12-04T14:16:44Z",
-      "language": null
-    },
-    {
-      "org": "Submitty",
-      "github": "Submitty/Submitty",
-      "logo": "https://avatars.githubusercontent.com/Submitty",
-      "title": "peer participation for team gradeables",
-      "url": "https://github.com/Submitty/Submitty/issues/13750",
-      "repo": "Submitty/Submitty",
-      "labels": [
-        "bug",
-        "enhancement / feature request",
-        "TA Grading / TA UI",
-        "good first issue",
-        "Submission / Team Submission",
-        "Peer Grading"
-      ],
-      "comments": 2,
-      "created_at": "2026-12-03T23:21:02Z",
-      "updated_at": "2026-12-04T13:01:48Z",
-      "language": null
-    },
-    {
-      "org": "LLVM Compiler Infrastructure",
-      "github": "llvm/llvm-project",
-      "logo": "https://avatars.githubusercontent.com/llvm",
-      "title": "[Clang] Assertion failure in DiagnoseImmediateEscalatingReason: `FD->hasBody() && \"expected the function to have a body\"`",
-      "url": "https://github.com/llvm/llvm-project/issues/176710",
-      "repo": "llvm/llvm-project",
-      "labels": [
-        "good first issue",
-        "clang:frontend",
-        "crash-on-invalid",
-        "generated by fuzzer",
-        "regression:20",
-        "need-regression-test"
-      ],
-      "comments": 8,
-      "created_at": "2026-01-19T09:00:33Z",
-      "updated_at": "2026-12-04T12:31:58Z",
-      "language": null
-    },
-    {
-      "org": "Submitty",
-      "github": "Submitty/Submitty",
-      "logo": "https://avatars.githubusercontent.com/Submitty",
-      "title": "Instructor user cannot un-anonymize users on the leaderboard",
-      "url": "https://github.com/Submitty/Submitty/issues/13749",
-      "repo": "Submitty/Submitty",
-      "labels": [
-        "bug",
-        "Autograding",
-        "good first issue",
-        "URGENT / PRIORITY",
-        "Instructor UI"
-      ],
-      "comments": 0,
-      "created_at": "2026-12-03T22:40:55Z",
-      "updated_at": "2026-12-04T04:01:12Z",
       "language": null
     },
     {
@@ -287,22 +369,6 @@
       "language": null
     },
     {
-      "org": "LLVM Compiler Infrastructure",
-      "github": "llvm/llvm-project",
-      "logo": "https://avatars.githubusercontent.com/llvm",
-      "title": "Clang elides the wrong part of the template type in error message.",
-      "url": "https://github.com/llvm/llvm-project/issues/180046",
-      "repo": "llvm/llvm-project",
-      "labels": [
-        "good first issue",
-        "clang:frontend"
-      ],
-      "comments": 15,
-      "created_at": "2026-02-05T22:24:15Z",
-      "updated_at": "2026-12-03T17:24:42Z",
-      "language": null
-    },
-    {
       "org": "rocket.chat",
       "github": "RocketChat/Rocket.Chat",
       "logo": "https://avatars.githubusercontent.com/RocketChat",
@@ -353,24 +419,6 @@
       "comments": 19,
       "created_at": "2016-04-18T20:41:25Z",
       "updated_at": "2026-12-03T16:52:11Z",
-      "language": null
-    },
-    {
-      "org": "FreeCAD",
-      "github": "FreeCAD/FreeCAD",
-      "logo": "https://avatars.githubusercontent.com/FreeCAD",
-      "title": "Draft: svgDiscretization is obsolete",
-      "url": "https://github.com/FreeCAD/FreeCAD/issues/12735",
-      "repo": "FreeCAD/FreeCAD",
-      "labels": [
-        "Mod: Draft",
-        "Good first issue",
-        "File format: SVG",
-        "no-auto-close"
-      ],
-      "comments": 3,
-      "created_at": "2024-03-04T03:12:31Z",
-      "updated_at": "2026-12-03T10:25:26Z",
       "language": null
     },
     {
@@ -670,22 +718,6 @@
       "language": null
     },
     {
-      "org": "Kiwix",
-      "github": "kiwix/kiwix-android",
-      "logo": "https://avatars.githubusercontent.com/kiwix",
-      "title": "Settings: \"Download content only via WiFi\" repeats its title as the summary",
-      "url": "https://github.com/kiwix/kiwix-android/issues/5305",
-      "repo": "kiwix/kiwix-android",
-      "labels": [
-        "enhancement",
-        "good first issue"
-      ],
-      "comments": 4,
-      "created_at": "2026-11-19T11:29:42Z",
-      "updated_at": "2026-11-27T12:27:31Z",
-      "language": null
-    },
-    {
       "org": "The OpenROAD Initiative",
       "github": "The-OpenROAD-Project/OpenROAD",
       "logo": "https://avatars.githubusercontent.com/The-OpenROAD-Project",
@@ -719,23 +751,6 @@
       "comments": 3,
       "created_at": "2026-02-28T01:34:46Z",
       "updated_at": "2026-11-25T18:55:13Z",
-      "language": null
-    },
-    {
-      "org": "AnkiDroid",
-      "github": "ankidroid/Anki-Android",
-      "logo": "https://avatars.githubusercontent.com/ankidroid",
-      "title": "[Cleanup]: Add Tests to the code (`@NeedsTest`)",
-      "url": "https://github.com/ankidroid/Anki-Android/issues/13283",
-      "repo": "ankidroid/Anki-Android",
-      "labels": [
-        "Good First Issue",
-        "Keep Open",
-        "Tests"
-      ],
-      "comments": 40,
-      "created_at": "2023-02-16T21:39:59Z",
-      "updated_at": "2026-11-25T14:48:40Z",
       "language": null
     },
     {
@@ -815,25 +830,6 @@
       "comments": 7,
       "created_at": "2021-04-21T13:07:19Z",
       "updated_at": "2026-11-25T12:50:10Z",
-      "language": null
-    },
-    {
-      "org": "Open Food Facts",
-      "github": "openfoodfacts/openfoodfacts-server",
-      "logo": "https://avatars.githubusercontent.com/openfoodfacts",
-      "title": "Add the search term in the result page",
-      "url": "https://github.com/openfoodfacts/openfoodfacts-server/issues/5172",
-      "repo": "openfoodfacts/openfoodfacts-server",
-      "labels": [
-        "🔎  Search",
-        "good first issue",
-        "Template::Toolkit",
-        "🔎 Advanced Search",
-        "⏰ Stale"
-      ],
-      "comments": 9,
-      "created_at": "2021-04-24T09:08:36Z",
-      "updated_at": "2026-11-25T11:53:26Z",
       "language": null
     },
     {
@@ -922,6 +918,23 @@
       "language": null
     },
     {
+      "org": "Submitty",
+      "github": "Submitty/Submitty",
+      "logo": "https://avatars.githubusercontent.com/Submitty",
+      "title": "\"who got what mark\" + I graded them",
+      "url": "https://github.com/Submitty/Submitty/issues/13671",
+      "repo": "Submitty/Submitty",
+      "labels": [
+        "enhancement / feature request",
+        "TA Grading / TA UI",
+        "good first issue"
+      ],
+      "comments": 3,
+      "created_at": "2026-11-21T03:22:28Z",
+      "updated_at": "2026-11-24T10:18:06Z",
+      "language": null
+    },
+    {
       "org": "preCICE",
       "github": "precice/precice",
       "logo": "https://avatars.githubusercontent.com/precice",
@@ -968,22 +981,6 @@
       "comments": 7,
       "created_at": "2026-08-06T11:39:39Z",
       "updated_at": "2026-11-23T18:38:09Z",
-      "language": null
-    },
-    {
-      "org": "Open Food Facts",
-      "github": "openfoodfacts/openfoodfacts-server",
-      "logo": "https://avatars.githubusercontent.com/openfoodfacts",
-      "title": "Move all images to the deleted folder when product is deleted without deleting individual images first",
-      "url": "https://github.com/openfoodfacts/openfoodfacts-server/issues/9794",
-      "repo": "openfoodfacts/openfoodfacts-server",
-      "labels": [
-        "good first issue",
-        "👮 Moderation"
-      ],
-      "comments": 12,
-      "created_at": "2024-02-13T11:13:14Z",
-      "updated_at": "2026-11-23T14:49:43Z",
       "language": null
     },
     {
@@ -1035,26 +1032,6 @@
       "comments": 2,
       "created_at": "2025-06-20T05:56:29Z",
       "updated_at": "2026-11-22T08:50:24Z",
-      "language": null
-    },
-    {
-      "org": "Open Food Facts",
-      "github": "openfoodfacts/openfoodfacts-server",
-      "logo": "https://avatars.githubusercontent.com/openfoodfacts",
-      "title": "\"Comparison to average values of products in the same category\" is unclear",
-      "url": "https://github.com/openfoodfacts/openfoodfacts-server/issues/2497",
-      "repo": "openfoodfacts/openfoodfacts-server",
-      "labels": [
-        "⏲️ 5 minute fix",
-        "averages by categories",
-        "📚 Documentation",
-        "good first issue",
-        "Fixed ?",
-        "🎨 Design"
-      ],
-      "comments": 11,
-      "created_at": "2019-10-28T19:10:56Z",
-      "updated_at": "2026-11-21T17:59:33Z",
       "language": null
     },
     {
