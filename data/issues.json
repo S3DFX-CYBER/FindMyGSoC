@@ -1,9 +1,268 @@
 {
-  "updated_at": "2026-12-06T11:42:29.522Z",
+  "updated_at": "2026-12-07T13:03:39.924Z",
   "source_org_count": 183,
   "checked_org_count": 183,
   "total_issues": 128,
   "issues": [
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "Implement missing domain objects with full `validate()` function.",
+      "url": "https://github.com/oppia/oppia/issues/21970",
+      "repo": "oppia/oppia",
+      "labels": [
+        "backend",
+        "good first issue",
+        "enhancement",
+        "Impact: Medium",
+        "Work: Low"
+      ],
+      "comments": 315,
+      "created_at": "2025-02-21T13:47:28Z",
+      "updated_at": "2026-12-07T12:54:14Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "Implement validation job for prod models inheriting from base models",
+      "url": "https://github.com/oppia/oppia/issues/21869",
+      "repo": "oppia/oppia",
+      "labels": [
+        "good first issue",
+        "enhancement",
+        "Impact: High",
+        "Work: Medium"
+      ],
+      "comments": 87,
+      "created_at": "2025-02-06T18:01:49Z",
+      "updated_at": "2026-12-07T12:52:04Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "[Feature Request]: Add tests to fully cover all branches of the backend code.",
+      "url": "https://github.com/oppia/oppia/issues/21308",
+      "repo": "oppia/oppia",
+      "labels": [
+        "good first issue",
+        "enhancement",
+        "Impact: Medium",
+        "Work: Low"
+      ],
+      "comments": 292,
+      "created_at": "2024-11-20T12:43:35Z",
+      "updated_at": "2026-12-07T12:10:56Z",
+      "language": null
+    },
+    {
+      "org": "AnkiDroid",
+      "github": "ankidroid/Anki-Android",
+      "logo": "https://avatars.githubusercontent.com/ankidroid",
+      "title": "[Cleanup]: Add Tests to the code (`@NeedsTest`)",
+      "url": "https://github.com/ankidroid/Anki-Android/issues/13283",
+      "repo": "ankidroid/Anki-Android",
+      "labels": [
+        "Good First Issue",
+        "Keep Open",
+        "Tests"
+      ],
+      "comments": 44,
+      "created_at": "2023-02-16T21:39:59Z",
+      "updated_at": "2026-12-07T08:37:12Z",
+      "language": null
+    },
+    {
+      "org": "LLVM Compiler Infrastructure",
+      "github": "llvm/llvm-project",
+      "logo": "https://avatars.githubusercontent.com/llvm",
+      "title": "[clang] warn on operator in macro expansion whose operand doesn't lie entirely within the same macro expansion",
+      "url": "https://github.com/llvm/llvm-project/issues/184672",
+      "repo": "llvm/llvm-project",
+      "labels": [
+        "good first issue",
+        "clang:diagnostics"
+      ],
+      "comments": 5,
+      "created_at": "2026-03-04T19:59:34Z",
+      "updated_at": "2026-12-07T08:10:41Z",
+      "language": null
+    },
+    {
+      "org": "ArduPilot",
+      "github": "ArduPilot/ardupilot",
+      "logo": "https://avatars.githubusercontent.com/ArduPilot",
+      "title": "Sub: Vaccuum testing mode with RGB feedback",
+      "url": "https://github.com/ArduPilot/ardupilot/issues/9828",
+      "repo": "ArduPilot/ardupilot",
+      "labels": [
+        "Sub",
+        "good first issue"
+      ],
+      "comments": 6,
+      "created_at": "2018-11-15T14:34:06Z",
+      "updated_at": "2026-12-07T07:00:44Z",
+      "language": null
+    },
+    {
+      "org": "ArduPilot",
+      "github": "ArduPilot/ardupilot",
+      "logo": "https://avatars.githubusercontent.com/ArduPilot",
+      "title": "Copter: easier test of benchtest the parachute",
+      "url": "https://github.com/ArduPilot/ardupilot/issues/2339",
+      "repo": "ArduPilot/ardupilot",
+      "labels": [
+        "Copter",
+        "Safety",
+        "good first issue"
+      ],
+      "comments": 7,
+      "created_at": "2015-05-28T09:00:55Z",
+      "updated_at": "2026-12-07T07:00:03Z",
+      "language": null
+    },
+    {
+      "org": "FreeCAD",
+      "github": "FreeCAD/FreeCAD",
+      "logo": "https://avatars.githubusercontent.com/FreeCAD",
+      "title": "Migrate to using Qt PDF library since current PDF import loads as image (and not as a real document)",
+      "url": "https://github.com/FreeCAD/FreeCAD/issues/14520",
+      "repo": "FreeCAD/FreeCAD",
+      "labels": [
+        "Type: Bug",
+        "Mod: Core",
+        "Good first issue",
+        "Type: Has workaround",
+        "File format: PDF"
+      ],
+      "comments": 25,
+      "created_at": "2024-06-05T15:55:55Z",
+      "updated_at": "2026-12-07T00:25:03Z",
+      "language": null
+    },
+    {
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "Fix JavaScript lint errors",
+      "url": "https://github.com/stdlib-js/stdlib/issues/17222",
+      "repo": "stdlib-js/stdlib",
+      "labels": [
+        "Good First Issue"
+      ],
+      "comments": 1,
+      "created_at": "2026-12-07T00:11:14Z",
+      "updated_at": "2026-12-07T00:11:21Z",
+      "language": null
+    },
+    {
+      "org": "FreeCAD",
+      "github": "FreeCAD/FreeCAD",
+      "logo": "https://avatars.githubusercontent.com/FreeCAD",
+      "title": "UI/UX: Preferences dialog needs some polishing",
+      "url": "https://github.com/FreeCAD/FreeCAD/issues/28272",
+      "repo": "FreeCAD/FreeCAD",
+      "labels": [
+        "Mod: Core",
+        "Topic: User Interface",
+        "Type: Feature",
+        "Good first issue",
+        "Topic: Preferences",
+        "Requires: UI/UX review"
+      ],
+      "comments": 2,
+      "created_at": "2026-03-11T20:29:31Z",
+      "updated_at": "2026-12-06T21:39:25Z",
+      "language": null
+    },
+    {
+      "org": "Rizin",
+      "github": "rizinorg/rizin",
+      "logo": "https://avatars.githubusercontent.com/rizinorg",
+      "title": "Ctrl-U - Flush from cursor to beginning of prompt - Opposite of Ctrl-K",
+      "url": "https://github.com/rizinorg/rizin/issues/581",
+      "repo": "rizinorg/rizin",
+      "labels": [
+        "good first issue",
+        "shell",
+        "dietline"
+      ],
+      "comments": 3,
+      "created_at": "2021-02-10T18:38:34Z",
+      "updated_at": "2026-12-06T20:30:25Z",
+      "language": null
+    },
+    {
+      "org": "Meshery",
+      "github": "meshery/meshery",
+      "logo": "https://avatars.githubusercontent.com/meshery",
+      "title": "[Template] Create an UML Diagram template",
+      "url": "https://github.com/meshery/meshery/issues/12451",
+      "repo": "meshery/meshery",
+      "labels": [
+        "kind/enhancement",
+        "help wanted",
+        "good first issue",
+        "issue/willfix",
+        "component/extensions",
+        "type/visual-design"
+      ],
+      "comments": 14,
+      "created_at": "2024-10-22T14:30:55Z",
+      "updated_at": "2026-12-06T15:35:12Z",
+      "language": null
+    },
+    {
+      "org": "Rizin",
+      "github": "rizinorg/rizin",
+      "logo": "https://avatars.githubusercontent.com/rizinorg",
+      "title": "Add commands examples in the help output",
+      "url": "https://github.com/rizinorg/rizin/issues/3372",
+      "repo": "rizinorg/rizin",
+      "labels": [
+        "documentation",
+        "good first issue",
+        "shell"
+      ],
+      "comments": 11,
+      "created_at": "2023-02-17T09:41:56Z",
+      "updated_at": "2026-12-06T14:38:57Z",
+      "language": null
+    },
+    {
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/develop/docs/misc/built_in_math_bugs.md",
+      "url": "https://github.com/stdlib-js/stdlib/issues/17026",
+      "repo": "stdlib-js/stdlib",
+      "labels": [
+        "Good First Issue"
+      ],
+      "comments": 3,
+      "created_at": "2026-12-01T02:18:24Z",
+      "updated_at": "2026-12-06T13:34:27Z",
+      "language": null
+    },
+    {
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/develop/GOVERNANCE.md",
+      "url": "https://github.com/stdlib-js/stdlib/issues/17025",
+      "repo": "stdlib-js/stdlib",
+      "labels": [
+        "Good First Issue"
+      ],
+      "comments": 2,
+      "created_at": "2026-12-01T02:18:18Z",
+      "updated_at": "2026-12-06T12:28:26Z",
+      "language": null
+    },
     {
       "org": "FreeCAD",
       "github": "FreeCAD/FreeCAD",
@@ -23,76 +282,6 @@
       "language": null
     },
     {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "[Feature Request]: Migrate acceptance tests for topic-manager from Puppeteer to Playwright",
-      "url": "https://github.com/oppia/oppia/issues/26736",
-      "repo": "oppia/oppia",
-      "labels": [
-        "good first issue",
-        "Impact: Medium",
-        "Work: Low"
-      ],
-      "comments": 30,
-      "created_at": "2026-07-12T06:17:23Z",
-      "updated_at": "2026-12-06T11:13:27Z",
-      "language": null
-    },
-    {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "Implement validation job for prod models inheriting from base models",
-      "url": "https://github.com/oppia/oppia/issues/21869",
-      "repo": "oppia/oppia",
-      "labels": [
-        "good first issue",
-        "enhancement",
-        "Impact: High",
-        "Work: Medium"
-      ],
-      "comments": 84,
-      "created_at": "2025-02-06T18:01:49Z",
-      "updated_at": "2026-12-06T10:39:58Z",
-      "language": null
-    },
-    {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "[Feature Request]: Add tests to fully cover all branches of the backend code.",
-      "url": "https://github.com/oppia/oppia/issues/21308",
-      "repo": "oppia/oppia",
-      "labels": [
-        "good first issue",
-        "enhancement",
-        "Impact: Medium",
-        "Work: Low"
-      ],
-      "comments": 286,
-      "created_at": "2024-11-20T12:43:35Z",
-      "updated_at": "2026-12-06T10:11:53Z",
-      "language": null
-    },
-    {
-      "org": "AnkiDroid",
-      "github": "ankidroid/Anki-Android",
-      "logo": "https://avatars.githubusercontent.com/ankidroid",
-      "title": "[Cleanup]: Add Tests to the code (`@NeedsTest`)",
-      "url": "https://github.com/ankidroid/Anki-Android/issues/13283",
-      "repo": "ankidroid/Anki-Android",
-      "labels": [
-        "Good First Issue",
-        "Keep Open",
-        "Tests"
-      ],
-      "comments": 41,
-      "created_at": "2023-02-16T21:39:59Z",
-      "updated_at": "2026-12-06T09:48:28Z",
-      "language": null
-    },
-    {
       "org": "Kiwix",
       "github": "kiwix/kiwix-android",
       "logo": "https://avatars.githubusercontent.com/kiwix",
@@ -106,42 +295,6 @@
       "comments": 6,
       "created_at": "2026-11-19T11:29:42Z",
       "updated_at": "2026-12-06T09:45:47Z",
-      "language": null
-    },
-    {
-      "org": "FreeCAD",
-      "github": "FreeCAD/FreeCAD",
-      "logo": "https://avatars.githubusercontent.com/FreeCAD",
-      "title": "Migrate to using Qt PDF library since current PDF import loads as image (and not as a real document)",
-      "url": "https://github.com/FreeCAD/FreeCAD/issues/14520",
-      "repo": "FreeCAD/FreeCAD",
-      "labels": [
-        "Type: Bug",
-        "Mod: Core",
-        "Good first issue",
-        "Type: Has workaround",
-        "File format: PDF",
-        "Status: Stale"
-      ],
-      "comments": 25,
-      "created_at": "2024-06-05T15:55:55Z",
-      "updated_at": "2026-12-06T08:51:49Z",
-      "language": null
-    },
-    {
-      "org": "FreeCAD",
-      "github": "FreeCAD/FreeCAD",
-      "logo": "https://avatars.githubusercontent.com/FreeCAD",
-      "title": "[TechDraw] Surface Finish Symbol value cannot be changed",
-      "url": "https://github.com/FreeCAD/FreeCAD/issues/34450",
-      "repo": "FreeCAD/FreeCAD",
-      "labels": [
-        "Mod: TechDraw",
-        "Good first issue"
-      ],
-      "comments": 4,
-      "created_at": "2026-11-16T03:46:34Z",
-      "updated_at": "2026-12-06T04:07:09Z",
       "language": null
     },
     {
@@ -251,22 +404,6 @@
       "language": null
     },
     {
-      "org": "LLVM Compiler Infrastructure",
-      "github": "llvm/llvm-project",
-      "logo": "https://avatars.githubusercontent.com/llvm",
-      "title": "[libc] Request for Annex K via `__STDC_WANT_LIB_EXT1__` doesn't work as expected",
-      "url": "https://github.com/llvm/llvm-project/issues/195276",
-      "repo": "llvm/llvm-project",
-      "labels": [
-        "good first issue",
-        "libc"
-      ],
-      "comments": 12,
-      "created_at": "2026-05-01T15:22:00Z",
-      "updated_at": "2026-12-05T07:14:50Z",
-      "language": null
-    },
-    {
       "org": "The Julia Language",
       "github": "JuliaLang/julia",
       "logo": "https://avatars.githubusercontent.com/JuliaLang",
@@ -281,36 +418,6 @@
       "comments": 3,
       "created_at": "2023-05-19T14:45:47Z",
       "updated_at": "2026-12-05T06:16:35Z",
-      "language": null
-    },
-    {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "Fix JavaScript lint errors",
-      "url": "https://github.com/stdlib-js/stdlib/issues/17167",
-      "repo": "stdlib-js/stdlib",
-      "labels": [
-        "Good First Issue"
-      ],
-      "comments": 1,
-      "created_at": "2026-12-05T00:09:34Z",
-      "updated_at": "2026-12-05T00:09:44Z",
-      "language": null
-    },
-    {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "Fix JavaScript lint errors",
-      "url": "https://github.com/stdlib-js/stdlib/issues/11936",
-      "repo": "stdlib-js/stdlib",
-      "labels": [
-        "Good First Issue"
-      ],
-      "comments": 4,
-      "created_at": "2026-05-05T00:29:16Z",
-      "updated_at": "2026-12-04T14:16:44Z",
       "language": null
     },
     {
@@ -492,26 +599,6 @@
       "org": "Meshery",
       "github": "meshery/meshery",
       "logo": "https://avatars.githubusercontent.com/meshery",
-      "title": "[Template] Create an UML Diagram template",
-      "url": "https://github.com/meshery/meshery/issues/12451",
-      "repo": "meshery/meshery",
-      "labels": [
-        "kind/enhancement",
-        "help wanted",
-        "good first issue",
-        "issue/willfix",
-        "component/extensions",
-        "type/visual-design"
-      ],
-      "comments": 12,
-      "created_at": "2024-10-22T14:30:55Z",
-      "updated_at": "2026-12-02T13:14:11Z",
-      "language": null
-    },
-    {
-      "org": "Meshery",
-      "github": "meshery/meshery",
-      "logo": "https://avatars.githubusercontent.com/meshery",
       "title": "[Template] Create a Brainstorming template",
       "url": "https://github.com/meshery/meshery/issues/12503",
       "repo": "meshery/meshery",
@@ -542,25 +629,6 @@
       "comments": 8,
       "created_at": "2026-09-07T22:00:19Z",
       "updated_at": "2026-12-02T12:02:03Z",
-      "language": null
-    },
-    {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "[RFC]: replace inline NaN generation with stdlib NaN constants in C source files (tracking issue)",
-      "url": "https://github.com/stdlib-js/stdlib/issues/11743",
-      "repo": "stdlib-js/stdlib",
-      "labels": [
-        "difficulty: 1",
-        "Accepted",
-        "Good First Issue",
-        "C",
-        "Modernization"
-      ],
-      "comments": 6,
-      "created_at": "2026-04-23T15:09:32Z",
-      "updated_at": "2026-12-02T10:30:06Z",
       "language": null
     },
     {
@@ -881,23 +949,6 @@
       "language": null
     },
     {
-      "org": "Rizin",
-      "github": "rizinorg/rizin",
-      "logo": "https://avatars.githubusercontent.com/rizinorg",
-      "title": "Macros are not serialized on `Ps` to the project",
-      "url": "https://github.com/rizinorg/rizin/issues/6908",
-      "repo": "rizinorg/rizin",
-      "labels": [
-        "bug",
-        "good first issue",
-        "projects"
-      ],
-      "comments": 2,
-      "created_at": "2026-10-16T22:22:03Z",
-      "updated_at": "2026-11-25T06:05:38Z",
-      "language": null
-    },
-    {
       "org": "OpenMS Inc",
       "github": "OpenMS/OpenMS",
       "logo": "https://avatars.githubusercontent.com/OpenMS",
@@ -1069,23 +1120,6 @@
       "language": null
     },
     {
-      "org": "Rizin",
-      "github": "rizinorg/rizin",
-      "logo": "https://avatars.githubusercontent.com/rizinorg",
-      "title": "XAP: add missing opcodes",
-      "url": "https://github.com/rizinorg/rizin/issues/4661",
-      "repo": "rizinorg/rizin",
-      "labels": [
-        "good first issue",
-        "disassembly",
-        "RzAsm-Disassembler"
-      ],
-      "comments": 6,
-      "created_at": "2024-10-03T17:55:39Z",
-      "updated_at": "2026-11-20T19:53:23Z",
-      "language": null
-    },
-    {
       "org": "AnkiDroid",
       "github": "ankidroid/Anki-Android",
       "logo": "https://avatars.githubusercontent.com/ankidroid",
@@ -1241,37 +1275,6 @@
       "comments": 1,
       "created_at": "2026-03-15T16:07:52Z",
       "updated_at": "2026-11-13T12:40:12Z",
-      "language": null
-    },
-    {
-      "org": "ArduPilot",
-      "github": "ArduPilot/ardupilot",
-      "logo": "https://avatars.githubusercontent.com/ArduPilot",
-      "title": "Add support for OPTICAL_FLOW_RAD",
-      "url": "https://github.com/ArduPilot/ardupilot/issues/31588",
-      "repo": "ArduPilot/ardupilot",
-      "labels": [
-        "good first issue"
-      ],
-      "comments": 7,
-      "created_at": "2025-11-25T21:45:26Z",
-      "updated_at": "2026-11-12T00:27:55Z",
-      "language": null
-    },
-    {
-      "org": "ArduPilot",
-      "github": "ArduPilot/ardupilot",
-      "logo": "https://avatars.githubusercontent.com/ArduPilot",
-      "title": "Plane: BUG with auto_state.checked_for_autoland",
-      "url": "https://github.com/ArduPilot/ardupilot/issues/12996",
-      "repo": "ArduPilot/ardupilot",
-      "labels": [
-        "Plane",
-        "good first issue"
-      ],
-      "comments": 6,
-      "created_at": "2019-12-06T03:31:44Z",
-      "updated_at": "2026-11-11T23:24:25Z",
       "language": null
     },
     {
@@ -1691,26 +1694,6 @@
       "org": "Jenkins",
       "github": "jenkinsci/jenkins",
       "logo": "https://avatars.githubusercontent.com/jenkinsci",
-      "title": "[JENKINS-31511] Recent (since 1.628) bug introduced into pluginManager filter UI",
-      "url": "https://github.com/jenkinsci/jenkins/issues/21563",
-      "repo": "jenkinsci/jenkins",
-      "labels": [
-        "regression",
-        "good first issue",
-        "imported-jira-issue",
-        "component:core",
-        "priority:minor",
-        "resolution:unresolved"
-      ],
-      "comments": 12,
-      "created_at": "2015-11-12T01:04:58Z",
-      "updated_at": "2026-09-24T11:25:55Z",
-      "language": null
-    },
-    {
-      "org": "Jenkins",
-      "github": "jenkinsci/jenkins",
-      "logo": "https://avatars.githubusercontent.com/jenkinsci",
       "title": "[JENKINS-33239] Environment variable resolves variables recursively",
       "url": "https://github.com/jenkinsci/jenkins/issues/21801",
       "repo": "jenkinsci/jenkins",
@@ -1854,6 +1837,26 @@
       "comments": 2,
       "created_at": "2025-06-08T06:52:15Z",
       "updated_at": "2026-08-03T11:23:57Z",
+      "language": null
+    },
+    {
+      "org": "Jenkins",
+      "github": "jenkinsci/jenkins",
+      "logo": "https://avatars.githubusercontent.com/jenkinsci",
+      "title": "[JENKINS-59467] Issue Template: Migrate documentation from Wiki to GitHub",
+      "url": "https://github.com/jenkinsci/jenkins/issues/25425",
+      "repo": "jenkinsci/jenkins",
+      "labels": [
+        "good first issue",
+        "imported-jira-issue",
+        "priority:minor",
+        "resolution:unresolved",
+        "enhancement",
+        "component:other"
+      ],
+      "comments": 11,
+      "created_at": "2019-09-21T00:37:32Z",
+      "updated_at": "2026-07-26T17:16:10Z",
       "language": null
     },
     {

@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-06T11:42:29.570Z",
+  "generatedAt": "2026-12-07T13:03:39.960Z",
   "totalIssues": 128,
   "totalOrgs": 56,
-  "totalLabels": 175,
+  "totalLabels": 177,
   "topOrganizations": [
-    "FreeCAD",
     "Oppia Foundation",
     "AnkiDroid",
-    "Kiwix",
-    "Open Food Facts",
     "LLVM Compiler Infrastructure",
-    "Submitty",
-    "The Julia Language",
+    "ArduPilot",
+    "FreeCAD",
     "stdlib",
-    "GNU Radio"
+    "Rizin",
+    "Meshery",
+    "Kiwix",
+    "Open Food Facts"
   ]
 }
