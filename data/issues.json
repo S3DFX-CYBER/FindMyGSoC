@@ -1,9 +1,172 @@
 {
-  "updated_at": "2026-12-08T14:12:08.063Z",
+  "updated_at": "2026-12-09T16:21:32.609Z",
   "source_org_count": 183,
   "checked_org_count": 183,
-  "total_issues": 131,
+  "total_issues": 130,
   "issues": [
+    {
+      "org": "LLVM Compiler Infrastructure",
+      "github": "llvm/llvm-project",
+      "logo": "https://avatars.githubusercontent.com/llvm",
+      "title": "[CIR][AMDGPU] Implement the remaining AMDGPU target builtins in CIRGen",
+      "url": "https://github.com/llvm/llvm-project/issues/241525",
+      "repo": "llvm/llvm-project",
+      "labels": [
+        "good first issue",
+        "backend:AMDGPU",
+        "ClangIR"
+      ],
+      "comments": 25,
+      "created_at": "2026-11-11T20:59:48Z",
+      "updated_at": "2026-12-09T16:11:45Z",
+      "language": null
+    },
+    {
+      "org": "Meshery",
+      "github": "meshery/meshery",
+      "logo": "https://avatars.githubusercontent.com/meshery",
+      "title": "[Catalog] Publish Configuring Prometheus",
+      "url": "https://github.com/meshery/meshery/issues/9626",
+      "repo": "meshery/meshery",
+      "labels": [
+        "kind/enhancement",
+        "help wanted",
+        "good first issue",
+        "issue/willfix"
+      ],
+      "comments": 26,
+      "created_at": "2023-12-12T19:34:40Z",
+      "updated_at": "2026-12-09T15:53:18Z",
+      "language": null
+    },
+    {
+      "org": "Meshery",
+      "github": "meshery/meshery",
+      "logo": "https://avatars.githubusercontent.com/meshery",
+      "title": "[Template] Create a User Flow template",
+      "url": "https://github.com/meshery/meshery/issues/12456",
+      "repo": "meshery/meshery",
+      "labels": [
+        "kind/enhancement",
+        "help wanted",
+        "good first issue",
+        "issue/willfix",
+        "component/extensions",
+        "type/visual-design"
+      ],
+      "comments": 17,
+      "created_at": "2024-10-22T14:57:50Z",
+      "updated_at": "2026-12-09T15:50:30Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "Implement missing domain objects with full `validate()` function.",
+      "url": "https://github.com/oppia/oppia/issues/21970",
+      "repo": "oppia/oppia",
+      "labels": [
+        "backend",
+        "good first issue",
+        "enhancement",
+        "Impact: Medium",
+        "Work: Low"
+      ],
+      "comments": 319,
+      "created_at": "2025-02-21T13:47:28Z",
+      "updated_at": "2026-12-09T15:18:11Z",
+      "language": null
+    },
+    {
+      "org": "Learning Equality",
+      "github": "learningequality/kolibri",
+      "logo": "https://avatars.githubusercontent.com/learningequality",
+      "title": "Migrate user profile admin and username tests to Vue Testing Library",
+      "url": "https://github.com/learningequality/kolibri/issues/14269",
+      "repo": "learningequality/kolibri",
+      "labels": [
+        "TAG: tech update / debt",
+        "P3 - low",
+        "APP: User",
+        "DEV: frontend",
+        "help wanted",
+        "good first issue"
+      ],
+      "comments": 5,
+      "created_at": "2026-02-26T17:24:07Z",
+      "updated_at": "2026-12-09T14:06:06Z",
+      "language": null
+    },
+    {
+      "org": "Learning Equality",
+      "github": "learningequality/kolibri",
+      "logo": "https://avatars.githubusercontent.com/learningequality",
+      "title": "Migrate sync component tests to Vue Testing Library",
+      "url": "https://github.com/learningequality/kolibri/issues/14272",
+      "repo": "learningequality/kolibri",
+      "labels": [
+        "TAG: tech update / debt",
+        "P3 - low",
+        "DEV: frontend",
+        "help wanted",
+        "good first issue"
+      ],
+      "comments": 5,
+      "created_at": "2026-02-26T17:28:42Z",
+      "updated_at": "2026-12-09T14:05:33Z",
+      "language": null
+    },
+    {
+      "org": "Learning Equality",
+      "github": "learningequality/kolibri",
+      "logo": "https://avatars.githubusercontent.com/learningequality",
+      "title": "Hide search History on another device's library",
+      "url": "https://github.com/learningequality/kolibri/issues/16180",
+      "repo": "learningequality/kolibri",
+      "labels": [
+        "bug",
+        "good first issue"
+      ],
+      "comments": 6,
+      "created_at": "2026-12-07T20:14:34Z",
+      "updated_at": "2026-12-09T13:58:33Z",
+      "language": null
+    },
+    {
+      "org": "The OpenROAD Initiative",
+      "github": "The-OpenROAD-Project/OpenROAD",
+      "logo": "https://avatars.githubusercontent.com/The-OpenROAD-Project",
+      "title": "Create an IP Checker Utility",
+      "url": "https://github.com/The-OpenROAD-Project/OpenROAD/issues/4872",
+      "repo": "The-OpenROAD-Project/OpenROAD",
+      "labels": [
+        "enhancement",
+        "good first issue"
+      ],
+      "comments": 40,
+      "created_at": "2024-03-29T23:08:40Z",
+      "updated_at": "2026-12-09T08:22:43Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "[Feature Request]: Migrate acceptance tests for logged-out-user from Puppeteer to Playwright",
+      "url": "https://github.com/oppia/oppia/issues/26833",
+      "repo": "oppia/oppia",
+      "labels": [
+        "good first issue",
+        "enhancement",
+        "Impact: Medium",
+        "Work: Medium"
+      ],
+      "comments": 67,
+      "created_at": "2026-07-19T16:01:51Z",
+      "updated_at": "2026-12-09T07:58:51Z",
+      "language": null
+    },
     {
       "org": "Oppia Foundation",
       "github": "oppia/oppia",
@@ -19,7 +182,125 @@
       ],
       "comments": 33,
       "created_at": "2026-07-18T19:08:55Z",
-      "updated_at": "2026-12-08T14:11:29Z",
+      "updated_at": "2026-12-09T05:09:54Z",
+      "language": null
+    },
+    {
+      "org": "FOSSology",
+      "github": "fossology/fossology",
+      "logo": "https://avatars.githubusercontent.com/fossology",
+      "title": "cp2foss -s hangs if file can't be downloaded",
+      "url": "https://github.com/fossology/fossology/issues/503",
+      "repo": "fossology/fossology",
+      "labels": [
+        "bug",
+        "good first issue"
+      ],
+      "comments": 5,
+      "created_at": "2015-08-25T19:25:50Z",
+      "updated_at": "2026-12-09T03:44:45Z",
+      "language": null
+    },
+    {
+      "org": "FreeCAD",
+      "github": "FreeCAD/FreeCAD",
+      "logo": "https://avatars.githubusercontent.com/FreeCAD",
+      "title": "Core: \"Initiate Dragging\" / T,D does not initiate Tree View drag",
+      "url": "https://github.com/FreeCAD/FreeCAD/issues/32444",
+      "repo": "FreeCAD/FreeCAD",
+      "labels": [
+        "Mod: Core",
+        "Topic: User Interface",
+        "Good first issue",
+        "Topic: Shortcut"
+      ],
+      "comments": 3,
+      "created_at": "2026-09-06T18:43:45Z",
+      "updated_at": "2026-12-09T00:23:30Z",
+      "language": null
+    },
+    {
+      "org": "AboutCode",
+      "github": "aboutcode-org/scancode-toolkit",
+      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
+      "title": "`is_manifest` flag is not accurately determined",
+      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/4225",
+      "repo": "aboutcode-org/scancode-toolkit",
+      "labels": [
+        "bug",
+        "good first issue",
+        "package-formats"
+      ],
+      "comments": 3,
+      "created_at": "2025-04-04T20:04:05Z",
+      "updated_at": "2026-12-08T19:52:36Z",
+      "language": null
+    },
+    {
+      "org": "AboutCode",
+      "github": "aboutcode-org/scancode-toolkit",
+      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
+      "title": "Consider adding new documentation_url to Package model",
+      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/4092",
+      "repo": "aboutcode-org/scancode-toolkit",
+      "labels": [
+        "package scan",
+        "new and improved data",
+        "good first issue"
+      ],
+      "comments": 3,
+      "created_at": "2025-01-14T11:12:55Z",
+      "updated_at": "2026-12-08T19:39:59Z",
+      "language": null
+    },
+    {
+      "org": "AboutCode",
+      "github": "aboutcode-org/scancode-toolkit",
+      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
+      "title": "Treat Dockerfile and Containerfile as \"non-assembled\" package data, collect OCi labels",
+      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/3561",
+      "repo": "aboutcode-org/scancode-toolkit",
+      "labels": [
+        "package scan",
+        "good first issue",
+        "package-formats"
+      ],
+      "comments": 1,
+      "created_at": "2023-10-31T07:33:16Z",
+      "updated_at": "2026-12-08T19:27:59Z",
+      "language": null
+    },
+    {
+      "org": "FreeCAD",
+      "github": "FreeCAD/FreeCAD",
+      "logo": "https://avatars.githubusercontent.com/FreeCAD",
+      "title": "Draft: AddToGroup offers the selected group to add to itself",
+      "url": "https://github.com/FreeCAD/FreeCAD/issues/28476",
+      "repo": "FreeCAD/FreeCAD",
+      "labels": [
+        "Mod: Draft",
+        "Type: Feature",
+        "Good first issue",
+        "Status: In Fork / Addon available"
+      ],
+      "comments": 7,
+      "created_at": "2026-03-20T15:46:46Z",
+      "updated_at": "2026-12-08T17:01:27Z",
+      "language": null
+    },
+    {
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/develop/GOVERNANCE.md",
+      "url": "https://github.com/stdlib-js/stdlib/issues/17025",
+      "repo": "stdlib-js/stdlib",
+      "labels": [
+        "Good First Issue"
+      ],
+      "comments": 4,
+      "created_at": "2026-12-01T02:18:18Z",
+      "updated_at": "2026-12-08T14:12:38Z",
       "language": null
     },
     {
@@ -35,24 +316,6 @@
       "comments": 4,
       "created_at": "2026-12-01T02:18:24Z",
       "updated_at": "2026-12-08T14:04:01Z",
-      "language": null
-    },
-    {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "[Feature Request]: Migrate acceptance tests for translation-reviewer from Puppeteer to Playwright",
-      "url": "https://github.com/oppia/oppia/issues/26841",
-      "repo": "oppia/oppia",
-      "labels": [
-        "good first issue",
-        "enhancement",
-        "Impact: Medium",
-        "Work: Medium"
-      ],
-      "comments": 10,
-      "created_at": "2026-07-19T16:11:09Z",
-      "updated_at": "2026-12-08T12:57:39Z",
       "language": null
     },
     {
@@ -74,74 +337,6 @@
       "language": null
     },
     {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/develop/GOVERNANCE.md",
-      "url": "https://github.com/stdlib-js/stdlib/issues/17025",
-      "repo": "stdlib-js/stdlib",
-      "labels": [
-        "Good First Issue"
-      ],
-      "comments": 3,
-      "created_at": "2026-12-01T02:18:18Z",
-      "updated_at": "2026-12-08T10:56:45Z",
-      "language": null
-    },
-    {
-      "org": "AboutCode",
-      "github": "aboutcode-org/scancode-toolkit",
-      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
-      "title": "Support `pylock.toml`",
-      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/4638",
-      "repo": "aboutcode-org/scancode-toolkit",
-      "labels": [
-        "package scan",
-        "good first issue",
-        "package-formats"
-      ],
-      "comments": 10,
-      "created_at": "2025-12-15T08:04:44Z",
-      "updated_at": "2026-12-08T10:27:18Z",
-      "language": null
-    },
-    {
-      "org": "LLVM Compiler Infrastructure",
-      "github": "llvm/llvm-project",
-      "logo": "https://avatars.githubusercontent.com/llvm",
-      "title": "[SelectionDAG] poor performance of `llvm.pdep` and `llvm.pext` beyond native word size",
-      "url": "https://github.com/llvm/llvm-project/issues/249477",
-      "repo": "llvm/llvm-project",
-      "labels": [
-        "enhancement",
-        "good first issue",
-        "missed-optimization",
-        "llvm:SelectionDAG"
-      ],
-      "comments": 3,
-      "created_at": "2026-12-06T19:36:14Z",
-      "updated_at": "2026-12-08T10:04:33Z",
-      "language": null
-    },
-    {
-      "org": "AboutCode",
-      "github": "aboutcode-org/scancode-toolkit",
-      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
-      "title": "Parse npmrc",
-      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/4494",
-      "repo": "aboutcode-org/scancode-toolkit",
-      "labels": [
-        "new feature",
-        "easy",
-        "good first issue",
-        "package-formats"
-      ],
-      "comments": 6,
-      "created_at": "2025-07-29T08:53:45Z",
-      "updated_at": "2026-12-08T08:51:38Z",
-      "language": null
-    },
-    {
       "org": "LLVM Compiler Infrastructure",
       "github": "llvm/llvm-project",
       "logo": "https://avatars.githubusercontent.com/llvm",
@@ -158,98 +353,6 @@
       "language": null
     },
     {
-      "org": "Learning Equality",
-      "github": "learningequality/kolibri",
-      "logo": "https://avatars.githubusercontent.com/learningequality",
-      "title": "Learn Home class practice quiz cards read \"0 questions left\" until the lesson is opened",
-      "url": "https://github.com/learningequality/kolibri/issues/16031",
-      "repo": "learningequality/kolibri",
-      "labels": [
-        "bug",
-        "DEV: backend",
-        "APP: Learn",
-        "DEV: frontend",
-        "good first issue"
-      ],
-      "comments": 2,
-      "created_at": "2026-11-25T05:49:37Z",
-      "updated_at": "2026-12-08T01:06:55Z",
-      "language": null
-    },
-    {
-      "org": "FreeCAD",
-      "github": "FreeCAD/FreeCAD",
-      "logo": "https://avatars.githubusercontent.com/FreeCAD",
-      "title": "Core: \"Initiate Dragging\" / T,D does not initiate Tree View drag",
-      "url": "https://github.com/FreeCAD/FreeCAD/issues/32444",
-      "repo": "FreeCAD/FreeCAD",
-      "labels": [
-        "Mod: Core",
-        "Topic: User Interface",
-        "Good first issue",
-        "Topic: Shortcut",
-        "Status: Stale"
-      ],
-      "comments": 3,
-      "created_at": "2026-09-06T18:43:45Z",
-      "updated_at": "2026-12-08T00:51:36Z",
-      "language": null
-    },
-    {
-      "org": "Meshery",
-      "github": "meshery/meshery",
-      "logo": "https://avatars.githubusercontent.com/meshery",
-      "title": "[Template] Create a User Flow template",
-      "url": "https://github.com/meshery/meshery/issues/12456",
-      "repo": "meshery/meshery",
-      "labels": [
-        "kind/enhancement",
-        "help wanted",
-        "good first issue",
-        "issue/willfix",
-        "component/extensions",
-        "type/visual-design"
-      ],
-      "comments": 16,
-      "created_at": "2024-10-22T14:57:50Z",
-      "updated_at": "2026-12-07T20:20:26Z",
-      "language": null
-    },
-    {
-      "org": "Meshery",
-      "github": "meshery/meshery",
-      "logo": "https://avatars.githubusercontent.com/meshery",
-      "title": "[Catalog] Publish Configuring Prometheus",
-      "url": "https://github.com/meshery/meshery/issues/9626",
-      "repo": "meshery/meshery",
-      "labels": [
-        "kind/enhancement",
-        "help wanted",
-        "good first issue",
-        "issue/willfix"
-      ],
-      "comments": 25,
-      "created_at": "2023-12-12T19:34:40Z",
-      "updated_at": "2026-12-07T20:20:23Z",
-      "language": null
-    },
-    {
-      "org": "Learning Equality",
-      "github": "learningequality/kolibri",
-      "logo": "https://avatars.githubusercontent.com/learningequality",
-      "title": "Send `nosniff` and a sandbox CSP with content storage and media files",
-      "url": "https://github.com/learningequality/kolibri/issues/15888",
-      "repo": "learningequality/kolibri",
-      "labels": [
-        "DEV: backend",
-        "good first issue"
-      ],
-      "comments": 0,
-      "created_at": "2026-11-15T20:41:36Z",
-      "updated_at": "2026-12-07T19:38:55Z",
-      "language": null
-    },
-    {
       "org": "LLVM Compiler Infrastructure",
       "github": "llvm/llvm-project",
       "logo": "https://avatars.githubusercontent.com/llvm",
@@ -263,41 +366,6 @@
       "comments": 100,
       "created_at": "2026-03-09T09:44:11Z",
       "updated_at": "2026-12-07T19:31:22Z",
-      "language": null
-    },
-    {
-      "org": "Learning Equality",
-      "github": "learningequality/kolibri",
-      "logo": "https://avatars.githubusercontent.com/learningequality",
-      "title": "Check username availability in one place, ignoring soft-deleted users",
-      "url": "https://github.com/learningequality/kolibri/issues/15872",
-      "repo": "learningequality/kolibri",
-      "labels": [
-        "DEV: backend",
-        "APP: Facility",
-        "APP: User",
-        "good first issue"
-      ],
-      "comments": 0,
-      "created_at": "2026-11-15T20:26:45Z",
-      "updated_at": "2026-12-07T19:06:51Z",
-      "language": null
-    },
-    {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "[Feature Request]: Migrate acceptance tests for topic-manager from Puppeteer to Playwright",
-      "url": "https://github.com/oppia/oppia/issues/26736",
-      "repo": "oppia/oppia",
-      "labels": [
-        "good first issue",
-        "Impact: Medium",
-        "Work: Low"
-      ],
-      "comments": 43,
-      "created_at": "2026-07-12T06:17:23Z",
-      "updated_at": "2026-12-07T18:49:45Z",
       "language": null
     },
     {
@@ -318,22 +386,6 @@
       "comments": 17,
       "created_at": "2024-10-22T14:51:07Z",
       "updated_at": "2026-12-07T16:47:46Z",
-      "language": null
-    },
-    {
-      "org": "FreeCAD",
-      "github": "FreeCAD/FreeCAD",
-      "logo": "https://avatars.githubusercontent.com/FreeCAD",
-      "title": "[TechDraw] Surface Finish Symbol value cannot be changed",
-      "url": "https://github.com/FreeCAD/FreeCAD/issues/34450",
-      "repo": "FreeCAD/FreeCAD",
-      "labels": [
-        "Mod: TechDraw",
-        "Good first issue"
-      ],
-      "comments": 5,
-      "created_at": "2026-11-16T03:46:34Z",
-      "updated_at": "2026-12-07T14:46:24Z",
       "language": null
     },
     {
@@ -726,24 +778,6 @@
       "language": null
     },
     {
-      "org": "AboutCode",
-      "github": "aboutcode-org/scancode-toolkit",
-      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
-      "title": "Ensure that we check the YAML syntax of license data files in tests.",
-      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/3947",
-      "repo": "aboutcode-org/scancode-toolkit",
-      "labels": [
-        "license scan",
-        "installation and packaging",
-        "easy",
-        "good first issue"
-      ],
-      "comments": 16,
-      "created_at": "2024-09-30T10:18:55Z",
-      "updated_at": "2026-12-01T16:38:59Z",
-      "language": null
-    },
-    {
       "org": "Submitty",
       "github": "Submitty/Submitty",
       "logo": "https://avatars.githubusercontent.com/Submitty",
@@ -824,22 +858,6 @@
       "comments": 4,
       "created_at": "2020-05-24T02:28:05Z",
       "updated_at": "2026-11-27T19:18:07Z",
-      "language": null
-    },
-    {
-      "org": "The OpenROAD Initiative",
-      "github": "The-OpenROAD-Project/OpenROAD",
-      "logo": "https://avatars.githubusercontent.com/The-OpenROAD-Project",
-      "title": "Create an IP Checker Utility",
-      "url": "https://github.com/The-OpenROAD-Project/OpenROAD/issues/4872",
-      "repo": "The-OpenROAD-Project/OpenROAD",
-      "labels": [
-        "enhancement",
-        "good first issue"
-      ],
-      "comments": 39,
-      "created_at": "2024-03-29T23:08:40Z",
-      "updated_at": "2026-11-27T07:03:02Z",
       "language": null
     },
     {
@@ -1285,22 +1303,6 @@
       "language": null
     },
     {
-      "org": "FOSSology",
-      "github": "fossology/fossology",
-      "logo": "https://avatars.githubusercontent.com/fossology",
-      "title": "Write test cases for REST API",
-      "url": "https://github.com/fossology/fossology/issues/1590",
-      "repo": "fossology/fossology",
-      "labels": [
-        "Category: Testing",
-        "good first issue"
-      ],
-      "comments": 11,
-      "created_at": "2020-01-30T10:30:04Z",
-      "updated_at": "2026-11-16T13:49:03Z",
-      "language": null
-    },
-    {
       "org": "MoFA Org",
       "github": "mofa-org/mofa",
       "logo": "https://avatars.githubusercontent.com/mofa-org",
@@ -1627,25 +1629,6 @@
       "language": null
     },
     {
-      "org": "Konflux",
-      "github": "konflux-ci/konflux-ci",
-      "logo": "https://avatars.githubusercontent.com/konflux-ci",
-      "title": "Inline companion noop-parent classification in pr-review skill entry point",
-      "url": "https://github.com/konflux-ci/konflux-ci/issues/9411",
-      "repo": "konflux-ci/konflux-ci",
-      "labels": [
-        "documentation",
-        "good first issue",
-        "Review effort 1/5",
-        "ready-to-code",
-        "ready-for-triage"
-      ],
-      "comments": 3,
-      "created_at": "2026-10-04T07:04:23Z",
-      "updated_at": "2026-10-04T07:14:54Z",
-      "language": null
-    },
-    {
       "org": "SW360",
       "github": "eclipse-sw360/sw360",
       "logo": "https://avatars.githubusercontent.com/eclipse-sw360",
@@ -1682,38 +1665,18 @@
       "org": "Konflux",
       "github": "konflux-ci/konflux-ci",
       "logo": "https://avatars.githubusercontent.com/konflux-ci",
-      "title": "Add fast-path approval for bot-authored .tekton/ digest/SHA bumps in pr-review skill",
-      "url": "https://github.com/konflux-ci/konflux-ci/issues/9388",
+      "title": "Track follow-up: Add generic GetByGVK method on ObjectStore in pkg/manifests",
+      "url": "https://github.com/konflux-ci/konflux-ci/issues/8211",
       "repo": "konflux-ci/konflux-ci",
       "labels": [
+        "enhancement",
         "good first issue",
-        "Review effort 1/5",
         "triaged",
-        "feature",
-        "ready-for-triage"
+        "feature"
       ],
-      "comments": 3,
-      "created_at": "2026-10-01T10:15:03Z",
-      "updated_at": "2026-10-01T10:20:39Z",
-      "language": null
-    },
-    {
-      "org": "Konflux",
-      "github": "konflux-ci/konflux-ci",
-      "logo": "https://avatars.githubusercontent.com/konflux-ci",
-      "title": "Disambiguate companion-pr-review skill allowlist to prevent review misclassification",
-      "url": "https://github.com/konflux-ci/konflux-ci/issues/9384",
-      "repo": "konflux-ci/konflux-ci",
-      "labels": [
-        "documentation",
-        "good first issue",
-        "Review effort 1/5",
-        "ready-to-code",
-        "ready-for-triage"
-      ],
-      "comments": 3,
-      "created_at": "2026-10-01T06:32:42Z",
-      "updated_at": "2026-10-01T06:44:41Z",
+      "comments": 5,
+      "created_at": "2026-07-15T11:54:42Z",
+      "updated_at": "2026-09-30T03:41:54Z",
       "language": null
     },
     {
@@ -1931,6 +1894,24 @@
       "comments": 1,
       "created_at": "2026-03-23T09:34:03Z",
       "updated_at": "2026-07-05T08:30:55Z",
+      "language": null
+    },
+    {
+      "org": "Konflux",
+      "github": "konflux-ci/konflux-ci",
+      "logo": "https://avatars.githubusercontent.com/konflux-ci",
+      "title": "Migrate off github.com/xanzy/go-gitlab",
+      "url": "https://github.com/konflux-ci/konflux-ci/issues/7506",
+      "repo": "konflux-ci/konflux-ci",
+      "labels": [
+        "good first issue",
+        "test",
+        "triaged",
+        "type/chore"
+      ],
+      "comments": 7,
+      "created_at": "2026-06-24T06:23:47Z",
+      "updated_at": "2026-06-25T08:35:17Z",
       "language": null
     },
     {

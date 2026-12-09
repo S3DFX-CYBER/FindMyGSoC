@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-08T14:12:08.114Z",
-  "totalIssues": 131,
+  "generatedAt": "2026-12-09T16:21:32.656Z",
+  "totalIssues": 130,
   "totalOrgs": 57,
-  "totalLabels": 170,
+  "totalLabels": 165,
   "topOrganizations": [
+    "LLVM Compiler Infrastructure",
+    "Meshery",
     "Oppia Foundation",
-    "stdlib",
+    "Learning Equality",
+    "The OpenROAD Initiative",
+    "FOSSology",
     "FreeCAD",
     "AboutCode",
-    "LLVM Compiler Infrastructure",
-    "Learning Equality",
-    "Meshery",
-    "AnkiDroid",
-    "ArduPilot",
-    "Rizin"
+    "stdlib",
+    "AnkiDroid"
   ]
 }
