@@ -1,9 +1,221 @@
 {
-  "updated_at": "2026-12-09T16:21:32.609Z",
+  "updated_at": "2026-12-10T17:57:56.525Z",
   "source_org_count": 183,
   "checked_org_count": 183,
-  "total_issues": 130,
+  "total_issues": 129,
   "issues": [
+    {
+      "org": "FOSSology",
+      "github": "fossology/fossology",
+      "logo": "https://avatars.githubusercontent.com/fossology",
+      "title": "Write test cases for REST API",
+      "url": "https://github.com/fossology/fossology/issues/1590",
+      "repo": "fossology/fossology",
+      "labels": [
+        "Category: Testing",
+        "good first issue"
+      ],
+      "comments": 12,
+      "created_at": "2020-01-30T10:30:04Z",
+      "updated_at": "2026-12-10T16:55:48Z",
+      "language": null
+    },
+    {
+      "org": "Jenkins",
+      "github": "jenkinsci/jenkins",
+      "logo": "https://avatars.githubusercontent.com/jenkinsci",
+      "title": "[JENKINS-36720] Investigate/cleanup spotbugs issues in Jenkins core",
+      "url": "https://github.com/jenkinsci/jenkins/issues/17340",
+      "repo": "jenkinsci/jenkins",
+      "labels": [
+        "good first issue",
+        "imported-jira-issue",
+        "component:core",
+        "priority:minor",
+        "resolution:unresolved",
+        "jira-type:task"
+      ],
+      "comments": 16,
+      "created_at": "2016-07-15T16:39:37Z",
+      "updated_at": "2026-12-10T16:35:08Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "[Feature Request]: Migrate acceptance tests for topic-manager from Puppeteer to Playwright",
+      "url": "https://github.com/oppia/oppia/issues/26736",
+      "repo": "oppia/oppia",
+      "labels": [
+        "good first issue",
+        "Impact: Medium",
+        "Work: Low"
+      ],
+      "comments": 46,
+      "created_at": "2026-07-12T06:17:23Z",
+      "updated_at": "2026-12-10T14:03:55Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "[Feature Request]: Migrate acceptance tests for translation-reviewer from Puppeteer to Playwright",
+      "url": "https://github.com/oppia/oppia/issues/26841",
+      "repo": "oppia/oppia",
+      "labels": [
+        "good first issue",
+        "enhancement",
+        "Impact: Medium",
+        "Work: Medium"
+      ],
+      "comments": 11,
+      "created_at": "2026-07-19T16:11:09Z",
+      "updated_at": "2026-12-10T13:15:47Z",
+      "language": null
+    },
+    {
+      "org": "LLVM Compiler Infrastructure",
+      "github": "llvm/llvm-project",
+      "logo": "https://avatars.githubusercontent.com/llvm",
+      "title": "Bugs in IsAtLeastAsConstrained when normalizing NTTPs",
+      "url": "https://github.com/llvm/llvm-project/issues/238773",
+      "repo": "llvm/llvm-project",
+      "labels": [
+        "good first issue",
+        "clang:frontend",
+        "concepts",
+        "need-regression-test"
+      ],
+      "comments": 5,
+      "created_at": "2026-11-04T12:31:53Z",
+      "updated_at": "2026-12-10T08:46:57Z",
+      "language": null
+    },
+    {
+      "org": "Open Science Initiative for Perfusion Imaging",
+      "github": "OSIPI/osipy",
+      "logo": "https://avatars.githubusercontent.com/OSIPI",
+      "title": "[BUG] IVIM quality mask computed before D*/D swap - swapped voxels falsely marked as bad quality",
+      "url": "https://github.com/OSIPI/osipy/issues/107",
+      "repo": "OSIPI/osipy",
+      "labels": [
+        "bug",
+        "good first issue",
+        "area: ivim",
+        "status: needs input"
+      ],
+      "comments": 3,
+      "created_at": "2026-03-17T19:11:35Z",
+      "updated_at": "2026-12-10T07:39:39Z",
+      "language": null
+    },
+    {
+      "org": "Open Science Initiative for Perfusion Imaging",
+      "github": "OSIPI/osipy",
+      "logo": "https://avatars.githubusercontent.com/OSIPI",
+      "title": "Remove unused caching module (osipy/common/caching.py)",
+      "url": "https://github.com/OSIPI/osipy/issues/177",
+      "repo": "OSIPI/osipy",
+      "labels": [
+        "good first issue",
+        "refactor",
+        "area: core",
+        "status: ready"
+      ],
+      "comments": 0,
+      "created_at": "2026-08-30T18:40:26Z",
+      "updated_at": "2026-12-10T07:39:19Z",
+      "language": null
+    },
+    {
+      "org": "FOSSology",
+      "github": "fossology/fossology",
+      "logo": "https://avatars.githubusercontent.com/fossology",
+      "title": "cp2foss -s hangs if file can't be downloaded",
+      "url": "https://github.com/fossology/fossology/issues/503",
+      "repo": "fossology/fossology",
+      "labels": [
+        "bug",
+        "good first issue"
+      ],
+      "comments": 4,
+      "created_at": "2015-08-25T19:25:50Z",
+      "updated_at": "2026-12-10T05:35:13Z",
+      "language": null
+    },
+    {
+      "org": "Gemini CLI",
+      "github": "google-gemini/gemini-cli",
+      "logo": "https://avatars.githubusercontent.com/google-gemini",
+      "title": "can i add image generation model configs for nano banana ?",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/28445",
+      "repo": "google-gemini/gemini-cli",
+      "labels": [
+        "priority/p2",
+        "area/extensions",
+        "status/bot-triaged",
+        "kind/enhancement",
+        "good first issue",
+        "effort/small"
+      ],
+      "comments": 11,
+      "created_at": "2026-07-19T12:44:26Z",
+      "updated_at": "2026-12-10T01:41:40Z",
+      "language": null
+    },
+    {
+      "org": "FreeCAD",
+      "github": "FreeCAD/FreeCAD",
+      "logo": "https://avatars.githubusercontent.com/FreeCAD",
+      "title": "Sketcher: newly created external geometry left behind after cancelling most dim tools",
+      "url": "https://github.com/FreeCAD/FreeCAD/issues/34415",
+      "repo": "FreeCAD/FreeCAD",
+      "labels": [
+        "Mod: Sketcher",
+        "Good first issue"
+      ],
+      "comments": 1,
+      "created_at": "2026-11-14T15:50:35Z",
+      "updated_at": "2026-12-10T00:24:05Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "Implement missing domain objects with full `validate()` function.",
+      "url": "https://github.com/oppia/oppia/issues/21970",
+      "repo": "oppia/oppia",
+      "labels": [
+        "backend",
+        "good first issue",
+        "enhancement",
+        "Impact: Medium",
+        "Work: Low"
+      ],
+      "comments": 320,
+      "created_at": "2025-02-21T13:47:28Z",
+      "updated_at": "2026-12-09T19:11:00Z",
+      "language": null
+    },
+    {
+      "org": "LLVM Compiler Infrastructure",
+      "github": "llvm/llvm-project",
+      "logo": "https://avatars.githubusercontent.com/llvm",
+      "title": "[libc] Request for Annex K via `__STDC_WANT_LIB_EXT1__` doesn't work as expected",
+      "url": "https://github.com/llvm/llvm-project/issues/195276",
+      "repo": "llvm/llvm-project",
+      "labels": [
+        "good first issue",
+        "libc"
+      ],
+      "comments": 18,
+      "created_at": "2026-05-01T15:22:00Z",
+      "updated_at": "2026-12-09T18:55:05Z",
+      "language": null
+    },
     {
       "org": "LLVM Compiler Infrastructure",
       "github": "llvm/llvm-project",
@@ -60,80 +272,6 @@
       "language": null
     },
     {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "Implement missing domain objects with full `validate()` function.",
-      "url": "https://github.com/oppia/oppia/issues/21970",
-      "repo": "oppia/oppia",
-      "labels": [
-        "backend",
-        "good first issue",
-        "enhancement",
-        "Impact: Medium",
-        "Work: Low"
-      ],
-      "comments": 319,
-      "created_at": "2025-02-21T13:47:28Z",
-      "updated_at": "2026-12-09T15:18:11Z",
-      "language": null
-    },
-    {
-      "org": "Learning Equality",
-      "github": "learningequality/kolibri",
-      "logo": "https://avatars.githubusercontent.com/learningequality",
-      "title": "Migrate user profile admin and username tests to Vue Testing Library",
-      "url": "https://github.com/learningequality/kolibri/issues/14269",
-      "repo": "learningequality/kolibri",
-      "labels": [
-        "TAG: tech update / debt",
-        "P3 - low",
-        "APP: User",
-        "DEV: frontend",
-        "help wanted",
-        "good first issue"
-      ],
-      "comments": 5,
-      "created_at": "2026-02-26T17:24:07Z",
-      "updated_at": "2026-12-09T14:06:06Z",
-      "language": null
-    },
-    {
-      "org": "Learning Equality",
-      "github": "learningequality/kolibri",
-      "logo": "https://avatars.githubusercontent.com/learningequality",
-      "title": "Migrate sync component tests to Vue Testing Library",
-      "url": "https://github.com/learningequality/kolibri/issues/14272",
-      "repo": "learningequality/kolibri",
-      "labels": [
-        "TAG: tech update / debt",
-        "P3 - low",
-        "DEV: frontend",
-        "help wanted",
-        "good first issue"
-      ],
-      "comments": 5,
-      "created_at": "2026-02-26T17:28:42Z",
-      "updated_at": "2026-12-09T14:05:33Z",
-      "language": null
-    },
-    {
-      "org": "Learning Equality",
-      "github": "learningequality/kolibri",
-      "logo": "https://avatars.githubusercontent.com/learningequality",
-      "title": "Hide search History on another device's library",
-      "url": "https://github.com/learningequality/kolibri/issues/16180",
-      "repo": "learningequality/kolibri",
-      "labels": [
-        "bug",
-        "good first issue"
-      ],
-      "comments": 6,
-      "created_at": "2026-12-07T20:14:34Z",
-      "updated_at": "2026-12-09T13:58:33Z",
-      "language": null
-    },
-    {
       "org": "The OpenROAD Initiative",
       "github": "The-OpenROAD-Project/OpenROAD",
       "logo": "https://avatars.githubusercontent.com/The-OpenROAD-Project",
@@ -147,58 +285,6 @@
       "comments": 40,
       "created_at": "2024-03-29T23:08:40Z",
       "updated_at": "2026-12-09T08:22:43Z",
-      "language": null
-    },
-    {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "[Feature Request]: Migrate acceptance tests for logged-out-user from Puppeteer to Playwright",
-      "url": "https://github.com/oppia/oppia/issues/26833",
-      "repo": "oppia/oppia",
-      "labels": [
-        "good first issue",
-        "enhancement",
-        "Impact: Medium",
-        "Work: Medium"
-      ],
-      "comments": 67,
-      "created_at": "2026-07-19T16:01:51Z",
-      "updated_at": "2026-12-09T07:58:51Z",
-      "language": null
-    },
-    {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "[Feature Request]: Migrate acceptance tests for curriculum-admin from Puppeteer to Playwright",
-      "url": "https://github.com/oppia/oppia/issues/26820",
-      "repo": "oppia/oppia",
-      "labels": [
-        "good first issue",
-        "enhancement",
-        "Impact: Medium",
-        "Work: Medium"
-      ],
-      "comments": 33,
-      "created_at": "2026-07-18T19:08:55Z",
-      "updated_at": "2026-12-09T05:09:54Z",
-      "language": null
-    },
-    {
-      "org": "FOSSology",
-      "github": "fossology/fossology",
-      "logo": "https://avatars.githubusercontent.com/fossology",
-      "title": "cp2foss -s hangs if file can't be downloaded",
-      "url": "https://github.com/fossology/fossology/issues/503",
-      "repo": "fossology/fossology",
-      "labels": [
-        "bug",
-        "good first issue"
-      ],
-      "comments": 5,
-      "created_at": "2015-08-25T19:25:50Z",
-      "updated_at": "2026-12-09T03:44:45Z",
       "language": null
     },
     {
@@ -292,21 +378,6 @@
       "org": "stdlib",
       "github": "stdlib-js/stdlib",
       "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/develop/GOVERNANCE.md",
-      "url": "https://github.com/stdlib-js/stdlib/issues/17025",
-      "repo": "stdlib-js/stdlib",
-      "labels": [
-        "Good First Issue"
-      ],
-      "comments": 4,
-      "created_at": "2026-12-01T02:18:18Z",
-      "updated_at": "2026-12-08T14:12:38Z",
-      "language": null
-    },
-    {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
       "title": "Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/develop/docs/misc/built_in_math_bugs.md",
       "url": "https://github.com/stdlib-js/stdlib/issues/17026",
       "repo": "stdlib-js/stdlib",
@@ -316,56 +387,6 @@
       "comments": 4,
       "created_at": "2026-12-01T02:18:24Z",
       "updated_at": "2026-12-08T14:04:01Z",
-      "language": null
-    },
-    {
-      "org": "FreeCAD",
-      "github": "FreeCAD/FreeCAD",
-      "logo": "https://avatars.githubusercontent.com/FreeCAD",
-      "title": "Draft: svgDiscretization is obsolete",
-      "url": "https://github.com/FreeCAD/FreeCAD/issues/12735",
-      "repo": "FreeCAD/FreeCAD",
-      "labels": [
-        "Mod: Draft",
-        "Good first issue",
-        "File format: SVG",
-        "no-auto-close"
-      ],
-      "comments": 5,
-      "created_at": "2024-03-04T03:12:31Z",
-      "updated_at": "2026-12-08T11:50:27Z",
-      "language": null
-    },
-    {
-      "org": "LLVM Compiler Infrastructure",
-      "github": "llvm/llvm-project",
-      "logo": "https://avatars.githubusercontent.com/llvm",
-      "title": "[clang] Redundant elaborated-type keyword leaks into printed type names (aka, PrintingPolicy::SuppressTagKeyword ignored)",
-      "url": "https://github.com/llvm/llvm-project/issues/219679",
-      "repo": "llvm/llvm-project",
-      "labels": [
-        "good first issue",
-        "clang:frontend"
-      ],
-      "comments": 12,
-      "created_at": "2026-08-29T13:07:42Z",
-      "updated_at": "2026-12-08T06:39:18Z",
-      "language": null
-    },
-    {
-      "org": "LLVM Compiler Infrastructure",
-      "github": "llvm/llvm-project",
-      "logo": "https://avatars.githubusercontent.com/llvm",
-      "title": "[CIR] Upstream handling of AArch64 (Arm) Neon builtins",
-      "url": "https://github.com/llvm/llvm-project/issues/185382",
-      "repo": "llvm/llvm-project",
-      "labels": [
-        "good first issue",
-        "ClangIR"
-      ],
-      "comments": 100,
-      "created_at": "2026-03-09T09:44:11Z",
-      "updated_at": "2026-12-07T19:31:22Z",
       "language": null
     },
     {
@@ -587,6 +608,21 @@
       "comments": 3,
       "created_at": "2023-05-19T14:45:47Z",
       "updated_at": "2026-12-05T06:16:35Z",
+      "language": null
+    },
+    {
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "Fix JavaScript lint errors",
+      "url": "https://github.com/stdlib-js/stdlib/issues/17167",
+      "repo": "stdlib-js/stdlib",
+      "labels": [
+        "Good First Issue"
+      ],
+      "comments": 1,
+      "created_at": "2026-12-05T00:09:34Z",
+      "updated_at": "2026-12-05T00:09:44Z",
       "language": null
     },
     {
@@ -923,26 +959,6 @@
       "language": null
     },
     {
-      "org": "Gemini CLI",
-      "github": "google-gemini/gemini-cli",
-      "logo": "https://avatars.githubusercontent.com/google-gemini",
-      "title": "can i add image generation model configs for nano banana ?",
-      "url": "https://github.com/google-gemini/gemini-cli/issues/28445",
-      "repo": "google-gemini/gemini-cli",
-      "labels": [
-        "priority/p2",
-        "area/extensions",
-        "status/bot-triaged",
-        "kind/enhancement",
-        "good first issue",
-        "effort/small"
-      ],
-      "comments": 11,
-      "created_at": "2026-07-19T12:44:26Z",
-      "updated_at": "2026-11-25T13:40:11Z",
-      "language": null
-    },
-    {
       "org": "preCICE",
       "github": "precice/precice",
       "logo": "https://avatars.githubusercontent.com/precice",
@@ -1264,22 +1280,6 @@
       "comments": 3,
       "created_at": "2026-11-11T03:29:05Z",
       "updated_at": "2026-11-18T19:56:32Z",
-      "language": null
-    },
-    {
-      "org": "FOSSology",
-      "github": "fossology/fossology",
-      "logo": "https://avatars.githubusercontent.com/fossology",
-      "title": "Enable upload of specific commit from GitHub and GitLab (through WebUI)",
-      "url": "https://github.com/fossology/fossology/issues/1921",
-      "repo": "fossology/fossology",
-      "labels": [
-        "enhancement",
-        "good first issue"
-      ],
-      "comments": 13,
-      "created_at": "2021-03-16T14:20:37Z",
-      "updated_at": "2026-11-18T17:31:20Z",
       "language": null
     },
     {
@@ -1841,26 +1841,6 @@
       "comments": 2,
       "created_at": "2025-06-08T06:52:15Z",
       "updated_at": "2026-08-03T11:23:57Z",
-      "language": null
-    },
-    {
-      "org": "Jenkins",
-      "github": "jenkinsci/jenkins",
-      "logo": "https://avatars.githubusercontent.com/jenkinsci",
-      "title": "[JENKINS-59467] Issue Template: Migrate documentation from Wiki to GitHub",
-      "url": "https://github.com/jenkinsci/jenkins/issues/25425",
-      "repo": "jenkinsci/jenkins",
-      "labels": [
-        "good first issue",
-        "imported-jira-issue",
-        "priority:minor",
-        "resolution:unresolved",
-        "enhancement",
-        "component:other"
-      ],
-      "comments": 11,
-      "created_at": "2019-09-21T00:37:32Z",
-      "updated_at": "2026-07-26T17:16:10Z",
       "language": null
     },
     {
