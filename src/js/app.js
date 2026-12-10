@@ -207,7 +207,7 @@ const MILESTONES_2027 = [
   { date: new Date('2027-07-05T18:00:00Z'), label: 'Midterm Evaluations Begin', note: null },
   { date: new Date('2027-07-09T18:00:00Z'), label: 'Midterm Evaluation Deadline', note: 'Standard 12 week projects.' },
   { date: new Date('2027-08-16T18:00:00Z'), label: 'Final Week Begins', note: 'Final work product and mentor evaluation are due by 23 August.' },
-  { date: new Date('2027-08-23T18:00:00Z'), label: 'Contributor Final Submissions Due', note: 'Final work product and self evaluation, for standard 12 week projects.' },
+  { date: new Date('2027-08-23T18:00:00Z'), label: 'Contributor Final Submissions Due', note: 'Final work product and the contributor evaluation of the mentor, for standard 12 week projects.' },
   { date: new Date('2027-08-30T18:00:00Z'), label: 'Mentor Final Evaluations Due', note: 'Extended timelines continue until 1 November.' },
   { date: new Date('2027-11-01T18:00:00Z'), label: 'Extended Timeline Final Deadline', note: 'Last date for contributors on extended timelines.' },
   { date: new Date('2027-11-08T18:00:00Z'), label: 'Extended Mentor Evaluations Due', note: null },
@@ -266,7 +266,7 @@ function renderTimeline() {
       const connector = !isLast ? `<div class="w-0.5 h-10 bg-zinc-200 dark:bg-zinc-700"></div>` : '';
       let dateStr;
       try {
-        dateStr = m.date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }).toUpperCase();
+        dateStr = m.date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' }).toUpperCase();
       } catch (err) {
         console.warn('[Timeline] Date formatting failed for:', m.date, err);
         dateStr = m.date.toISOString().slice(0, 10);

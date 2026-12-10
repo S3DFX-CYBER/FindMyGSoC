@@ -59,8 +59,11 @@ test('both app scripts carry the same 2026 schedule', () => {
   const inline = schedule(INLINE, 'const MILESTONES_2026');
   const mirror = schedule(MIRROR, 'const MILESTONES_2026');
   assert.deepStrictEqual(mirror, inline, 'the mirror matches the inline script, dates and labels');
-  assert.strictEqual(constantValue(MIRROR, 'GSOC_SELECTION_DATE'), constantValue(INLINE, 'GSOC_SELECTION_DATE'),
-    'the selection date constant is the same in both copies');
+  assert.strictEqual(
+    constantValue(MIRROR, 'GSOC_SELECTION_DATE'),
+    constantValue(INLINE, 'GSOC_SELECTION_DATE'),
+    'the selection date constant is the same in both copies'
+  );
 });
 
 test('the 2027 schedule is exactly what Google published', () => {
@@ -85,14 +88,23 @@ test('the 2027 schedule is exactly what Google published', () => {
   ]);
 });
 
-test('the 2026 schedule matches Google\'s published 2026 timeline', () => {
-  const dates = schedule(INLINE, 'const MILESTONES_2026').map((m) => m.iso);
-  // Accepted projects were announced on 30 April at 18:00 UTC, which is what the
-  // constant now says in both copies. One copy previously said 8 May.
-  assert.ok(dates.includes('2026-04-30T18:00:00Z'), 'accepted projects: 30 April, 18:00 UTC');
-  assert.ok(dates.includes('2026-02-19T18:00:00Z'), 'accepted orgs: 19 February, 18:00 UTC');
-  assert.ok(dates.includes('2026-03-16T18:00:00Z'), 'applications open: 16 March, 18:00 UTC');
-  assert.ok(dates.includes('2026-03-31T23:30:00+05:30'), 'applications close: 31 March, 18:00 UTC');
+test('the 2026 schedule is exactly what Google published', () => {
+  // The 2026 section of the same page. Accepted projects were announced on
+  // 30 April at 18:00 UTC; one copy of this file used to say 8 May.
+  assert.deepStrictEqual(schedule(INLINE, 'const MILESTONES_2026'), [
+    { iso: '2026-02-19T18:00:00Z', label: 'Accepted Orgs Announced' },
+    { iso: '2026-03-16T18:00:00Z', label: 'Contributor Proposals Open' },
+    { iso: '2026-03-31T23:30:00+05:30', label: 'Proposal Submission Deadline' },
+    { iso: '2026-04-30T18:00:00Z', label: 'Accepted Projects Announced' },
+    { iso: '2026-05-25T00:00:00Z', label: 'Coding Officially Begins' },
+    { iso: '2026-07-06T18:00:00Z', label: 'Midterm Evaluations Begin' },
+    { iso: '2026-07-10T18:00:00Z', label: 'Midterm Evaluation Deadline' },
+    { iso: '2026-08-17T00:00:00Z', label: 'Final Submissions Begin' },
+    { iso: '2026-08-24T18:00:00Z', label: 'Final Submission Deadline (Standard)' },
+    { iso: '2026-08-31T18:00:00Z', label: 'Mentor Final Evaluations Due (Standard)' },
+    { iso: '2026-11-02T18:00:00Z', label: 'Extended Timeline Final Deadline' },
+    { iso: '2026-11-09T18:00:00Z', label: 'Extended Mentor Evaluations Due' },
+  ]);
 });
 
 test('every milestone is a real date in ascending order', () => {
@@ -100,6 +112,15 @@ test('every milestone is a real date in ascending order', () => {
     const times = schedule(INLINE, marker).map((m) => Date.parse(m.iso));
     assert.ok(times.every((t) => Number.isFinite(t)), `${marker} has an unparseable date`);
     assert.deepStrictEqual(times, [...times].sort((a, b) => a - b), `${marker} is not chronological`);
+  }
+});
+
+test('dates are formatted in UTC, so a midnight milestone is not shown a day early', () => {
+  // 24 May 2027 at 00:00 UTC renders as 23 May in Los Angeles without this.
+  for (const [name, source] of [['index.html', INLINE], ['src/js/app.js', MIRROR]]) {
+    const call = source.match(/toLocaleDateString\('en-US', \{[^}]*\}\)/);
+    assert.ok(call, `${name} formats a milestone date`);
+    assert.match(call[0], /timeZone: 'UTC'/, `${name} pins the formatter to UTC`);
   }
 });
 
