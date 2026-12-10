@@ -2589,15 +2589,15 @@ body{background:var(--rd-bg);color:var(--rd-ink)}
   <div id="timeline" class="app-head-aside fade-up" style="animation-delay:.2s">
     <div class="rounded-[22px] border border-[color:var(--rd-line-soft)] bg-[color:var(--rd-bg)] p-6 shadow-sm">
       <div class="flex items-center justify-between mb-5">
-        <h3 class="font-[family-name:var(--rd-display)] text-xl font-medium tracking-tight text-[color:var(--rd-ink)]">2026 Timeline</h3>
-        <!-- Not "Live": this is a fixed 2026 schedule, and the footer of this card
-             says the selection is complete. A live badge would be a false claim. -->
-        <span class="font-[family-name:var(--rd-mono)] text-[10px] uppercase tracking-[0.12em] px-2.5 py-1 rounded-full bg-[color:var(--rd-surface-2)] text-[color:var(--rd-faint)]">2026</span>
+        <h3 class="font-[family-name:var(--rd-display)] text-xl font-medium tracking-tight text-[color:var(--rd-ink)]" id="timeline-heading">2027 Timeline</h3>
+        <!-- The heading and badge are set from the active cycle, so a 2026
+             fallback never sits under a 2027 title. -->
+        <span class="font-[family-name:var(--rd-mono)] text-[10px] uppercase tracking-[0.12em] px-2.5 py-1 rounded-full bg-[color:var(--rd-surface-2)] text-[color:var(--rd-faint)]" id="timeline-year-badge">2027</span>
       </div>
       <div id="timeline-milestones" aria-label="GSoC timeline milestones"
         class="space-y-3 overflow-y-auto max-h-[340px] pl-4 no-scrollbar focus:outline-none focus:ring-2 focus:ring-orange-300 rounded-lg"></div>
       <div class="mt-5 pt-4 border-t border-[color:var(--rd-line-soft)]">
-        <div class="flex items-center justify-between">
+        <div class="flex items-start justify-between gap-3">
           <span class="text-xs text-[color:var(--rd-muted)]" id="countdown-label">Next milestone</span>
           <span id="countdown" class="font-[family-name:var(--rd-mono)] text-sm font-bold text-[color:var(--rd-accent)]">--d --h --m</span>
         </div>
@@ -2929,15 +2929,15 @@ body{background:var(--rd-bg);color:var(--rd-ink)}
         <div class="bg-white rounded-2xl p-6 border border-zinc-100">
           <h4 class="font-bold mb-4 flex items-center gap-2"><span class="material-symbols-outlined text-primary text-lg">event</span> Upcoming Deadlines</h4>
           <div id="dynamic-deadlines-container" class="space-y-4">
-            <div class="deadline-node" data-date="2026-03-31">
-              <p class="text-[10px] font-label uppercase tracking-wider text-zinc-400">MAR 31, 2026</p>
-              <p class="text-sm font-bold">Proposal Submission Deadline</p>
-              <p class="text-xs text-zinc-500">Ensure your final proposals are submitted by 18:00 UTC.</p>
+            <div class="deadline-node" data-date="2027-02-02">
+              <p class="text-[10px] font-label uppercase tracking-wider text-zinc-400">FEB 2, 2027</p>
+              <p class="text-sm font-bold">Mentoring Org Applications Close</p>
+              <p class="text-xs text-zinc-500">The last day for an organisation to apply for the 2027 cycle.</p>
             </div>
-            <div class="deadline-node" data-date="2026-04-21">
-              <p class="text-[10px] font-label uppercase tracking-wider text-zinc-400">APR 21, 2026</p>
-              <p class="text-sm font-bold">Review Period Starts</p>
-              <p class="text-xs text-zinc-500">Mentors begin ranking of proposals.</p>
+            <div class="deadline-node" data-date="2027-03-30">
+              <p class="text-[10px] font-label uppercase tracking-wider text-zinc-400">MAR 30, 2027</p>
+              <p class="text-sm font-bold">Contributor Applications Close</p>
+              <p class="text-xs text-zinc-500">18:00 UTC. Google publishes the rest of the timeline separately.</p>
             </div>
           </div>
           <p id="deadlines-empty-fallback" class="text-xs text-zinc-400 italic hidden mt-4">No upcoming deadlines.</p>
@@ -2998,7 +2998,7 @@ body{background:var(--rd-bg);color:var(--rd-ink)}
     </div>
     <div class="sm:ml-auto flex flex-col items-start sm:items-end gap-1">
       <span id="issuesLastUpdated" class="text-xs font-mono text-green-600">Last updated: pending refresh</span>
-      <span id="issuesStaleNote" class="hidden text-xs font-medium text-amber-700 bg-amber-50 border border-amber-200 rounded-full px-2 py-0.5">⏸ GSoC selection complete. Data won't update frequently.</span>
+      <span id="issuesStaleNote" class="hidden text-xs font-medium text-amber-700 bg-amber-50 border border-amber-200 rounded-full px-2 py-0.5">⏸ 2026 cycle data. The 2027 org list is not published yet.</span>
     </div>
   </div>
   <!-- Issue Cards -->
@@ -3075,7 +3075,7 @@ body{background:var(--rd-bg);color:var(--rd-ink)}
       </div>
       <div class="ml-auto text-right">
         <span id="mentorLastUpdated" class="text-xs font-mono text-zinc-500">Last updated: pending refresh</span>
-        <span id="mentorStaleNote" class="hidden ml-2 text-xs font-medium text-blue-700 bg-blue-50 border border-blue-200 rounded-full px-2 py-0.5">ℹ GSoC selection complete. Data won't update frequently.</span>
+        <span id="mentorStaleNote" class="hidden ml-2 text-xs font-medium text-blue-700 bg-blue-50 border border-blue-200 rounded-full px-2 py-0.5">ℹ 2026 cycle data. The 2027 org list is not published yet.</span>
       </div>
     </div>
 
@@ -4999,7 +4999,7 @@ body{background:var(--rd-bg);color:var(--rd-ink)}
   }
 
   // GSoC contributor selection completion date (Accepted Projects Announced)
-  const GSOC_SELECTION_DATE = new Date('2026-04-30T23:59:59Z');
+  const GSOC_SELECTION_DATE = new Date('2026-04-30T18:00:00Z');
 
   /** Returns true if GSoC selection is complete (i.e. today is past the announcement date). */
   function isPostSelection() {
@@ -5048,10 +5048,33 @@ body{background:var(--rd-bg);color:var(--rd-ink)}
     }
   }
 
-  // Dynamic timeline milestones
-  const MILESTONES = [
-    { date: new Date('2026-02-19T00:00:00Z'), label: 'Accepted Orgs Announced', note: null },
-    { date: new Date('2026-03-16T00:00:00Z'), label: 'Contributor Proposals Open', note: null },
+  // The 2027 schedule, from Google's published timeline
+  // (developers.google.com/open-source/gsoc/timeline). Times are 18:00 UTC
+  // wherever Google states a time, because the countdown reads these exact
+  // instants and an 18-hour error is the difference between "still open" and
+  // "closed".
+  const MILESTONES_2027 = [
+    { date: new Date('2027-01-18T18:00:00Z'), label: 'Org Applications Open', note: 'Mentoring organisations can begin applying to Google.' },
+    { date: new Date('2027-02-02T18:00:00Z'), label: 'Org Applications Close', note: 'Google then takes about two weeks to review them.' },
+    { date: new Date('2027-02-18T18:00:00Z'), label: 'Accepted Orgs Announced', note: 'The mentoring organisations for 2027.' },
+    { date: new Date('2027-03-15T18:00:00Z'), label: 'Contributor Applications Open', note: 'Discuss ideas with orgs from 18 February, then apply.' },
+    { date: new Date('2027-03-30T18:00:00Z'), label: 'Contributor Applications Close', note: '18:00 UTC. Late applications are not accepted.' },
+    { date: new Date('2027-04-20T18:00:00Z'), label: 'Proposal Rankings Due', note: 'Org admins submit their rankings to Google.' },
+    { date: new Date('2027-04-29T18:00:00Z'), label: 'Accepted Projects Announced', note: null },
+    { date: new Date('2027-05-24T00:00:00Z'), label: 'Coding Begins', note: 'Community bonding runs 29 April to 23 May. Google gives this as a date, not a time.' },
+    { date: new Date('2027-07-05T18:00:00Z'), label: 'Midterm Evaluations Begin', note: null },
+    { date: new Date('2027-07-09T18:00:00Z'), label: 'Midterm Evaluation Deadline', note: 'Standard 12 week projects.' },
+    { date: new Date('2027-08-16T18:00:00Z'), label: 'Final Week Begins', note: 'Final work product and mentor evaluation are due by 23 August.' },
+    { date: new Date('2027-08-23T18:00:00Z'), label: 'Contributor Final Submissions Due', note: 'Final work product and the contributor evaluation of the mentor, for standard 12 week projects.' },
+    { date: new Date('2027-08-30T18:00:00Z'), label: 'Mentor Final Evaluations Due', note: 'Extended timelines continue until 1 November.' },
+    { date: new Date('2027-11-01T18:00:00Z'), label: 'Extended Timeline Final Deadline', note: 'Last date for contributors on extended timelines.' },
+    { date: new Date('2027-11-08T18:00:00Z'), label: 'Extended Mentor Evaluations Due', note: null },
+  ].filter(m => !isNaN(m.date.getTime()));
+
+  // The 2026 schedule, kept as history for once the 2027 cycle is over.
+  const MILESTONES_2026 = [
+    { date: new Date('2026-02-19T18:00:00Z'), label: 'Accepted Orgs Announced', note: null },
+    { date: new Date('2026-03-16T18:00:00Z'), label: 'Contributor Proposals Open', note: null },
     { date: new Date('2026-03-31T23:30:00+05:30'), label: 'Proposal Submission Deadline', note: 'Submit your project proposals by 11:30 PM!' },
     { date: GSOC_SELECTION_DATE, label: 'Accepted Projects Announced', note: null },
     { date: new Date('2026-05-25T00:00:00Z'), label: 'Coding Officially Begins', note: 'Start working on your GSoC project!' },
@@ -5064,23 +5087,49 @@ body{background:var(--rd-bg);color:var(--rd-ink)}
     { date: new Date('2026-11-09T18:00:00Z'), label: 'Extended Mentor Evaluations Due', note: 'Final date for mentors to submit evaluations for extended projects.' },
   ].filter(m => !isNaN(m.date.getTime()));
 
+  /**
+   * The cycle the card should show, worked out on every call rather than once
+   * at load: a tab left open across the last milestone of the 2027 cycle used to
+   * keep counting down to a date that had already passed.
+   */
+  function activeCycle() {
+    const now = new Date();
+    const upcoming = MILESTONES_2027.some(m => m.date > now);
+    return upcoming
+      ? { year: 2027, milestones: MILESTONES_2027 }
+      : { year: 2026, milestones: MILESTONES_2026 };
+  }
+
+  // Which cycle the card is currently showing, so a tab left open across the
+  // last milestone redraws instead of leaving the list on the old cycle.
+  let renderedCycleYear = null;
+
   function renderTimeline() {
     const container = document.getElementById('timeline-milestones');
-    if (!container || MILESTONES.length === 0) return;
+    const { year, milestones } = activeCycle();
+    renderedCycleYear = year;
+    if (!container || milestones.length === 0) return;
+
+    // The heading and the badge follow the cycle being shown, so a card listing
+    // 2026 dates never sits under a 2027 title.
+    const heading = document.getElementById('timeline-heading');
+    const badge = document.getElementById('timeline-year-badge');
+    if (heading) heading.textContent = `${year} Timeline`;
+    if (badge) badge.textContent = String(year);
 
     try {
       const now = new Date();
       if (isNaN(now.getTime())) return;
 
-      let activeIdx = MILESTONES.findIndex(m => m.date > now);
-      if (activeIdx === -1) activeIdx = MILESTONES.length - 1;
+      let activeIdx = milestones.findIndex(m => m.date > now);
+      if (activeIdx === -1) activeIdx = milestones.length - 1;
 
-      const allPast = MILESTONES[MILESTONES.length - 1].date <= now;
+      const allPast = milestones[milestones.length - 1].date <= now;
 
-      container.innerHTML = MILESTONES.map((m, i) => {
+      container.innerHTML = milestones.map((m, i) => {
         const isActive = i === activeIdx;
         const isFuture = i >= activeIdx;
-        const isLast = i === MILESTONES.length - 1;
+        const isLast = i === milestones.length - 1;
         const connectorClass = isFuture
   ? "bg-orange-400/70"
   : "bg-zinc-200";
@@ -5090,7 +5139,7 @@ const connector = !isLast
   : '';
         let dateStr;
         try {
-          dateStr = m.date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }).toUpperCase();
+          dateStr = m.date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' }).toUpperCase();
         } catch (_) {
           dateStr = m.date.toISOString().slice(0, 10);
         }
@@ -5145,16 +5194,24 @@ const connector = !isLast
   function updateCountdown() {
     const countdownEl = document.getElementById('countdown');
     const labelEl = document.getElementById('countdown-label');
-    if (!countdownEl || !labelEl || MILESTONES.length === 0) return;
+    const { year, milestones } = activeCycle();
+
+    // The tick runs every minute; when the cycle rolls over, the list, heading
+    // and badge have to be redrawn too, not only the countdown.
+    if (renderedCycleYear !== null && renderedCycleYear !== year) {
+      renderTimeline();
+    }
+
+    if (!countdownEl || !labelEl || milestones.length === 0) return;
 
     try {
       const now = new Date();
       if (isNaN(now.getTime())) return;
 
-      const next = MILESTONES.find(m => m.date > now);
+      const next = milestones.find(m => m.date > now);
 
       if (!next) {
-        labelEl.textContent = 'GSoC 2026 selection complete';
+        labelEl.textContent = `GSoC ${year} cycle complete`;
         countdownEl.textContent = ' All done!';
         countdownEl.classList.remove('text-primary');
         countdownEl.classList.add('text-green-600');
