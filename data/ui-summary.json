@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-09T16:21:32.656Z",
-  "totalIssues": 130,
+  "generatedAt": "2026-12-10T17:57:56.569Z",
+  "totalIssues": 129,
   "totalOrgs": 57,
-  "totalLabels": 165,
+  "totalLabels": 169,
   "topOrganizations": [
-    "LLVM Compiler Infrastructure",
-    "Meshery",
-    "Oppia Foundation",
-    "Learning Equality",
-    "The OpenROAD Initiative",
     "FOSSology",
+    "Jenkins",
+    "Oppia Foundation",
+    "LLVM Compiler Infrastructure",
+    "Open Science Initiative for Perfusion Imaging",
+    "Gemini CLI",
     "FreeCAD",
-    "AboutCode",
-    "stdlib",
-    "AnkiDroid"
+    "Meshery",
+    "The OpenROAD Initiative",
+    "AboutCode"
   ]
 }
