@@ -190,7 +190,7 @@ function updateThemeIcon() {
 // ══════════════════════════════════════════════
 // DYNAMIC TIMELINE & COUNTDOWN
 // ══════════════════════════════════════════════
-const GSOC_SELECTION_DATE = new Date('2026-05-08T18:00:00Z');
+const GSOC_SELECTION_DATE = new Date('2026-04-30T18:00:00Z');
 
 // Mirrors the inline script. 2027 comes from Google's published timeline, with
 // the 18:00 UTC times it states; 2026 is kept as history for when that cycle
@@ -203,18 +203,19 @@ const MILESTONES_2027 = [
   { date: new Date('2027-03-30T18:00:00Z'), label: 'Contributor Applications Close', note: '18:00 UTC. Late applications are not accepted.' },
   { date: new Date('2027-04-20T18:00:00Z'), label: 'Proposal Rankings Due', note: 'Org admins submit their rankings to Google.' },
   { date: new Date('2027-04-29T18:00:00Z'), label: 'Accepted Projects Announced', note: null },
-  { date: new Date('2027-05-24T00:00:00Z'), label: 'Coding Begins', note: 'Community bonding runs 29 April to 23 May.' },
+  { date: new Date('2027-05-24T00:00:00Z'), label: 'Coding Begins', note: 'Community bonding runs 29 April to 23 May. Google gives this as a date, not a time.' },
   { date: new Date('2027-07-05T18:00:00Z'), label: 'Midterm Evaluations Begin', note: null },
   { date: new Date('2027-07-09T18:00:00Z'), label: 'Midterm Evaluation Deadline', note: 'Standard 12 week projects.' },
   { date: new Date('2027-08-16T18:00:00Z'), label: 'Final Week Begins', note: 'Final work product and mentor evaluation are due by 23 August.' },
-  { date: new Date('2027-08-23T18:00:00Z'), label: 'Mentor Final Evaluations Due', note: 'Extended timelines continue until 1 November.' },
+  { date: new Date('2027-08-23T18:00:00Z'), label: 'Contributor Final Submissions Due', note: 'Final work product and self evaluation, for standard 12 week projects.' },
+  { date: new Date('2027-08-30T18:00:00Z'), label: 'Mentor Final Evaluations Due', note: 'Extended timelines continue until 1 November.' },
   { date: new Date('2027-11-01T18:00:00Z'), label: 'Extended Timeline Final Deadline', note: 'Last date for contributors on extended timelines.' },
   { date: new Date('2027-11-08T18:00:00Z'), label: 'Extended Mentor Evaluations Due', note: null },
 ].filter(m => !isNaN(m.date.getTime()));
 
 const MILESTONES_2026 = [
-  { date: new Date('2026-02-19T00:00:00Z'), label: 'Accepted Orgs Announced', note: null },
-  { date: new Date('2026-03-16T00:00:00Z'), label: 'Contributor Proposals Open', note: null },
+  { date: new Date('2026-02-19T18:00:00Z'), label: 'Accepted Orgs Announced', note: null },
+  { date: new Date('2026-03-16T18:00:00Z'), label: 'Contributor Proposals Open', note: null },
   { date: new Date('2026-03-31T23:30:00+05:30'), label: 'Proposal Submission Deadline', note: 'Submit your project proposals by 11:30 PM!' },
   { date: GSOC_SELECTION_DATE, label: 'Accepted Projects Announced', note: null },
   { date: new Date('2026-05-25T00:00:00Z'), label: 'Coding Officially Begins', note: 'Start working on your GSoC project!' },
@@ -235,9 +236,14 @@ function activeCycle(now = new Date()) {
     : { year: 2026, milestones: MILESTONES_2026 };
 }
 
+// Which cycle the card is currently showing, so a tab left open across the last
+// milestone redraws instead of leaving the list on the old cycle.
+let renderedCycleYear = null;
+
 function renderTimeline() {
   const container = document.getElementById('timeline-milestones');
   const { year, milestones } = activeCycle();
+  renderedCycleYear = year;
   if (!container || milestones.length === 0) return;
 
   const heading = document.getElementById('timeline-heading');
@@ -297,6 +303,11 @@ function updateCountdown() {
   const countdownEl = document.getElementById('countdown');
   const labelEl = document.getElementById('countdown-label');
   const { year, milestones } = activeCycle();
+
+  if (renderedCycleYear !== null && renderedCycleYear !== year) {
+    renderTimeline();
+  }
+
   if (!countdownEl || !labelEl || milestones.length === 0) return;
 
   try {

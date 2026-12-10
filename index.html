@@ -4996,7 +4996,7 @@ body{background:var(--rd-bg);color:var(--rd-ink)}
   }
 
   // GSoC contributor selection completion date (Accepted Projects Announced)
-  const GSOC_SELECTION_DATE = new Date('2026-04-30T23:59:59Z');
+  const GSOC_SELECTION_DATE = new Date('2026-04-30T18:00:00Z');
 
   /** Returns true if GSoC selection is complete (i.e. today is past the announcement date). */
   function isPostSelection() {
@@ -5058,19 +5058,20 @@ body{background:var(--rd-bg);color:var(--rd-ink)}
     { date: new Date('2027-03-30T18:00:00Z'), label: 'Contributor Applications Close', note: '18:00 UTC. Late applications are not accepted.' },
     { date: new Date('2027-04-20T18:00:00Z'), label: 'Proposal Rankings Due', note: 'Org admins submit their rankings to Google.' },
     { date: new Date('2027-04-29T18:00:00Z'), label: 'Accepted Projects Announced', note: null },
-    { date: new Date('2027-05-24T00:00:00Z'), label: 'Coding Begins', note: 'Community bonding runs 29 April to 23 May.' },
+    { date: new Date('2027-05-24T00:00:00Z'), label: 'Coding Begins', note: 'Community bonding runs 29 April to 23 May. Google gives this as a date, not a time.' },
     { date: new Date('2027-07-05T18:00:00Z'), label: 'Midterm Evaluations Begin', note: null },
     { date: new Date('2027-07-09T18:00:00Z'), label: 'Midterm Evaluation Deadline', note: 'Standard 12 week projects.' },
     { date: new Date('2027-08-16T18:00:00Z'), label: 'Final Week Begins', note: 'Final work product and mentor evaluation are due by 23 August.' },
-    { date: new Date('2027-08-23T18:00:00Z'), label: 'Mentor Final Evaluations Due', note: 'Extended timelines continue until 1 November.' },
+    { date: new Date('2027-08-23T18:00:00Z'), label: 'Contributor Final Submissions Due', note: 'Final work product and self evaluation, for standard 12 week projects.' },
+    { date: new Date('2027-08-30T18:00:00Z'), label: 'Mentor Final Evaluations Due', note: 'Extended timelines continue until 1 November.' },
     { date: new Date('2027-11-01T18:00:00Z'), label: 'Extended Timeline Final Deadline', note: 'Last date for contributors on extended timelines.' },
     { date: new Date('2027-11-08T18:00:00Z'), label: 'Extended Mentor Evaluations Due', note: null },
   ].filter(m => !isNaN(m.date.getTime()));
 
   // The 2026 schedule, kept as history for once the 2027 cycle is over.
   const MILESTONES_2026 = [
-    { date: new Date('2026-02-19T00:00:00Z'), label: 'Accepted Orgs Announced', note: null },
-    { date: new Date('2026-03-16T00:00:00Z'), label: 'Contributor Proposals Open', note: null },
+    { date: new Date('2026-02-19T18:00:00Z'), label: 'Accepted Orgs Announced', note: null },
+    { date: new Date('2026-03-16T18:00:00Z'), label: 'Contributor Proposals Open', note: null },
     { date: new Date('2026-03-31T23:30:00+05:30'), label: 'Proposal Submission Deadline', note: 'Submit your project proposals by 11:30 PM!' },
     { date: GSOC_SELECTION_DATE, label: 'Accepted Projects Announced', note: null },
     { date: new Date('2026-05-25T00:00:00Z'), label: 'Coding Officially Begins', note: 'Start working on your GSoC project!' },
@@ -5096,9 +5097,14 @@ body{background:var(--rd-bg);color:var(--rd-ink)}
       : { year: 2026, milestones: MILESTONES_2026 };
   }
 
+  // Which cycle the card is currently showing, so a tab left open across the
+  // last milestone redraws instead of leaving the list on the old cycle.
+  let renderedCycleYear = null;
+
   function renderTimeline() {
     const container = document.getElementById('timeline-milestones');
     const { year, milestones } = activeCycle();
+    renderedCycleYear = year;
     if (!container || milestones.length === 0) return;
 
     // The heading and the badge follow the cycle being shown, so a card listing
@@ -5186,6 +5192,13 @@ const connector = !isLast
     const countdownEl = document.getElementById('countdown');
     const labelEl = document.getElementById('countdown-label');
     const { year, milestones } = activeCycle();
+
+    // The tick runs every minute; when the cycle rolls over, the list, heading
+    // and badge have to be redrawn too, not only the countdown.
+    if (renderedCycleYear !== null && renderedCycleYear !== year) {
+      renderTimeline();
+    }
+
     if (!countdownEl || !labelEl || milestones.length === 0) return;
 
     try {
