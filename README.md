@@ -46,7 +46,7 @@ still works when your connection does not.
 | Feature | What it gives you |
 |---|---|
 | **Search and filter** | 184 organisations by category, language and published project size, with instant client-side filtering and no round trips. |
-| **Good first issues** | 45 open, beginner-friendly issues pulled from the organisations' own repositories. A daily snapshot, not a live feed. Filtered by language and category. |
+| **Good first issues** | A daily snapshot of open issues for beginners, filterable by language and category. |
 | **Skill matching** | Paste a GitHub username or a resume and get a ranked shortlist, with the reasoning shown rather than a black box. |
 | **Compare** | Put up to three organisations side by side: years in GSoC, first year, stack, published project sizes and competition history. |
 | **Watchlist and deadlines** | Save organisations locally, and follow the GSoC timeline with the dates that matter for the current cycle. |
