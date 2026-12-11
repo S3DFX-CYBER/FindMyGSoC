@@ -40,8 +40,11 @@ async function fetchUserProfileFromAPI(normalizedUsername, signal) {
   let data;
   try {
     data = await response.json();
-  } catch {
-    // Handle case where response is not valid JSON
+  } catch (err) {
+    // Aborting after the headers arrive rejects json() with an AbortError.
+    // Swallowing it here would turn a cancel into a "no data" failure.
+    if (err.name === 'AbortError') throw err;
+    // Otherwise the body was not valid JSON; the checks below report it.
   }
 
   if (!response.ok) {
