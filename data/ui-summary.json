@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-10T17:57:56.569Z",
+  "generatedAt": "2026-12-11T19:19:06.938Z",
   "totalIssues": 129,
   "totalOrgs": 57,
-  "totalLabels": 169,
+  "totalLabels": 176,
   "topOrganizations": [
-    "FOSSology",
-    "Jenkins",
+    "GNU Radio",
     "Oppia Foundation",
+    "Open Food Facts",
     "LLVM Compiler Infrastructure",
-    "Open Science Initiative for Perfusion Imaging",
-    "Gemini CLI",
-    "FreeCAD",
+    "rocket.chat",
+    "Internet Archive",
     "Meshery",
-    "The OpenROAD Initiative",
-    "AboutCode"
+    "Jenkins",
+    "FreeCAD",
+    "Submitty"
   ]
 }

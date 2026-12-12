@@ -1,23 +1,172 @@
 {
-  "updated_at": "2026-12-10T17:57:56.525Z",
+  "updated_at": "2026-12-11T19:19:06.891Z",
   "source_org_count": 183,
   "checked_org_count": 183,
   "total_issues": 129,
   "issues": [
     {
-      "org": "FOSSology",
-      "github": "fossology/fossology",
-      "logo": "https://avatars.githubusercontent.com/fossology",
-      "title": "Write test cases for REST API",
-      "url": "https://github.com/fossology/fossology/issues/1590",
-      "repo": "fossology/fossology",
+      "org": "GNU Radio",
+      "github": "gnuradio/gnuradio",
+      "logo": "https://avatars.githubusercontent.com/gnuradio",
+      "title": "Add C++ generation support in GRC to all blocks",
+      "url": "https://github.com/gnuradio/gnuradio/issues/2297",
+      "repo": "gnuradio/gnuradio",
       "labels": [
-        "Category: Testing",
+        "good first issue",
+        "enhancement",
+        "C++ Generation"
+      ],
+      "comments": 16,
+      "created_at": "2019-01-07T21:39:17Z",
+      "updated_at": "2026-12-11T18:31:54Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "[Feature Request]: Migrate acceptance tests for translation-reviewer from Puppeteer to Playwright",
+      "url": "https://github.com/oppia/oppia/issues/26841",
+      "repo": "oppia/oppia",
+      "labels": [
+        "good first issue",
+        "enhancement",
+        "Impact: Medium",
+        "Work: Medium"
+      ],
+      "comments": 13,
+      "created_at": "2026-07-19T16:11:09Z",
+      "updated_at": "2026-12-11T18:18:52Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "Implement validation job for prod models inheriting from base models",
+      "url": "https://github.com/oppia/oppia/issues/21869",
+      "repo": "oppia/oppia",
+      "labels": [
+        "good first issue",
+        "enhancement",
+        "Impact: High",
+        "Work: Medium"
+      ],
+      "comments": 93,
+      "created_at": "2025-02-06T18:01:49Z",
+      "updated_at": "2026-12-11T18:11:37Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "[Feature Request]: Migrate acceptance tests for topic-manager from Puppeteer to Playwright",
+      "url": "https://github.com/oppia/oppia/issues/26736",
+      "repo": "oppia/oppia",
+      "labels": [
+        "good first issue",
+        "Impact: Medium",
+        "Work: Low"
+      ],
+      "comments": 55,
+      "created_at": "2026-07-12T06:17:23Z",
+      "updated_at": "2026-12-11T18:02:59Z",
+      "language": null
+    },
+    {
+      "org": "Open Food Facts",
+      "github": "openfoodfacts/openfoodfacts-server",
+      "logo": "https://avatars.githubusercontent.com/openfoodfacts",
+      "title": "NEW DESIGN - We should try to display cards when JavaScript is disabled",
+      "url": "https://github.com/openfoodfacts/openfoodfacts-server/issues/7503",
+      "repo": "openfoodfacts/openfoodfacts-server",
+      "labels": [
+        "good first issue",
+        "JavaScript",
+        "CSS",
+        "⏰ Stale",
+        "product lists",
+        "🎨 New design"
+      ],
+      "comments": 4,
+      "created_at": "2022-10-11T15:36:59Z",
+      "updated_at": "2026-12-11T17:25:02Z",
+      "language": null
+    },
+    {
+      "org": "LLVM Compiler Infrastructure",
+      "github": "llvm/llvm-project",
+      "logo": "https://avatars.githubusercontent.com/llvm",
+      "title": "[AMDGPU][GlobalISel] inreg arguments passed in VGPRs keep a readfirstlane even when only used by VALU",
+      "url": "https://github.com/llvm/llvm-project/issues/236524",
+      "repo": "llvm/llvm-project",
+      "labels": [
+        "good first issue",
+        "backend:AMDGPU",
+        "llvm:globalisel"
+      ],
+      "comments": 4,
+      "created_at": "2026-10-28T17:50:14Z",
+      "updated_at": "2026-12-11T16:52:53Z",
+      "language": null
+    },
+    {
+      "org": "rocket.chat",
+      "github": "RocketChat/Rocket.Chat",
+      "logo": "https://avatars.githubusercontent.com/RocketChat",
+      "title": "Prompt user to disable offline email notifications when his mobile push notifications are enabled",
+      "url": "https://github.com/RocketChat/Rocket.Chat/issues/2839",
+      "repo": "RocketChat/Rocket.Chat",
+      "labels": [
+        "type: improvement",
+        "triaged",
         "good first issue"
       ],
-      "comments": 12,
-      "created_at": "2020-01-30T10:30:04Z",
-      "updated_at": "2026-12-10T16:55:48Z",
+      "comments": 18,
+      "created_at": "2016-04-11T19:02:08Z",
+      "updated_at": "2026-12-11T16:50:17Z",
+      "language": null
+    },
+    {
+      "org": "Internet Archive",
+      "github": "internetarchive/openlibrary",
+      "logo": "https://avatars.githubusercontent.com/internetarchive",
+      "title": "Long title on community edits page causes styling weirdness",
+      "url": "https://github.com/internetarchive/openlibrary/issues/14323",
+      "repo": "internetarchive/openlibrary",
+      "labels": [
+        "Good First Issue",
+        "Affects: UI",
+        "Priority: 4",
+        "Needs: Response",
+        "Lead: @lokesh",
+        "Module: CSS",
+        "Needs: Review Assignee"
+      ],
+      "comments": 6,
+      "created_at": "2026-11-09T09:05:02Z",
+      "updated_at": "2026-12-11T10:29:01Z",
+      "language": null
+    },
+    {
+      "org": "Meshery",
+      "github": "meshery/meshery",
+      "logo": "https://avatars.githubusercontent.com/meshery",
+      "title": "[Template] Create an UML Diagram template",
+      "url": "https://github.com/meshery/meshery/issues/12451",
+      "repo": "meshery/meshery",
+      "labels": [
+        "kind/enhancement",
+        "help wanted",
+        "good first issue",
+        "issue/willfix",
+        "component/extensions",
+        "type/visual-design"
+      ],
+      "comments": 15,
+      "created_at": "2024-10-22T14:30:55Z",
+      "updated_at": "2026-12-11T07:12:26Z",
       "language": null
     },
     {
@@ -35,44 +184,176 @@
         "resolution:unresolved",
         "jira-type:task"
       ],
-      "comments": 16,
+      "comments": 15,
       "created_at": "2016-07-15T16:39:37Z",
-      "updated_at": "2026-12-10T16:35:08Z",
+      "updated_at": "2026-12-11T07:00:35Z",
       "language": null
     },
     {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "[Feature Request]: Migrate acceptance tests for topic-manager from Puppeteer to Playwright",
-      "url": "https://github.com/oppia/oppia/issues/26736",
-      "repo": "oppia/oppia",
+      "org": "FreeCAD",
+      "github": "FreeCAD/FreeCAD",
+      "logo": "https://avatars.githubusercontent.com/FreeCAD",
+      "title": "Sketcher: newly created external geometry left behind after cancelling most dim tools",
+      "url": "https://github.com/FreeCAD/FreeCAD/issues/34415",
+      "repo": "FreeCAD/FreeCAD",
       "labels": [
-        "good first issue",
-        "Impact: Medium",
-        "Work: Low"
+        "Mod: Sketcher",
+        "Good first issue"
       ],
-      "comments": 46,
-      "created_at": "2026-07-12T06:17:23Z",
-      "updated_at": "2026-12-10T14:03:55Z",
+      "comments": 1,
+      "created_at": "2026-11-14T15:50:35Z",
+      "updated_at": "2026-12-11T06:06:56Z",
       "language": null
     },
     {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "[Feature Request]: Migrate acceptance tests for translation-reviewer from Puppeteer to Playwright",
-      "url": "https://github.com/oppia/oppia/issues/26841",
-      "repo": "oppia/oppia",
+      "org": "Submitty",
+      "github": "Submitty/Submitty",
+      "logo": "https://avatars.githubusercontent.com/Submitty",
+      "title": "Short Answer cells missing from Edit Notebook configuration",
+      "url": "https://github.com/Submitty/Submitty/issues/13234",
+      "repo": "Submitty/Submitty",
       "labels": [
+        "bug",
         "good first issue",
-        "enhancement",
-        "Impact: Medium",
-        "Work: Medium"
+        "Instructor UI",
+        "Notebook / Notebook Builder"
       ],
-      "comments": 11,
-      "created_at": "2026-07-19T16:11:09Z",
-      "updated_at": "2026-12-10T13:15:47Z",
+      "comments": 2,
+      "created_at": "2026-09-04T21:48:26Z",
+      "updated_at": "2026-12-11T02:12:34Z",
+      "language": null
+    },
+    {
+      "org": "Submitty",
+      "github": "Submitty/Submitty",
+      "logo": "https://avatars.githubusercontent.com/Submitty",
+      "title": "Write PHPUnit tests for `site/app/libraries/NotebookUtils.php`",
+      "url": "https://github.com/Submitty/Submitty/issues/13312",
+      "repo": "Submitty/Submitty",
+      "labels": [
+        "Testing / Continuous Integration (CI)",
+        "good first issue"
+      ],
+      "comments": 2,
+      "created_at": "2026-09-09T03:38:05Z",
+      "updated_at": "2026-12-11T02:07:57Z",
+      "language": null
+    },
+    {
+      "org": "Submitty",
+      "github": "Submitty/Submitty",
+      "logo": "https://avatars.githubusercontent.com/Submitty",
+      "title": "Add countdown timer on polls to instructor page",
+      "url": "https://github.com/Submitty/Submitty/issues/13544",
+      "repo": "Submitty/Submitty",
+      "labels": [
+        "enhancement / feature request",
+        "good first issue",
+        "Lecture Poll / Submini"
+      ],
+      "comments": 2,
+      "created_at": "2026-10-23T16:59:21Z",
+      "updated_at": "2026-12-11T02:07:00Z",
+      "language": null
+    },
+    {
+      "org": "Rizin",
+      "github": "rizinorg/rizin",
+      "logo": "https://avatars.githubusercontent.com/rizinorg",
+      "title": "Macros are not serialized on `Ps` to the project",
+      "url": "https://github.com/rizinorg/rizin/issues/6908",
+      "repo": "rizinorg/rizin",
+      "labels": [
+        "bug",
+        "good first issue",
+        "projects"
+      ],
+      "comments": 2,
+      "created_at": "2026-10-16T22:22:03Z",
+      "updated_at": "2026-12-11T01:51:46Z",
+      "language": null
+    },
+    {
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "Fix JavaScript lint errors",
+      "url": "https://github.com/stdlib-js/stdlib/issues/11936",
+      "repo": "stdlib-js/stdlib",
+      "labels": [
+        "Good First Issue"
+      ],
+      "comments": 4,
+      "created_at": "2026-05-05T00:29:16Z",
+      "updated_at": "2026-12-11T00:16:54Z",
+      "language": null
+    },
+    {
+      "org": "Meshery",
+      "github": "meshery/meshery",
+      "logo": "https://avatars.githubusercontent.com/meshery",
+      "title": "[mesheryctl] Install: Support new Meshery Adapter for Nighthawk",
+      "url": "https://github.com/meshery/meshery/issues/10371",
+      "repo": "meshery/meshery",
+      "labels": [
+        "kind/enhancement",
+        "help wanted",
+        "good first issue",
+        "issue/design required",
+        "component/mesheryctl",
+        "language/go",
+        "issue/willfix",
+        "component/adapters"
+      ],
+      "comments": 31,
+      "created_at": "2024-02-21T18:41:16Z",
+      "updated_at": "2026-12-10T20:58:55Z",
+      "language": null
+    },
+    {
+      "org": "OpenELIS Global",
+      "github": "DIGI-UW/OpenELIS-Global-2",
+      "logo": "https://avatars.githubusercontent.com/DIGI-UW",
+      "title": "AnalyzerQueryServiceIntegrationTest relies on non-existent fixture data (IDs 999901–999903)",
+      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/3169",
+      "repo": "DIGI-UW/OpenELIS-Global-2",
+      "labels": [
+        "good first issue"
+      ],
+      "comments": 3,
+      "created_at": "2026-03-25T06:26:42Z",
+      "updated_at": "2026-12-10T20:15:18Z",
+      "language": null
+    },
+    {
+      "org": "AnkiDroid",
+      "github": "ankidroid/Anki-Android",
+      "logo": "https://avatars.githubusercontent.com/ankidroid",
+      "title": "Improve some dialogs (mostly string changes)",
+      "url": "https://github.com/ankidroid/Anki-Android/issues/20508",
+      "repo": "ankidroid/Anki-Android",
+      "labels": [
+        "Good First Issue"
+      ],
+      "comments": 37,
+      "created_at": "2026-03-18T12:37:25Z",
+      "updated_at": "2026-12-10T18:34:06Z",
+      "language": null
+    },
+    {
+      "org": "FOSSology",
+      "github": "fossology/fossology",
+      "logo": "https://avatars.githubusercontent.com/fossology",
+      "title": "Write test cases for REST API",
+      "url": "https://github.com/fossology/fossology/issues/1590",
+      "repo": "fossology/fossology",
+      "labels": [
+        "Category: Testing",
+        "good first issue"
+      ],
+      "comments": 12,
+      "created_at": "2020-01-30T10:30:04Z",
+      "updated_at": "2026-12-10T16:55:48Z",
       "language": null
     },
     {
@@ -166,41 +447,6 @@
       "language": null
     },
     {
-      "org": "FreeCAD",
-      "github": "FreeCAD/FreeCAD",
-      "logo": "https://avatars.githubusercontent.com/FreeCAD",
-      "title": "Sketcher: newly created external geometry left behind after cancelling most dim tools",
-      "url": "https://github.com/FreeCAD/FreeCAD/issues/34415",
-      "repo": "FreeCAD/FreeCAD",
-      "labels": [
-        "Mod: Sketcher",
-        "Good first issue"
-      ],
-      "comments": 1,
-      "created_at": "2026-11-14T15:50:35Z",
-      "updated_at": "2026-12-10T00:24:05Z",
-      "language": null
-    },
-    {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "Implement missing domain objects with full `validate()` function.",
-      "url": "https://github.com/oppia/oppia/issues/21970",
-      "repo": "oppia/oppia",
-      "labels": [
-        "backend",
-        "good first issue",
-        "enhancement",
-        "Impact: Medium",
-        "Work: Low"
-      ],
-      "comments": 320,
-      "created_at": "2025-02-21T13:47:28Z",
-      "updated_at": "2026-12-09T19:11:00Z",
-      "language": null
-    },
-    {
       "org": "LLVM Compiler Infrastructure",
       "github": "llvm/llvm-project",
       "logo": "https://avatars.githubusercontent.com/llvm",
@@ -214,23 +460,6 @@
       "comments": 18,
       "created_at": "2026-05-01T15:22:00Z",
       "updated_at": "2026-12-09T18:55:05Z",
-      "language": null
-    },
-    {
-      "org": "LLVM Compiler Infrastructure",
-      "github": "llvm/llvm-project",
-      "logo": "https://avatars.githubusercontent.com/llvm",
-      "title": "[CIR][AMDGPU] Implement the remaining AMDGPU target builtins in CIRGen",
-      "url": "https://github.com/llvm/llvm-project/issues/241525",
-      "repo": "llvm/llvm-project",
-      "labels": [
-        "good first issue",
-        "backend:AMDGPU",
-        "ClangIR"
-      ],
-      "comments": 25,
-      "created_at": "2026-11-11T20:59:48Z",
-      "updated_at": "2026-12-09T16:11:45Z",
       "language": null
     },
     {
@@ -249,26 +478,6 @@
       "comments": 26,
       "created_at": "2023-12-12T19:34:40Z",
       "updated_at": "2026-12-09T15:53:18Z",
-      "language": null
-    },
-    {
-      "org": "Meshery",
-      "github": "meshery/meshery",
-      "logo": "https://avatars.githubusercontent.com/meshery",
-      "title": "[Template] Create a User Flow template",
-      "url": "https://github.com/meshery/meshery/issues/12456",
-      "repo": "meshery/meshery",
-      "labels": [
-        "kind/enhancement",
-        "help wanted",
-        "good first issue",
-        "issue/willfix",
-        "component/extensions",
-        "type/visual-design"
-      ],
-      "comments": 17,
-      "created_at": "2024-10-22T14:57:50Z",
-      "updated_at": "2026-12-09T15:50:30Z",
       "language": null
     },
     {
@@ -387,26 +596,6 @@
       "comments": 4,
       "created_at": "2026-12-01T02:18:24Z",
       "updated_at": "2026-12-08T14:04:01Z",
-      "language": null
-    },
-    {
-      "org": "Meshery",
-      "github": "meshery/meshery",
-      "logo": "https://avatars.githubusercontent.com/meshery",
-      "title": "[Template] Create a Mind Map template",
-      "url": "https://github.com/meshery/meshery/issues/12455",
-      "repo": "meshery/meshery",
-      "labels": [
-        "kind/enhancement",
-        "help wanted",
-        "good first issue",
-        "issue/willfix",
-        "component/extensions",
-        "type/visual-design"
-      ],
-      "comments": 17,
-      "created_at": "2024-10-22T14:51:07Z",
-      "updated_at": "2026-12-07T16:47:46Z",
       "language": null
     },
     {
@@ -557,43 +746,6 @@
       "language": null
     },
     {
-      "org": "Open Food Facts",
-      "github": "openfoodfacts/openfoodfacts-server",
-      "logo": "https://avatars.githubusercontent.com/openfoodfacts",
-      "title": "Really remove pictures when deleted by admins/moderators",
-      "url": "https://github.com/openfoodfacts/openfoodfacts-server/issues/6240",
-      "repo": "openfoodfacts/openfoodfacts-server",
-      "labels": [
-        "good first issue",
-        "🖼️ Images",
-        "⏰ Stale"
-      ],
-      "comments": 6,
-      "created_at": "2022-01-04T10:58:49Z",
-      "updated_at": "2026-12-05T18:25:40Z",
-      "language": null
-    },
-    {
-      "org": "Submitty",
-      "github": "Submitty/Submitty",
-      "logo": "https://avatars.githubusercontent.com/Submitty",
-      "title": "peer participation for team gradeables",
-      "url": "https://github.com/Submitty/Submitty/issues/13750",
-      "repo": "Submitty/Submitty",
-      "labels": [
-        "bug",
-        "enhancement / feature request",
-        "TA Grading / TA UI",
-        "good first issue",
-        "Submission / Team Submission",
-        "Peer Grading"
-      ],
-      "comments": 3,
-      "created_at": "2026-12-03T23:21:02Z",
-      "updated_at": "2026-12-05T16:58:04Z",
-      "language": null
-    },
-    {
       "org": "The Julia Language",
       "github": "JuliaLang/julia",
       "logo": "https://avatars.githubusercontent.com/JuliaLang",
@@ -608,21 +760,6 @@
       "comments": 3,
       "created_at": "2023-05-19T14:45:47Z",
       "updated_at": "2026-12-05T06:16:35Z",
-      "language": null
-    },
-    {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "Fix JavaScript lint errors",
-      "url": "https://github.com/stdlib-js/stdlib/issues/17167",
-      "repo": "stdlib-js/stdlib",
-      "labels": [
-        "Good First Issue"
-      ],
-      "comments": 1,
-      "created_at": "2026-12-05T00:09:34Z",
-      "updated_at": "2026-12-05T00:09:44Z",
       "language": null
     },
     {
@@ -665,23 +802,6 @@
       "org": "rocket.chat",
       "github": "RocketChat/Rocket.Chat",
       "logo": "https://avatars.githubusercontent.com/RocketChat",
-      "title": "Prompt user to disable offline email notifications when his mobile push notifications are enabled",
-      "url": "https://github.com/RocketChat/Rocket.Chat/issues/2839",
-      "repo": "RocketChat/Rocket.Chat",
-      "labels": [
-        "type: improvement",
-        "triaged",
-        "good first issue"
-      ],
-      "comments": 17,
-      "created_at": "2016-04-11T19:02:08Z",
-      "updated_at": "2026-12-03T16:56:09Z",
-      "language": null
-    },
-    {
-      "org": "rocket.chat",
-      "github": "RocketChat/Rocket.Chat",
-      "logo": "https://avatars.githubusercontent.com/RocketChat",
       "title": "Settings for confirmation for using @all notification on messages",
       "url": "https://github.com/RocketChat/Rocket.Chat/issues/909",
       "repo": "RocketChat/Rocket.Chat",
@@ -712,24 +832,6 @@
       "comments": 19,
       "created_at": "2016-04-18T20:41:25Z",
       "updated_at": "2026-12-03T16:52:11Z",
-      "language": null
-    },
-    {
-      "org": "Rizin",
-      "github": "rizinorg/rizin",
-      "logo": "https://avatars.githubusercontent.com/rizinorg",
-      "title": "Add missing header (`iH`) information to some bin formats",
-      "url": "https://github.com/rizinorg/rizin/issues/5728",
-      "repo": "rizinorg/rizin",
-      "labels": [
-        "enhancement",
-        "good first issue",
-        "RzBin",
-        "test-required"
-      ],
-      "comments": 6,
-      "created_at": "2026-01-04T12:15:54Z",
-      "updated_at": "2026-12-03T05:12:57Z",
       "language": null
     },
     {
@@ -811,24 +913,6 @@
       "comments": 11,
       "created_at": "2022-10-21T11:28:23Z",
       "updated_at": "2026-12-01T18:34:00Z",
-      "language": null
-    },
-    {
-      "org": "Submitty",
-      "github": "Submitty/Submitty",
-      "logo": "https://avatars.githubusercontent.com/Submitty",
-      "title": "include name of original author & editor in notification of edited post",
-      "url": "https://github.com/Submitty/Submitty/issues/13365",
-      "repo": "Submitty/Submitty",
-      "labels": [
-        "bug",
-        "good first issue",
-        "Discussion Forum / Live Chat",
-        "Notifications / Email"
-      ],
-      "comments": 5,
-      "created_at": "2026-09-17T14:42:32Z",
-      "updated_at": "2026-11-30T07:02:05Z",
       "language": null
     },
     {
@@ -1044,23 +1128,6 @@
       "language": null
     },
     {
-      "org": "Submitty",
-      "github": "Submitty/Submitty",
-      "logo": "https://avatars.githubusercontent.com/Submitty",
-      "title": "\"who got what mark\" + I graded them",
-      "url": "https://github.com/Submitty/Submitty/issues/13671",
-      "repo": "Submitty/Submitty",
-      "labels": [
-        "enhancement / feature request",
-        "TA Grading / TA UI",
-        "good first issue"
-      ],
-      "comments": 3,
-      "created_at": "2026-11-21T03:22:28Z",
-      "updated_at": "2026-11-24T10:18:06Z",
-      "language": null
-    },
-    {
       "org": "preCICE",
       "github": "precice/precice",
       "logo": "https://avatars.githubusercontent.com/precice",
@@ -1195,21 +1262,6 @@
       "language": null
     },
     {
-      "org": "AnkiDroid",
-      "github": "ankidroid/Anki-Android",
-      "logo": "https://avatars.githubusercontent.com/ankidroid",
-      "title": "Improve some dialogs (mostly string changes)",
-      "url": "https://github.com/ankidroid/Anki-Android/issues/20508",
-      "repo": "ankidroid/Anki-Android",
-      "labels": [
-        "Good First Issue"
-      ],
-      "comments": 36,
-      "created_at": "2026-03-18T12:37:25Z",
-      "updated_at": "2026-11-19T18:13:39Z",
-      "language": null
-    },
-    {
       "org": "cBioPortal for Cancer Genomics",
       "github": "cBioPortal/cbioportal",
       "logo": "https://avatars.githubusercontent.com/cBioPortal",
@@ -1283,26 +1335,6 @@
       "language": null
     },
     {
-      "org": "Internet Archive",
-      "github": "internetarchive/openlibrary",
-      "logo": "https://avatars.githubusercontent.com/internetarchive",
-      "title": "Auto-select language if the typed input exactly matches a valid option",
-      "url": "https://github.com/internetarchive/openlibrary/issues/10701",
-      "repo": "internetarchive/openlibrary",
-      "labels": [
-        "Priority: 3",
-        "Good First Issue",
-        "Theme: Editing",
-        "Needs: Breakdown",
-        "Needs: Response",
-        "Lead: @lokesh"
-      ],
-      "comments": 3,
-      "created_at": "2025-04-21T09:56:09Z",
-      "updated_at": "2026-11-18T08:33:40Z",
-      "language": null
-    },
-    {
       "org": "MoFA Org",
       "github": "mofa-org/mofa",
       "logo": "https://avatars.githubusercontent.com/mofa-org",
@@ -1352,23 +1384,6 @@
       "comments": 3,
       "created_at": "2026-03-05T08:42:05Z",
       "updated_at": "2026-11-10T16:48:57Z",
-      "language": null
-    },
-    {
-      "org": "GNU Radio",
-      "github": "gnuradio/gnuradio",
-      "logo": "https://avatars.githubusercontent.com/gnuradio",
-      "title": "Detect when modtool needs pygccxml and doesn't have it",
-      "url": "https://github.com/gnuradio/gnuradio/issues/6441",
-      "repo": "gnuradio/gnuradio",
-      "labels": [
-        "Feature Request",
-        "good first issue",
-        "modtool"
-      ],
-      "comments": 6,
-      "created_at": "2022-12-19T19:27:18Z",
-      "updated_at": "2026-11-08T02:54:36Z",
       "language": null
     },
     {
@@ -1793,21 +1808,6 @@
       "comments": 6,
       "created_at": "2025-05-09T01:14:13Z",
       "updated_at": "2026-08-25T06:32:39Z",
-      "language": null
-    },
-    {
-      "org": "OpenELIS Global",
-      "github": "DIGI-UW/OpenELIS-Global-2",
-      "logo": "https://avatars.githubusercontent.com/DIGI-UW",
-      "title": "Add tags to result reports",
-      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/2895",
-      "repo": "DIGI-UW/OpenELIS-Global-2",
-      "labels": [
-        "good first issue"
-      ],
-      "comments": 6,
-      "created_at": "2026-02-20T13:22:10Z",
-      "updated_at": "2026-08-14T17:20:54Z",
       "language": null
     },
     {
