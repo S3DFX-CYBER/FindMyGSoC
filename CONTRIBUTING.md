@@ -44,9 +44,15 @@ npx serve . -l 3000        # then open http://localhost:3000
 
 ### Windows (PowerShell)
 
-Run the clone commands above in PowerShell. If PowerShell reports that
-`npx.ps1` cannot run because script execution is disabled, allow locally created
-scripts for your account, then start the server:
+Run the clone commands above in PowerShell. Use the `.cmd` shim to avoid an
+`npx.ps1` execution-policy error:
+
+```powershell
+npx.cmd serve . -l 3000
+```
+
+Alternatively, allow locally created PowerShell scripts for your account, then
+run the original command:
 
 ```powershell
 Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
@@ -64,8 +70,8 @@ edge functions in `api/`. To test those functions locally, install the Vercel
 CLI and use its development server:
 
 ```powershell
-npm i -g vercel
-vercel dev
+npm.cmd i -g vercel
+vercel.cmd dev --local
 ```
 
 For the tooling (lint, tests, data validation):
