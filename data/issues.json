@@ -1,9 +1,251 @@
 {
-  "updated_at": "2026-12-11T19:19:06.891Z",
+  "updated_at": "2026-12-12T17:58:21.623Z",
   "source_org_count": 183,
   "checked_org_count": 183,
   "total_issues": 129,
   "issues": [
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "Implement missing domain objects with full `validate()` function.",
+      "url": "https://github.com/oppia/oppia/issues/21970",
+      "repo": "oppia/oppia",
+      "labels": [
+        "backend",
+        "good first issue",
+        "enhancement",
+        "Impact: Medium",
+        "Work: Low"
+      ],
+      "comments": 343,
+      "created_at": "2025-02-21T13:47:28Z",
+      "updated_at": "2026-12-12T17:08:48Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "[Feature Request]: Add tests to fully cover all branches of the backend code.",
+      "url": "https://github.com/oppia/oppia/issues/21308",
+      "repo": "oppia/oppia",
+      "labels": [
+        "good first issue",
+        "enhancement",
+        "Impact: Medium",
+        "Work: Low"
+      ],
+      "comments": 307,
+      "created_at": "2024-11-20T12:43:35Z",
+      "updated_at": "2026-12-12T17:07:10Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "[Feature Request]: Migrate acceptance tests for topic-manager from Puppeteer to Playwright",
+      "url": "https://github.com/oppia/oppia/issues/26736",
+      "repo": "oppia/oppia",
+      "labels": [
+        "good first issue",
+        "Impact: Medium",
+        "Work: Low"
+      ],
+      "comments": 64,
+      "created_at": "2026-07-12T06:17:23Z",
+      "updated_at": "2026-12-12T16:39:11Z",
+      "language": null
+    },
+    {
+      "org": "LLVM Compiler Infrastructure",
+      "github": "llvm/llvm-project",
+      "logo": "https://avatars.githubusercontent.com/llvm",
+      "title": "Clang 22 and 23: std::same_as  ignores access specifiers",
+      "url": "https://github.com/llvm/llvm-project/issues/201911",
+      "repo": "llvm/llvm-project",
+      "labels": [
+        "good first issue",
+        "clang:frontend",
+        "concepts",
+        "diverges-from:gcc",
+        "need-regression-test"
+      ],
+      "comments": 21,
+      "created_at": "2026-06-05T19:02:40Z",
+      "updated_at": "2026-12-12T11:25:22Z",
+      "language": null
+    },
+    {
+      "org": "Meshery",
+      "github": "meshery/meshery",
+      "logo": "https://avatars.githubusercontent.com/meshery",
+      "title": "[Template] Create an UML Diagram template",
+      "url": "https://github.com/meshery/meshery/issues/12451",
+      "repo": "meshery/meshery",
+      "labels": [
+        "kind/enhancement",
+        "help wanted",
+        "good first issue",
+        "issue/willfix",
+        "component/extensions",
+        "type/visual-design"
+      ],
+      "comments": 16,
+      "created_at": "2024-10-22T14:30:55Z",
+      "updated_at": "2026-12-12T11:00:01Z",
+      "language": null
+    },
+    {
+      "org": "OpenMS Inc",
+      "github": "OpenMS/OpenMS",
+      "logo": "https://avatars.githubusercontent.com/OpenMS",
+      "title": "Add mzSpecLib (HUPO-PSI spectral library standard) read/write support",
+      "url": "https://github.com/OpenMS/OpenMS/issues/10172",
+      "repo": "OpenMS/OpenMS",
+      "labels": [
+        "enhancement",
+        "File Format",
+        "good first issue"
+      ],
+      "comments": 4,
+      "created_at": "2026-09-17T16:36:21Z",
+      "updated_at": "2026-12-12T10:59:26Z",
+      "language": null
+    },
+    {
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "Fix JavaScript lint errors",
+      "url": "https://github.com/stdlib-js/stdlib/issues/17167",
+      "repo": "stdlib-js/stdlib",
+      "labels": [
+        "Good First Issue"
+      ],
+      "comments": 2,
+      "created_at": "2026-12-05T00:09:34Z",
+      "updated_at": "2026-12-12T10:06:59Z",
+      "language": null
+    },
+    {
+      "org": "Jenkins",
+      "github": "jenkinsci/jenkins",
+      "logo": "https://avatars.githubusercontent.com/jenkinsci",
+      "title": "[JENKINS-36720] Investigate/cleanup spotbugs issues in Jenkins core",
+      "url": "https://github.com/jenkinsci/jenkins/issues/17340",
+      "repo": "jenkinsci/jenkins",
+      "labels": [
+        "good first issue",
+        "imported-jira-issue",
+        "component:core",
+        "priority:minor",
+        "resolution:unresolved",
+        "jira-type:task"
+      ],
+      "comments": 16,
+      "created_at": "2016-07-15T16:39:37Z",
+      "updated_at": "2026-12-12T09:57:13Z",
+      "language": null
+    },
+    {
+      "org": "Internet Archive",
+      "github": "internetarchive/openlibrary",
+      "logo": "https://avatars.githubusercontent.com/internetarchive",
+      "title": "Long title on community edits page causes styling weirdness",
+      "url": "https://github.com/internetarchive/openlibrary/issues/14323",
+      "repo": "internetarchive/openlibrary",
+      "labels": [
+        "Good First Issue",
+        "Affects: UI",
+        "Priority: 4",
+        "Needs: Response",
+        "Lead: @lokesh",
+        "Module: CSS",
+        "Needs: Review Assignee"
+      ],
+      "comments": 6,
+      "created_at": "2026-11-09T09:05:02Z",
+      "updated_at": "2026-12-12T08:37:05Z",
+      "language": null
+    },
+    {
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "[RFC]: Improve zero-dimensional ndarray creation in tests and examples",
+      "url": "https://github.com/stdlib-js/stdlib/issues/16654",
+      "repo": "stdlib-js/stdlib",
+      "labels": [
+        "RFC",
+        "Documentation",
+        "difficulty: 1",
+        "Accepted",
+        "Good First Issue",
+        "Tracking Issue",
+        "JavaScript",
+        "Modernization"
+      ],
+      "comments": 4,
+      "created_at": "2026-11-16T08:07:10Z",
+      "updated_at": "2026-12-12T08:20:11Z",
+      "language": null
+    },
+    {
+      "org": "FreeCAD",
+      "github": "FreeCAD/FreeCAD",
+      "logo": "https://avatars.githubusercontent.com/FreeCAD",
+      "title": "macOS: Finder Open With / double-click only opens .FCStd, not other supported types",
+      "url": "https://github.com/FreeCAD/FreeCAD/issues/34675",
+      "repo": "FreeCAD/FreeCAD",
+      "labels": [
+        "Mod: Core",
+        "Good first issue",
+        "OS: macOS"
+      ],
+      "comments": 1,
+      "created_at": "2026-11-28T14:35:59Z",
+      "updated_at": "2026-12-12T07:36:59Z",
+      "language": null
+    },
+    {
+      "org": "Kiwix",
+      "github": "kiwix/kiwix-android",
+      "logo": "https://avatars.githubusercontent.com/kiwix",
+      "title": "Settings: \"Download content only via WiFi\" repeats its title as the summary",
+      "url": "https://github.com/kiwix/kiwix-android/issues/5305",
+      "repo": "kiwix/kiwix-android",
+      "labels": [
+        "enhancement",
+        "good first issue"
+      ],
+      "comments": 7,
+      "created_at": "2026-11-19T11:29:42Z",
+      "updated_at": "2026-12-12T05:20:47Z",
+      "language": null
+    },
+    {
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "[RFC]: add tests to `@stdlib/dstructs/compact-adjacency-matrix`",
+      "url": "https://github.com/stdlib-js/stdlib/issues/1330",
+      "repo": "stdlib-js/stdlib",
+      "labels": [
+        "RFC",
+        "Tests",
+        "Accepted",
+        "Good First Issue",
+        "priority: Normal",
+        "JavaScript",
+        "difficulty: 2"
+      ],
+      "comments": 13,
+      "created_at": "2024-02-21T05:03:16Z",
+      "updated_at": "2026-12-11T21:47:24Z",
+      "language": null
+    },
     {
       "org": "GNU Radio",
       "github": "gnuradio/gnuradio",
@@ -19,59 +261,6 @@
       "comments": 16,
       "created_at": "2019-01-07T21:39:17Z",
       "updated_at": "2026-12-11T18:31:54Z",
-      "language": null
-    },
-    {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "[Feature Request]: Migrate acceptance tests for translation-reviewer from Puppeteer to Playwright",
-      "url": "https://github.com/oppia/oppia/issues/26841",
-      "repo": "oppia/oppia",
-      "labels": [
-        "good first issue",
-        "enhancement",
-        "Impact: Medium",
-        "Work: Medium"
-      ],
-      "comments": 13,
-      "created_at": "2026-07-19T16:11:09Z",
-      "updated_at": "2026-12-11T18:18:52Z",
-      "language": null
-    },
-    {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "Implement validation job for prod models inheriting from base models",
-      "url": "https://github.com/oppia/oppia/issues/21869",
-      "repo": "oppia/oppia",
-      "labels": [
-        "good first issue",
-        "enhancement",
-        "Impact: High",
-        "Work: Medium"
-      ],
-      "comments": 93,
-      "created_at": "2025-02-06T18:01:49Z",
-      "updated_at": "2026-12-11T18:11:37Z",
-      "language": null
-    },
-    {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "[Feature Request]: Migrate acceptance tests for topic-manager from Puppeteer to Playwright",
-      "url": "https://github.com/oppia/oppia/issues/26736",
-      "repo": "oppia/oppia",
-      "labels": [
-        "good first issue",
-        "Impact: Medium",
-        "Work: Low"
-      ],
-      "comments": 55,
-      "created_at": "2026-07-12T06:17:23Z",
-      "updated_at": "2026-12-11T18:02:59Z",
       "language": null
     },
     {
@@ -126,67 +315,6 @@
       "comments": 18,
       "created_at": "2016-04-11T19:02:08Z",
       "updated_at": "2026-12-11T16:50:17Z",
-      "language": null
-    },
-    {
-      "org": "Internet Archive",
-      "github": "internetarchive/openlibrary",
-      "logo": "https://avatars.githubusercontent.com/internetarchive",
-      "title": "Long title on community edits page causes styling weirdness",
-      "url": "https://github.com/internetarchive/openlibrary/issues/14323",
-      "repo": "internetarchive/openlibrary",
-      "labels": [
-        "Good First Issue",
-        "Affects: UI",
-        "Priority: 4",
-        "Needs: Response",
-        "Lead: @lokesh",
-        "Module: CSS",
-        "Needs: Review Assignee"
-      ],
-      "comments": 6,
-      "created_at": "2026-11-09T09:05:02Z",
-      "updated_at": "2026-12-11T10:29:01Z",
-      "language": null
-    },
-    {
-      "org": "Meshery",
-      "github": "meshery/meshery",
-      "logo": "https://avatars.githubusercontent.com/meshery",
-      "title": "[Template] Create an UML Diagram template",
-      "url": "https://github.com/meshery/meshery/issues/12451",
-      "repo": "meshery/meshery",
-      "labels": [
-        "kind/enhancement",
-        "help wanted",
-        "good first issue",
-        "issue/willfix",
-        "component/extensions",
-        "type/visual-design"
-      ],
-      "comments": 15,
-      "created_at": "2024-10-22T14:30:55Z",
-      "updated_at": "2026-12-11T07:12:26Z",
-      "language": null
-    },
-    {
-      "org": "Jenkins",
-      "github": "jenkinsci/jenkins",
-      "logo": "https://avatars.githubusercontent.com/jenkinsci",
-      "title": "[JENKINS-36720] Investigate/cleanup spotbugs issues in Jenkins core",
-      "url": "https://github.com/jenkinsci/jenkins/issues/17340",
-      "repo": "jenkinsci/jenkins",
-      "labels": [
-        "good first issue",
-        "imported-jira-issue",
-        "component:core",
-        "priority:minor",
-        "resolution:unresolved",
-        "jira-type:task"
-      ],
-      "comments": 15,
-      "created_at": "2016-07-15T16:39:37Z",
-      "updated_at": "2026-12-11T07:00:35Z",
       "language": null
     },
     {
@@ -254,38 +382,6 @@
       "comments": 2,
       "created_at": "2026-10-23T16:59:21Z",
       "updated_at": "2026-12-11T02:07:00Z",
-      "language": null
-    },
-    {
-      "org": "Rizin",
-      "github": "rizinorg/rizin",
-      "logo": "https://avatars.githubusercontent.com/rizinorg",
-      "title": "Macros are not serialized on `Ps` to the project",
-      "url": "https://github.com/rizinorg/rizin/issues/6908",
-      "repo": "rizinorg/rizin",
-      "labels": [
-        "bug",
-        "good first issue",
-        "projects"
-      ],
-      "comments": 2,
-      "created_at": "2026-10-16T22:22:03Z",
-      "updated_at": "2026-12-11T01:51:46Z",
-      "language": null
-    },
-    {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "Fix JavaScript lint errors",
-      "url": "https://github.com/stdlib-js/stdlib/issues/11936",
-      "repo": "stdlib-js/stdlib",
-      "labels": [
-        "Good First Issue"
-      ],
-      "comments": 4,
-      "created_at": "2026-05-05T00:29:16Z",
-      "updated_at": "2026-12-11T00:16:54Z",
       "language": null
     },
     {
@@ -447,22 +543,6 @@
       "language": null
     },
     {
-      "org": "LLVM Compiler Infrastructure",
-      "github": "llvm/llvm-project",
-      "logo": "https://avatars.githubusercontent.com/llvm",
-      "title": "[libc] Request for Annex K via `__STDC_WANT_LIB_EXT1__` doesn't work as expected",
-      "url": "https://github.com/llvm/llvm-project/issues/195276",
-      "repo": "llvm/llvm-project",
-      "labels": [
-        "good first issue",
-        "libc"
-      ],
-      "comments": 18,
-      "created_at": "2026-05-01T15:22:00Z",
-      "updated_at": "2026-12-09T18:55:05Z",
-      "language": null
-    },
-    {
       "org": "Meshery",
       "github": "meshery/meshery",
       "logo": "https://avatars.githubusercontent.com/meshery",
@@ -566,39 +646,6 @@
       "language": null
     },
     {
-      "org": "FreeCAD",
-      "github": "FreeCAD/FreeCAD",
-      "logo": "https://avatars.githubusercontent.com/FreeCAD",
-      "title": "Draft: AddToGroup offers the selected group to add to itself",
-      "url": "https://github.com/FreeCAD/FreeCAD/issues/28476",
-      "repo": "FreeCAD/FreeCAD",
-      "labels": [
-        "Mod: Draft",
-        "Type: Feature",
-        "Good first issue",
-        "Status: In Fork / Addon available"
-      ],
-      "comments": 7,
-      "created_at": "2026-03-20T15:46:46Z",
-      "updated_at": "2026-12-08T17:01:27Z",
-      "language": null
-    },
-    {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/develop/docs/misc/built_in_math_bugs.md",
-      "url": "https://github.com/stdlib-js/stdlib/issues/17026",
-      "repo": "stdlib-js/stdlib",
-      "labels": [
-        "Good First Issue"
-      ],
-      "comments": 4,
-      "created_at": "2026-12-01T02:18:24Z",
-      "updated_at": "2026-12-08T14:04:01Z",
-      "language": null
-    },
-    {
       "org": "AnkiDroid",
       "github": "ankidroid/Anki-Android",
       "logo": "https://avatars.githubusercontent.com/ankidroid",
@@ -649,21 +696,6 @@
       "language": null
     },
     {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "Fix JavaScript lint errors",
-      "url": "https://github.com/stdlib-js/stdlib/issues/17222",
-      "repo": "stdlib-js/stdlib",
-      "labels": [
-        "Good First Issue"
-      ],
-      "comments": 1,
-      "created_at": "2026-12-07T00:11:14Z",
-      "updated_at": "2026-12-07T00:11:21Z",
-      "language": null
-    },
-    {
       "org": "Rizin",
       "github": "rizinorg/rizin",
       "logo": "https://avatars.githubusercontent.com/rizinorg",
@@ -695,22 +727,6 @@
       "comments": 11,
       "created_at": "2023-02-17T09:41:56Z",
       "updated_at": "2026-12-06T14:38:57Z",
-      "language": null
-    },
-    {
-      "org": "Kiwix",
-      "github": "kiwix/kiwix-android",
-      "logo": "https://avatars.githubusercontent.com/kiwix",
-      "title": "Settings: \"Download content only via WiFi\" repeats its title as the summary",
-      "url": "https://github.com/kiwix/kiwix-android/issues/5305",
-      "repo": "kiwix/kiwix-android",
-      "labels": [
-        "enhancement",
-        "good first issue"
-      ],
-      "comments": 6,
-      "created_at": "2026-11-19T11:29:42Z",
-      "updated_at": "2026-12-06T09:45:47Z",
       "language": null
     },
     {
@@ -832,6 +848,24 @@
       "comments": 19,
       "created_at": "2016-04-18T20:41:25Z",
       "updated_at": "2026-12-03T16:52:11Z",
+      "language": null
+    },
+    {
+      "org": "Rizin",
+      "github": "rizinorg/rizin",
+      "logo": "https://avatars.githubusercontent.com/rizinorg",
+      "title": "Add missing header (`iH`) information to some bin formats",
+      "url": "https://github.com/rizinorg/rizin/issues/5728",
+      "repo": "rizinorg/rizin",
+      "labels": [
+        "enhancement",
+        "good first issue",
+        "RzBin",
+        "test-required"
+      ],
+      "comments": 6,
+      "created_at": "2026-01-04T12:15:54Z",
+      "updated_at": "2026-12-03T05:12:57Z",
       "language": null
     },
     {
@@ -1088,23 +1122,6 @@
       "comments": 1,
       "created_at": "2025-09-09T04:30:18Z",
       "updated_at": "2026-11-25T09:39:34Z",
-      "language": null
-    },
-    {
-      "org": "OpenMS Inc",
-      "github": "OpenMS/OpenMS",
-      "logo": "https://avatars.githubusercontent.com/OpenMS",
-      "title": "Add mzSpecLib (HUPO-PSI spectral library standard) read/write support",
-      "url": "https://github.com/OpenMS/OpenMS/issues/10172",
-      "repo": "OpenMS/OpenMS",
-      "labels": [
-        "enhancement",
-        "File Format",
-        "good first issue"
-      ],
-      "comments": 3,
-      "created_at": "2026-09-17T16:36:21Z",
-      "updated_at": "2026-11-25T07:28:55Z",
       "language": null
     },
     {

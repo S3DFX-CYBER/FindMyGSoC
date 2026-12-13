@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-11T19:19:06.938Z",
+  "generatedAt": "2026-12-12T17:58:21.667Z",
   "totalIssues": 129,
   "totalOrgs": 57,
-  "totalLabels": 176,
+  "totalLabels": 181,
   "topOrganizations": [
-    "GNU Radio",
     "Oppia Foundation",
-    "Open Food Facts",
     "LLVM Compiler Infrastructure",
-    "rocket.chat",
-    "Internet Archive",
     "Meshery",
+    "OpenMS Inc",
+    "stdlib",
     "Jenkins",
+    "Internet Archive",
     "FreeCAD",
-    "Submitty"
+    "Kiwix",
+    "GNU Radio"
   ]
 }
