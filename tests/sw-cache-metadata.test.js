@@ -6,7 +6,8 @@ const path = require('node:path');
 
 const {
   cacheNameForHash,
-  checkServiceWorker
+  checkServiceWorker,
+  parseCriticalAssets
 } = require('../scripts/check-sw-cache.js');
 
 function createFixture(t) {
@@ -52,6 +53,62 @@ test('--write updates the assets hash and CACHE_NAME together', (t) => {
   assert.strictEqual(after.storedHash, after.actualHash);
   assert.strictEqual(after.cacheName, cacheNameForHash(after.actualHash));
   assert.notStrictEqual(after.cacheName, before.cacheName);
+});
+
+test('parses both quote styles and ignores commented entries', () => {
+  const assets = parseCriticalAssets([
+    'const CRITICAL_ASSETS = [',
+    "  'index.html',",
+    '  "privacy.html",',
+    "  // 'removed.html',",
+    '];'
+  ].join('\n'));
+
+  assert.deepStrictEqual(assets, ['index.html', 'privacy.html']);
+});
+
+test('rejects unsupported critical asset expressions instead of skipping them', () => {
+  assert.throws(
+    () => parseCriticalAssets('const CRITICAL_ASSETS = [dynamicAsset];'),
+    /Unsupported CRITICAL_ASSETS entry/
+  );
+});
+
+test('normalizes CRLF in text assets before hashing', (t) => {
+  const fixture = createFixture(t);
+  const assetPath = path.join(fixture.rootDir, 'assets/app.js');
+  fs.writeFileSync(assetPath, 'first\nsecond\n');
+  const lfHash = checkServiceWorker(fixture).actualHash;
+
+  fs.writeFileSync(assetPath, 'first\r\nsecond\r\n');
+  const crlfHash = checkServiceWorker(fixture).actualHash;
+
+  assert.strictEqual(crlfHash, lfHash);
+});
+
+test('resolves root-relative critical asset paths inside the repository', (t) => {
+  const fixture = createFixture(t);
+  const source = fs.readFileSync(fixture.swPath, 'utf8')
+    .replace("'assets/app.js'", "'/assets/app.js'");
+  fs.writeFileSync(fixture.swPath, source);
+
+  const result = checkServiceWorker({ ...fixture, write: true });
+  assert.strictEqual(result.valid, true);
+});
+
+test('--write replaces an empty hash line without consuming CACHE_NAME', (t) => {
+  const fixture = createFixture(t);
+  const source = fs.readFileSync(fixture.swPath, 'utf8')
+    .replace("const CACHE_NAME", "// assets-hash:\nconst CACHE_NAME");
+  fs.writeFileSync(fixture.swPath, source);
+
+  const result = checkServiceWorker({ ...fixture, write: true });
+  const updatedSource = fs.readFileSync(fixture.swPath, 'utf8');
+
+  assert.strictEqual(result.valid, true);
+  assert.match(updatedSource, /^\/\/ assets-hash: [a-f\d]{64}$/m);
+  assert.match(updatedSource, /^const CACHE_NAME = 'gsoc-finder-[a-f\d]{16}';$/m);
+  assert.strictEqual((updatedSource.match(/assets-hash:/g) || []).length, 1);
 });
 
 test('repository service worker cache metadata is current', () => {

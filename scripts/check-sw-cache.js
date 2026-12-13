@@ -7,9 +7,10 @@ const path = require('node:path');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const SW_PATH = path.join(ROOT_DIR, 'sw.js');
-const HASH_LINE_PATTERN = /^\/\/ assets-hash:\s*(\S+)\s*$/m;
+const HASH_LINE_PATTERN = /^\/\/ assets-hash:[ \t]*(\S*)[ \t]*$/m;
 const CACHE_NAME_PATTERN = /const CACHE_NAME\s*=\s*'([^']+)';/;
 const CRITICAL_ASSETS_PATTERN = /const CRITICAL_ASSETS\s*=\s*\[([\s\S]*?)\];/;
+const TEXT_ASSET_EXTENSIONS = new Set(['.css', '.html', '.js', '.json', '.mjs', '.txt', '.xml']);
 
 function parseCriticalAssets(source) {
   const listMatch = source.match(CRITICAL_ASSETS_PATTERN);
@@ -17,7 +18,17 @@ function parseCriticalAssets(source) {
     throw new Error('Could not find CRITICAL_ASSETS in sw.js');
   }
 
-  const assets = Array.from(listMatch[1].matchAll(/'([^']+)'/g), (match) => match[1]);
+  const assets = [];
+  listMatch[1].split(/\r?\n/).forEach((line) => {
+    const trimmed = line.trim();
+    if (!trimmed || trimmed.startsWith('//')) return;
+
+    const entryMatch = trimmed.match(/^(['"])([^'"]+)\1\s*,?\s*(?:\/\/.*)?$/);
+    if (!entryMatch) {
+      throw new Error(`Unsupported CRITICAL_ASSETS entry: ${trimmed}`);
+    }
+    assets.push(entryMatch[2]);
+  });
   if (assets.length === 0) {
     throw new Error('CRITICAL_ASSETS must contain at least one local asset');
   }
@@ -25,14 +36,14 @@ function parseCriticalAssets(source) {
 }
 
 function resolveAssetPath(rootDir, asset) {
-  if (/^[a-z][a-z\d+.-]*:/i.test(asset)) {
+  if (/^[a-z][a-z\d+.-]*:/i.test(asset) || asset.startsWith('//')) {
     throw new Error(`CRITICAL_ASSETS contains a non-local URL: ${asset}`);
   }
 
   // Vercel serves landing.html for the root route represented by "./".
   const relativePath = asset === './'
     ? 'landing.html'
-    : asset.replace(/^\.\//, '').split(/[?#]/, 1)[0];
+    : asset.replace(/^(?:\.\/|\/)/, '').split(/[?#]/, 1)[0];
   const resolvedPath = path.resolve(rootDir, relativePath);
   const relativeToRoot = path.relative(rootDir, resolvedPath);
 
@@ -45,12 +56,20 @@ function resolveAssetPath(rootDir, asset) {
   return resolvedPath;
 }
 
+function readAssetForHash(filePath) {
+  const contents = fs.readFileSync(filePath);
+  if (!TEXT_ASSET_EXTENSIONS.has(path.extname(filePath).toLowerCase())) {
+    return contents;
+  }
+  return Buffer.from(contents.toString('utf8').replace(/\r\n/g, '\n'));
+}
+
 function calculateAssetsHash(rootDir, assets) {
   const hash = crypto.createHash('sha256');
   assets.forEach((asset) => {
     hash.update(asset);
     hash.update('\0');
-    hash.update(fs.readFileSync(resolveAssetPath(rootDir, asset)));
+    hash.update(readAssetForHash(resolveAssetPath(rootDir, asset)));
     hash.update('\0');
   });
   return hash.digest('hex');
