@@ -7,27 +7,70 @@ const path = require('node:path');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const SW_PATH = path.join(ROOT_DIR, 'sw.js');
-const HASH_LINE_PATTERN = /^\/\/ assets-hash:[ \t]*(\S*)[ \t]*$/m;
+const HASH_LINE_PREFIX = '// assets-hash:';
 const CACHE_NAME_PATTERN = /const CACHE_NAME\s*=\s*'([^']+)';/;
-const CRITICAL_ASSETS_PATTERN = /const CRITICAL_ASSETS\s*=\s*\[([\s\S]*?)\];/;
 const TEXT_ASSET_EXTENSIONS = new Set(['.css', '.html', '.js', '.json', '.mjs', '.txt', '.xml']);
 
-function parseCriticalAssets(source) {
-  const listMatch = source.match(CRITICAL_ASSETS_PATTERN);
-  if (!listMatch) {
+function criticalAssetsBody(source) {
+  const declarationIndex = source.indexOf('const CRITICAL_ASSETS');
+  const openingBracketIndex = source.indexOf('[', declarationIndex);
+  if (declarationIndex === -1 || openingBracketIndex === -1) {
     throw new Error('Could not find CRITICAL_ASSETS in sw.js');
   }
 
+  let quote = '';
+  let escaped = false;
+  let lineComment = false;
+  for (let index = openingBracketIndex + 1; index < source.length; index += 1) {
+    const character = source[index];
+    const nextCharacter = source[index + 1];
+
+    if (lineComment) {
+      if (character === '\n') lineComment = false;
+      continue;
+    }
+    if (quote) {
+      if (escaped) {
+        escaped = false;
+      } else if (character === '\\') {
+        escaped = true;
+      } else if (character === quote) {
+        quote = '';
+      }
+      continue;
+    }
+    if (character === '/' && nextCharacter === '/') {
+      lineComment = true;
+      index += 1;
+    } else if (character === "'" || character === '"') {
+      quote = character;
+    } else if (character === ']') {
+      return source.slice(openingBracketIndex + 1, index);
+    }
+  }
+
+  throw new Error('Could not find the end of CRITICAL_ASSETS in sw.js');
+}
+
+function parseCriticalAssets(source) {
   const assets = [];
-  listMatch[1].split(/\r?\n/).forEach((line) => {
+  criticalAssetsBody(source).split(/\r?\n/).forEach((line) => {
     const trimmed = line.trim();
     if (!trimmed || trimmed.startsWith('//')) return;
 
-    const entryMatch = trimmed.match(/^(['"])([^'"]+)\1\s*,?\s*(?:\/\/.*)?$/);
-    if (!entryMatch) {
+    const quote = trimmed[0];
+    const closingQuoteIndex = quote === "'" || quote === '"'
+      ? trimmed.indexOf(quote, 1)
+      : -1;
+    let remainder = closingQuoteIndex > 1
+      ? trimmed.slice(closingQuoteIndex + 1).trimStart()
+      : '';
+    if (remainder.startsWith(',')) remainder = remainder.slice(1).trimStart();
+
+    if (closingQuoteIndex <= 1 || (remainder && !remainder.startsWith('//'))) {
       throw new Error(`Unsupported CRITICAL_ASSETS entry: ${trimmed}`);
     }
-    assets.push(entryMatch[2]);
+    assets.push(trimmed.slice(1, closingQuoteIndex));
   });
   if (assets.length === 0) {
     throw new Error('CRITICAL_ASSETS must contain at least one local asset');
@@ -61,7 +104,7 @@ function readAssetForHash(filePath) {
   if (!TEXT_ASSET_EXTENSIONS.has(path.extname(filePath).toLowerCase())) {
     return contents;
   }
-  return Buffer.from(contents.toString('utf8').replace(/\r\n/g, '\n'));
+  return Buffer.from(contents.toString('utf8').replaceAll('\r\n', '\n'));
 }
 
 function calculateAssetsHash(rootDir, assets) {
@@ -88,7 +131,10 @@ function inspectServiceWorker(rootDir, swPath) {
 
   const assets = parseCriticalAssets(source);
   const actualHash = calculateAssetsHash(rootDir, assets);
-  const storedHash = source.match(HASH_LINE_PATTERN)?.[1] || '';
+  const existingHashLine = source
+    .split(/\r?\n/)
+    .find((line) => line.startsWith(HASH_LINE_PREFIX));
+  const storedHash = existingHashLine?.slice(HASH_LINE_PREFIX.length).trim() || '';
   const cacheName = cacheNameMatch[1];
   const expectedCacheName = cacheNameForHash(actualHash);
 
@@ -105,9 +151,12 @@ function inspectServiceWorker(rootDir, swPath) {
 function writeServiceWorkerMetadata(swPath, inspection) {
   const hashLine = `// assets-hash: ${inspection.actualHash}`;
   let source = inspection.source;
+  const existingHashLine = source
+    .split(/\r?\n/)
+    .find((line) => line.startsWith(HASH_LINE_PREFIX));
 
-  if (HASH_LINE_PATTERN.test(source)) {
-    source = source.replace(HASH_LINE_PATTERN, hashLine);
+  if (existingHashLine !== undefined) {
+    source = source.replace(existingHashLine, hashLine);
   } else {
     source = source.replace(CACHE_NAME_PATTERN, `${hashLine}\n$&`);
   }

@@ -67,6 +67,18 @@ test('parses both quote styles and ignores commented entries', () => {
   assert.deepStrictEqual(assets, ['index.html', 'privacy.html']);
 });
 
+test('ignores an array terminator inside a critical asset comment', () => {
+  const assets = parseCriticalAssets([
+    'const CRITICAL_ASSETS = [',
+    "  'index.html',",
+    '  // Example terminator: ];',
+    "  'privacy.html',",
+    '];'
+  ].join('\n'));
+
+  assert.deepStrictEqual(assets, ['index.html', 'privacy.html']);
+});
+
 test('rejects unsupported critical asset expressions instead of skipping them', () => {
   assert.throws(
     () => parseCriticalAssets('const CRITICAL_ASSETS = [dynamicAsset];'),
