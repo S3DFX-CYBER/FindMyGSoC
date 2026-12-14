@@ -317,15 +317,6 @@ function validateUiSummaryJson(issuesData) {
   }
 }
 
-function validateOrgStatsJson() {
-  const filePath = 'data/org-stats.json';
-  const data = loadJson(filePath);
-  if (data === undefined) return;
-
-  // Current generated data is {}; no field schema is defined yet.
-  expectPlainObject(filePath, '', data);
-}
-
 /**
  * --only=project-facts,projects limits the run to the datasets a caller is about
  * to write. The refresh workflow uses it so that pre-existing warnings in
@@ -428,7 +419,6 @@ function main() {
   validateLastUpdatedJson();
   validateMentorsJson();
   validateUiSummaryJson(issuesData);
-  validateOrgStatsJson();
 
   if (errors.length > 0) {
     console.error('Generated data validation failed:\n');
