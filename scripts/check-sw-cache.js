@@ -11,6 +11,12 @@ const HASH_LINE_PREFIX = '// assets-hash:';
 const CACHE_NAME_PATTERN = /const CACHE_NAME\s*=\s*'([^']+)';/;
 const TEXT_ASSET_EXTENSIONS = new Set(['.css', '.html', '.js', '.json', '.mjs', '.txt', '.xml']);
 
+function updateQuoteState(character, quote, escaped) {
+  if (escaped) return { quote, escaped: false };
+  if (character === '\\') return { quote, escaped: true };
+  return { quote: character === quote ? '' : quote, escaped: false };
+}
+
 function criticalAssetsBody(source) {
   const declarationIndex = source.indexOf('const CRITICAL_ASSETS');
   const openingBracketIndex = source.indexOf('[', declarationIndex);
@@ -26,17 +32,11 @@ function criticalAssetsBody(source) {
     const nextCharacter = source[index + 1];
 
     if (lineComment) {
-      if (character === '\n') lineComment = false;
+      lineComment = character !== '\n';
       continue;
     }
     if (quote) {
-      if (escaped) {
-        escaped = false;
-      } else if (character === '\\') {
-        escaped = true;
-      } else if (character === quote) {
-        quote = '';
-      }
+      ({ quote, escaped } = updateQuoteState(character, quote, escaped));
       continue;
     }
     if (character === '/' && nextCharacter === '/') {
