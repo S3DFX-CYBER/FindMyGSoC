@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-12T17:58:21.667Z",
+  "generatedAt": "2026-12-13T17:23:34.736Z",
   "totalIssues": 129,
-  "totalOrgs": 57,
-  "totalLabels": 181,
+  "totalOrgs": 56,
+  "totalLabels": 183,
   "topOrganizations": [
-    "Oppia Foundation",
-    "LLVM Compiler Infrastructure",
-    "Meshery",
-    "OpenMS Inc",
     "stdlib",
+    "Oppia Foundation",
+    "CircuitVerse.org",
     "Jenkins",
-    "Internet Archive",
-    "FreeCAD",
     "Kiwix",
-    "GNU Radio"
+    "GNU Radio",
+    "Rizin",
+    "FreeCAD",
+    "LLVM Compiler Infrastructure",
+    "Meshery"
   ]
 }
