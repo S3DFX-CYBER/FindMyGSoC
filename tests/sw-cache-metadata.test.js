@@ -86,6 +86,17 @@ test('rejects unsupported critical asset expressions instead of skipping them', 
   );
 });
 
+test('rejects expressions appended to the critical assets array', () => {
+  assert.throws(
+    () => parseCriticalAssets([
+      'const CRITICAL_ASSETS = [',
+      "  'index.html',",
+      "].concat(['privacy.html']);"
+    ].join('\n')),
+    /CRITICAL_ASSETS must be a literal array/
+  );
+});
+
 test('normalizes CRLF in text assets before hashing', (t) => {
   const fixture = createFixture(t);
   const assetPath = path.join(fixture.rootDir, 'assets/app.js');

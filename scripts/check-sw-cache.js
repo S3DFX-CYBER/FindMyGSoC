@@ -45,6 +45,13 @@ function criticalAssetsBody(source) {
     } else if (character === "'" || character === '"') {
       quote = character;
     } else if (character === ']') {
+      const semicolonIndex = source.indexOf(';', index + 1);
+      const initializerSuffix = semicolonIndex === -1
+        ? source.slice(index + 1)
+        : source.slice(index + 1, semicolonIndex);
+      if (semicolonIndex === -1 || initializerSuffix.trim()) {
+        throw new Error('CRITICAL_ASSETS must be a literal array');
+      }
       return source.slice(openingBracketIndex + 1, index);
     }
   }
