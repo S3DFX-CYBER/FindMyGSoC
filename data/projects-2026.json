@@ -1,7 +1,7 @@
 {
  "_meta": {
   "source": "https://summerofcode.withgoogle.com/programs/2026/projects",
-  "fetchedAt": "2026-12-07T14:41:19.965Z",
+  "fetchedAt": "2026-12-14T20:26:43.717Z",
   "year": 2026,
   "projects": 1096,
   "organisations": 183,
@@ -4407,7 +4407,7 @@
     "Learning Systems",
     "Code Generation,"
    ],
-   "contributor": "Ashutoshx7",
+   "contributor": "Ashutoshx11",
    "description": "Sugar Activity on Demand addresses a key barrier in Sugar Labs: the difficulty learners face in creating their own activities due to the need for programming knowledge. This limits access to constructionist learning, where students learn best by building meaningful projects.\n\nThis project introduces an AI-assisted system that allows learners to describe an activity in natural language and receive a fully functional, installable Sugar activity. The system combines a model-agnostic LLM pipeline, a retrieval-augmented knowledge base built from real Sugar Activity source code, and an AST-based val"
   },
   {
