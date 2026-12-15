@@ -1,22 +1,341 @@
 {
-  "updated_at": "2026-12-14T18:57:54.696Z",
+  "updated_at": "2026-12-15T22:54:48.182Z",
   "source_org_count": 183,
   "checked_org_count": 183,
   "total_issues": 130,
   "issues": [
     {
+      "org": "omegaUp",
+      "github": "omegaup/omegaup",
+      "logo": "https://avatars.githubusercontent.com/omegaup",
+      "title": "[BUG] Restore the distraction-free layout for contest participants",
+      "url": "https://github.com/omegaup/omegaup/issues/10747",
+      "repo": "omegaup/omegaup",
+      "labels": [
+        "bug",
+        "Good first issue"
+      ],
+      "comments": 0,
+      "created_at": "2026-12-15T21:25:39Z",
+      "updated_at": "2026-12-15T21:25:39Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "Implement missing domain objects with full `validate()` function.",
+      "url": "https://github.com/oppia/oppia/issues/21970",
+      "repo": "oppia/oppia",
+      "labels": [
+        "backend",
+        "good first issue",
+        "enhancement",
+        "Impact: Medium",
+        "Work: Low"
+      ],
+      "comments": 354,
+      "created_at": "2025-02-21T13:47:28Z",
+      "updated_at": "2026-12-15T20:00:50Z",
+      "language": null
+    },
+    {
+      "org": "FreeCAD",
+      "github": "FreeCAD/FreeCAD",
+      "logo": "https://avatars.githubusercontent.com/FreeCAD",
+      "title": "Link: Selected file loses focus after manual link creation",
+      "url": "https://github.com/FreeCAD/FreeCAD/issues/19783",
+      "repo": "FreeCAD/FreeCAD",
+      "labels": [
+        "Mod: Core",
+        "Topic: User Interface",
+        "Type: Feature",
+        "Good first issue",
+        "Topic: Link"
+      ],
+      "comments": 1,
+      "created_at": "2025-02-22T17:25:18Z",
+      "updated_at": "2026-12-15T19:16:11Z",
+      "language": null
+    },
+    {
+      "org": "Submitty",
+      "github": "Submitty/Submitty",
+      "logo": "https://avatars.githubusercontent.com/Submitty",
+      "title": "Gradeables with \"no\" due date should not include a due date in the notification",
+      "url": "https://github.com/Submitty/Submitty/issues/13202",
+      "repo": "Submitty/Submitty",
+      "labels": [
+        "bug",
+        "good first issue",
+        "Notifications / Email",
+        "Student UI"
+      ],
+      "comments": 5,
+      "created_at": "2026-08-28T16:09:04Z",
+      "updated_at": "2026-12-15T19:13:59Z",
+      "language": null
+    },
+    {
+      "org": "FreeCAD",
+      "github": "FreeCAD/FreeCAD",
+      "logo": "https://avatars.githubusercontent.com/FreeCAD",
+      "title": "Sketcher: Scale default shortcut (Z, P, S) conflicts with Rotate / Polar Transform (Z, P)",
+      "url": "https://github.com/FreeCAD/FreeCAD/issues/32557",
+      "repo": "FreeCAD/FreeCAD",
+      "labels": [
+        "Topic: User Interface",
+        "Mod: Sketcher",
+        "Good first issue",
+        "Type: Has workaround",
+        "Status: Confirmed"
+      ],
+      "comments": 6,
+      "created_at": "2026-09-09T23:56:55Z",
+      "updated_at": "2026-12-15T19:06:11Z",
+      "language": null
+    },
+    {
+      "org": "FreeCAD",
+      "github": "FreeCAD/FreeCAD",
+      "logo": "https://avatars.githubusercontent.com/FreeCAD",
+      "title": "Keyboard shortcut for \"Toggle Right\" also pans the view to the right",
+      "url": "https://github.com/FreeCAD/FreeCAD/issues/34945",
+      "repo": "FreeCAD/FreeCAD",
+      "labels": [
+        "Mod: Core",
+        "Topic: User Interface",
+        "Good first issue"
+      ],
+      "comments": 2,
+      "created_at": "2026-12-09T17:28:24Z",
+      "updated_at": "2026-12-15T18:40:21Z",
+      "language": null
+    },
+    {
+      "org": "Gemini CLI",
+      "github": "google-gemini/gemini-cli",
+      "logo": "https://avatars.githubusercontent.com/google-gemini",
+      "title": "can i add image generation model configs for nano banana ?",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/28445",
+      "repo": "google-gemini/gemini-cli",
+      "labels": [
+        "priority/p2",
+        "area/extensions",
+        "status/bot-triaged",
+        "kind/enhancement",
+        "good first issue",
+        "effort/small"
+      ],
+      "comments": 12,
+      "created_at": "2026-07-19T12:44:26Z",
+      "updated_at": "2026-12-15T16:43:15Z",
+      "language": null
+    },
+    {
+      "org": "SageMath",
+      "github": "sagemath/sage",
+      "logo": "https://avatars.githubusercontent.com/sagemath",
+      "title": "[Meta] Add typing info",
+      "url": "https://github.com/sagemath/sage/issues/41722",
+      "repo": "sagemath/sage",
+      "labels": [
+        "good first issue"
+      ],
+      "comments": 16,
+      "created_at": "2026-02-27T15:47:13Z",
+      "updated_at": "2026-12-15T16:27:07Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "Implement validation job for prod models inheriting from base models",
+      "url": "https://github.com/oppia/oppia/issues/21869",
+      "repo": "oppia/oppia",
+      "labels": [
+        "good first issue",
+        "enhancement",
+        "Impact: High",
+        "Work: Medium"
+      ],
+      "comments": 97,
+      "created_at": "2025-02-06T18:01:49Z",
+      "updated_at": "2026-12-15T15:53:51Z",
+      "language": null
+    },
+    {
       "org": "Konflux",
       "github": "konflux-ci/konflux-ci",
       "logo": "https://avatars.githubusercontent.com/konflux-ci",
-      "title": "cli: align setup-release.sh and create-tenant.sh help/usage exit codes with setup-component.sh",
-      "url": "https://github.com/konflux-ci/konflux-ci/issues/6868",
+      "title": "Remove unused Tekton bundle-reference helpers",
+      "url": "https://github.com/konflux-ci/konflux-ci/issues/10518",
       "repo": "konflux-ci/konflux-ci",
       "labels": [
         "good first issue"
       ],
-      "comments": 1,
-      "created_at": "2026-05-14T10:28:41Z",
-      "updated_at": "2026-12-14T18:13:02Z",
+      "comments": 2,
+      "created_at": "2026-12-15T10:32:44Z",
+      "updated_at": "2026-12-15T15:28:46Z",
+      "language": null
+    },
+    {
+      "org": "Meshery",
+      "github": "meshery/meshery",
+      "logo": "https://avatars.githubusercontent.com/meshery",
+      "title": "[Template] Create a Mind Map template",
+      "url": "https://github.com/meshery/meshery/issues/12455",
+      "repo": "meshery/meshery",
+      "labels": [
+        "kind/enhancement",
+        "help wanted",
+        "good first issue",
+        "issue/willfix",
+        "component/extensions",
+        "type/visual-design"
+      ],
+      "comments": 18,
+      "created_at": "2024-10-22T14:51:07Z",
+      "updated_at": "2026-12-15T15:09:25Z",
+      "language": null
+    },
+    {
+      "org": "AboutCode",
+      "github": "aboutcode-org/scancode-toolkit",
+      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
+      "title": "Collect publiccode metadata as package-like data",
+      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/2851",
+      "repo": "aboutcode-org/scancode-toolkit",
+      "labels": [
+        "package scan",
+        "easy",
+        "good first issue",
+        "package-formats"
+      ],
+      "comments": 6,
+      "created_at": "2022-02-05T07:57:45Z",
+      "updated_at": "2026-12-15T14:49:26Z",
+      "language": null
+    },
+    {
+      "org": "LLVM Compiler Infrastructure",
+      "github": "llvm/llvm-project",
+      "logo": "https://avatars.githubusercontent.com/llvm",
+      "title": "Clang 22 and 23: std::same_as  ignores access specifiers",
+      "url": "https://github.com/llvm/llvm-project/issues/201911",
+      "repo": "llvm/llvm-project",
+      "labels": [
+        "good first issue",
+        "clang:frontend",
+        "concepts",
+        "diverges-from:gcc",
+        "need-regression-test"
+      ],
+      "comments": 22,
+      "created_at": "2026-06-05T19:02:40Z",
+      "updated_at": "2026-12-15T14:43:41Z",
+      "language": null
+    },
+    {
+      "org": "Graphite",
+      "github": "GraphiteEditor/Graphite",
+      "logo": "https://avatars.githubusercontent.com/GraphiteEditor",
+      "title": "Local-axis grab (G key) dashed line should show only the X or Y component, tilted",
+      "url": "https://github.com/GraphiteEditor/Graphite/issues/3341",
+      "repo": "GraphiteEditor/Graphite",
+      "labels": [
+        "Good First Issue"
+      ],
+      "comments": 2,
+      "created_at": "2025-11-04T03:41:45Z",
+      "updated_at": "2026-12-15T14:40:09Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "[Feature Request]: Migrate acceptance tests for curriculum-admin from Puppeteer to Playwright",
+      "url": "https://github.com/oppia/oppia/issues/26820",
+      "repo": "oppia/oppia",
+      "labels": [
+        "good first issue",
+        "enhancement",
+        "Impact: Medium",
+        "Work: Medium"
+      ],
+      "comments": 39,
+      "created_at": "2026-07-18T19:08:55Z",
+      "updated_at": "2026-12-15T14:05:43Z",
+      "language": null
+    },
+    {
+      "org": "OpenVINO Toolkit",
+      "github": "openvinotoolkit/openvino",
+      "logo": "https://avatars.githubusercontent.com/openvinotoolkit",
+      "title": "[Bug]:[GPU] IncreasePositionIdsPrecision does not cover YaRN RoPE: rotary angles stay fp16, wrong outputs at long positions",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/39340",
+      "repo": "openvinotoolkit/openvino",
+      "labels": [
+        "bug",
+        "good first issue",
+        "support_request"
+      ],
+      "comments": 2,
+      "created_at": "2026-10-29T17:09:49Z",
+      "updated_at": "2026-12-15T11:01:57Z",
+      "language": null
+    },
+    {
+      "org": "Submitty",
+      "github": "Submitty/Submitty",
+      "logo": "https://avatars.githubusercontent.com/Submitty",
+      "title": "Limited Access Grader Grading Access",
+      "url": "https://github.com/Submitty/Submitty/issues/13379",
+      "repo": "Submitty/Submitty",
+      "labels": [
+        "bug",
+        "TA Grading / TA UI",
+        "good first issue",
+        "Peer Grading"
+      ],
+      "comments": 9,
+      "created_at": "2026-09-22T19:06:48Z",
+      "updated_at": "2026-12-15T08:28:00Z",
+      "language": null
+    },
+    {
+      "org": "Kiwix",
+      "github": "kiwix/kiwix-android",
+      "logo": "https://avatars.githubusercontent.com/kiwix",
+      "title": "Improve download book visualisation",
+      "url": "https://github.com/kiwix/kiwix-android/issues/5231",
+      "repo": "kiwix/kiwix-android",
+      "labels": [
+        "enhancement",
+        "good first issue"
+      ],
+      "comments": 9,
+      "created_at": "2026-10-26T07:18:33Z",
+      "updated_at": "2026-12-15T03:29:24Z",
+      "language": null
+    },
+    {
+      "org": "Submitty",
+      "github": "Submitty/Submitty",
+      "logo": "https://avatars.githubusercontent.com/Submitty",
+      "title": "Office Hours Edit Queue Close buttons should be reworked",
+      "url": "https://github.com/Submitty/Submitty/issues/13819",
+      "repo": "Submitty/Submitty",
+      "labels": [
+        "enhancement / feature request",
+        "good first issue",
+        "Office Hours/Lab Queue"
+      ],
+      "comments": 2,
+      "created_at": "2026-12-14T23:55:43Z",
+      "updated_at": "2026-12-15T02:55:55Z",
       "language": null
     },
     {
@@ -34,38 +353,6 @@
       "comments": 1,
       "created_at": "2026-05-28T10:32:33Z",
       "updated_at": "2026-12-14T18:10:27Z",
-      "language": null
-    },
-    {
-      "org": "Konflux",
-      "github": "konflux-ci/konflux-ci",
-      "logo": "https://avatars.githubusercontent.com/konflux-ci",
-      "title": "Refactor: extract shared ensureNamespaceExists into internal/common",
-      "url": "https://github.com/konflux-ci/konflux-ci/issues/6339",
-      "repo": "konflux-ci/konflux-ci",
-      "labels": [
-        "good first issue",
-        "ready-to-code"
-      ],
-      "comments": 4,
-      "created_at": "2026-04-12T10:52:48Z",
-      "updated_at": "2026-12-14T18:09:53Z",
-      "language": null
-    },
-    {
-      "org": "Kiwix",
-      "github": "kiwix/kiwix-android",
-      "logo": "https://avatars.githubusercontent.com/kiwix",
-      "title": "Settings: \"Download content only via WiFi\" repeats its title as the summary",
-      "url": "https://github.com/kiwix/kiwix-android/issues/5305",
-      "repo": "kiwix/kiwix-android",
-      "labels": [
-        "enhancement",
-        "good first issue"
-      ],
-      "comments": 11,
-      "created_at": "2026-11-19T11:29:42Z",
-      "updated_at": "2026-12-14T17:04:31Z",
       "language": null
     },
     {
@@ -89,114 +376,21 @@
       "language": null
     },
     {
-      "org": "Meshery",
-      "github": "meshery/meshery",
-      "logo": "https://avatars.githubusercontent.com/meshery",
-      "title": "[Docs] Clarify OpenAPI and CUE usage in Model Schema documentation",
-      "url": "https://github.com/meshery/meshery/issues/25618",
-      "repo": "meshery/meshery",
+      "org": "Konflux",
+      "github": "konflux-ci/konflux-ci",
+      "logo": "https://avatars.githubusercontent.com/konflux-ci",
+      "title": "Track follow-up: Add generic GetByGVK method on ObjectStore in pkg/manifests",
+      "url": "https://github.com/konflux-ci/konflux-ci/issues/8211",
+      "repo": "konflux-ci/konflux-ci",
       "labels": [
-        "help wanted",
+        "enhancement",
         "good first issue",
-        "area/docs",
-        "language/markdown",
-        "framework/hugo"
+        "triaged",
+        "feature"
       ],
       "comments": 6,
-      "created_at": "2026-12-14T10:32:10Z",
-      "updated_at": "2026-12-14T16:06:30Z",
-      "language": null
-    },
-    {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "[Feature Request]: Migrate acceptance tests for logged-out-user from Puppeteer to Playwright",
-      "url": "https://github.com/oppia/oppia/issues/26833",
-      "repo": "oppia/oppia",
-      "labels": [
-        "good first issue",
-        "enhancement",
-        "Impact: Medium",
-        "Work: Medium"
-      ],
-      "comments": 78,
-      "created_at": "2026-07-19T16:01:51Z",
-      "updated_at": "2026-12-14T15:25:50Z",
-      "language": null
-    },
-    {
-      "org": "LLVM Compiler Infrastructure",
-      "github": "llvm/llvm-project",
-      "logo": "https://avatars.githubusercontent.com/llvm",
-      "title": "Clang frontend C++ crash when using std::numeric_limits without header",
-      "url": "https://github.com/llvm/llvm-project/issues/63497",
-      "repo": "llvm/llvm-project",
-      "labels": [
-        "good first issue",
-        "clang:frontend",
-        "crash-on-invalid",
-        "confirmed",
-        "need-regression-test"
-      ],
-      "comments": 11,
-      "created_at": "2023-06-24T22:43:41Z",
-      "updated_at": "2026-12-14T14:21:55Z",
-      "language": null
-    },
-    {
-      "org": "AboutCode",
-      "github": "aboutcode-org/scancode-toolkit",
-      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
-      "title": "Collect publiccode metadata as package-like data",
-      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/2851",
-      "repo": "aboutcode-org/scancode-toolkit",
-      "labels": [
-        "package scan",
-        "easy",
-        "good first issue",
-        "package-formats"
-      ],
-      "comments": 5,
-      "created_at": "2022-02-05T07:57:45Z",
-      "updated_at": "2026-12-14T14:16:08Z",
-      "language": null
-    },
-    {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "Implement a reusable sort/filter list view for skills",
-      "url": "https://github.com/oppia/oppia/issues/5670",
-      "repo": "oppia/oppia",
-      "labels": [
-        "good first issue",
-        "enhancement",
-        "Impact: Low -- ONLY DO IF GOOD FIRST ISSUE",
-        "Work: High"
-      ],
-      "comments": 27,
-      "created_at": "2018-09-19T01:02:21Z",
-      "updated_at": "2026-12-14T12:41:40Z",
-      "language": null
-    },
-    {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "Backend api service in frontend should return domain object instead of dict",
-      "url": "https://github.com/oppia/oppia/issues/8015",
-      "repo": "oppia/oppia",
-      "labels": [
-        "frontend",
-        "good first issue",
-        "code-health",
-        "Impact: Low -- ONLY DO IF GOOD FIRST ISSUE",
-        "Work: Low"
-      ],
-      "comments": 130,
-      "created_at": "2019-11-16T15:02:28Z",
-      "updated_at": "2026-12-14T12:40:37Z",
+      "created_at": "2026-07-15T11:54:42Z",
+      "updated_at": "2026-12-14T14:08:47Z",
       "language": null
     },
     {
@@ -213,21 +407,6 @@
       "comments": 16,
       "created_at": "2026-04-24T13:20:54Z",
       "updated_at": "2026-12-14T11:06:03Z",
-      "language": null
-    },
-    {
-      "org": "SageMath",
-      "github": "sagemath/sage",
-      "logo": "https://avatars.githubusercontent.com/sagemath",
-      "title": "[Meta] Add typing info",
-      "url": "https://github.com/sagemath/sage/issues/41722",
-      "repo": "sagemath/sage",
-      "labels": [
-        "good first issue"
-      ],
-      "comments": 15,
-      "created_at": "2026-02-27T15:47:13Z",
-      "updated_at": "2026-12-14T09:58:28Z",
       "language": null
     },
     {
@@ -346,22 +525,6 @@
       "language": null
     },
     {
-      "org": "Kiwix",
-      "github": "kiwix/kiwix-android",
-      "logo": "https://avatars.githubusercontent.com/kiwix",
-      "title": "Improve download book visualisation",
-      "url": "https://github.com/kiwix/kiwix-android/issues/5231",
-      "repo": "kiwix/kiwix-android",
-      "labels": [
-        "enhancement",
-        "good first issue"
-      ],
-      "comments": 8,
-      "created_at": "2026-10-26T07:18:33Z",
-      "updated_at": "2026-12-13T09:09:18Z",
-      "language": null
-    },
-    {
       "org": "GNU Radio",
       "github": "gnuradio/gnuradio",
       "logo": "https://avatars.githubusercontent.com/gnuradio",
@@ -393,45 +556,6 @@
       "comments": 0,
       "created_at": "2026-12-13T02:18:12Z",
       "updated_at": "2026-12-13T02:18:22Z",
-      "language": null
-    },
-    {
-      "org": "FreeCAD",
-      "github": "FreeCAD/FreeCAD",
-      "logo": "https://avatars.githubusercontent.com/FreeCAD",
-      "title": "BIM_Setup dialogue has different set of licenses than Preferences dialogue",
-      "url": "https://github.com/FreeCAD/FreeCAD/issues/22995",
-      "repo": "FreeCAD/FreeCAD",
-      "labels": [
-        "Mod: BIM",
-        "Type: Feature",
-        "Good first issue",
-        "Topic: Preferences",
-        "Status: In Fork / Addon available",
-        "Hackathon"
-      ],
-      "comments": 5,
-      "created_at": "2025-08-09T13:21:19Z",
-      "updated_at": "2026-12-12T21:31:40Z",
-      "language": null
-    },
-    {
-      "org": "LLVM Compiler Infrastructure",
-      "github": "llvm/llvm-project",
-      "logo": "https://avatars.githubusercontent.com/llvm",
-      "title": "Clang 22 and 23: std::same_as  ignores access specifiers",
-      "url": "https://github.com/llvm/llvm-project/issues/201911",
-      "repo": "llvm/llvm-project",
-      "labels": [
-        "good first issue",
-        "clang:frontend",
-        "concepts",
-        "diverges-from:gcc",
-        "need-regression-test"
-      ],
-      "comments": 21,
-      "created_at": "2026-06-05T19:02:40Z",
-      "updated_at": "2026-12-12T11:25:22Z",
       "language": null
     },
     {
@@ -487,27 +611,6 @@
       "language": null
     },
     {
-      "org": "Internet Archive",
-      "github": "internetarchive/openlibrary",
-      "logo": "https://avatars.githubusercontent.com/internetarchive",
-      "title": "Long title on community edits page causes styling weirdness",
-      "url": "https://github.com/internetarchive/openlibrary/issues/14323",
-      "repo": "internetarchive/openlibrary",
-      "labels": [
-        "Good First Issue",
-        "Affects: UI",
-        "Priority: 4",
-        "Needs: Response",
-        "Lead: @lokesh",
-        "Module: CSS",
-        "Needs: Review Assignee"
-      ],
-      "comments": 6,
-      "created_at": "2026-11-09T09:05:02Z",
-      "updated_at": "2026-12-12T08:37:05Z",
-      "language": null
-    },
-    {
       "org": "stdlib",
       "github": "stdlib-js/stdlib",
       "logo": "https://avatars.githubusercontent.com/stdlib-js",
@@ -527,23 +630,6 @@
       "comments": 4,
       "created_at": "2026-11-16T08:07:10Z",
       "updated_at": "2026-12-12T08:20:11Z",
-      "language": null
-    },
-    {
-      "org": "FreeCAD",
-      "github": "FreeCAD/FreeCAD",
-      "logo": "https://avatars.githubusercontent.com/FreeCAD",
-      "title": "macOS: Finder Open With / double-click only opens .FCStd, not other supported types",
-      "url": "https://github.com/FreeCAD/FreeCAD/issues/34675",
-      "repo": "FreeCAD/FreeCAD",
-      "labels": [
-        "Mod: Core",
-        "Good first issue",
-        "OS: macOS"
-      ],
-      "comments": 1,
-      "created_at": "2026-11-28T14:35:59Z",
-      "updated_at": "2026-12-12T07:36:59Z",
       "language": null
     },
     {
@@ -598,73 +684,6 @@
       "comments": 18,
       "created_at": "2016-04-11T19:02:08Z",
       "updated_at": "2026-12-11T16:50:17Z",
-      "language": null
-    },
-    {
-      "org": "FreeCAD",
-      "github": "FreeCAD/FreeCAD",
-      "logo": "https://avatars.githubusercontent.com/FreeCAD",
-      "title": "Sketcher: newly created external geometry left behind after cancelling most dim tools",
-      "url": "https://github.com/FreeCAD/FreeCAD/issues/34415",
-      "repo": "FreeCAD/FreeCAD",
-      "labels": [
-        "Mod: Sketcher",
-        "Good first issue"
-      ],
-      "comments": 1,
-      "created_at": "2026-11-14T15:50:35Z",
-      "updated_at": "2026-12-11T06:06:56Z",
-      "language": null
-    },
-    {
-      "org": "Submitty",
-      "github": "Submitty/Submitty",
-      "logo": "https://avatars.githubusercontent.com/Submitty",
-      "title": "Short Answer cells missing from Edit Notebook configuration",
-      "url": "https://github.com/Submitty/Submitty/issues/13234",
-      "repo": "Submitty/Submitty",
-      "labels": [
-        "bug",
-        "good first issue",
-        "Instructor UI",
-        "Notebook / Notebook Builder"
-      ],
-      "comments": 2,
-      "created_at": "2026-09-04T21:48:26Z",
-      "updated_at": "2026-12-11T02:12:34Z",
-      "language": null
-    },
-    {
-      "org": "Submitty",
-      "github": "Submitty/Submitty",
-      "logo": "https://avatars.githubusercontent.com/Submitty",
-      "title": "Write PHPUnit tests for `site/app/libraries/NotebookUtils.php`",
-      "url": "https://github.com/Submitty/Submitty/issues/13312",
-      "repo": "Submitty/Submitty",
-      "labels": [
-        "Testing / Continuous Integration (CI)",
-        "good first issue"
-      ],
-      "comments": 2,
-      "created_at": "2026-09-09T03:38:05Z",
-      "updated_at": "2026-12-11T02:07:57Z",
-      "language": null
-    },
-    {
-      "org": "Submitty",
-      "github": "Submitty/Submitty",
-      "logo": "https://avatars.githubusercontent.com/Submitty",
-      "title": "Add countdown timer on polls to instructor page",
-      "url": "https://github.com/Submitty/Submitty/issues/13544",
-      "repo": "Submitty/Submitty",
-      "labels": [
-        "enhancement / feature request",
-        "good first issue",
-        "Lecture Poll / Submini"
-      ],
-      "comments": 2,
-      "created_at": "2026-10-23T16:59:21Z",
-      "updated_at": "2026-12-11T02:07:00Z",
       "language": null
     },
     {
@@ -766,23 +785,19 @@
       "language": null
     },
     {
-      "org": "Gemini CLI",
-      "github": "google-gemini/gemini-cli",
-      "logo": "https://avatars.githubusercontent.com/google-gemini",
-      "title": "can i add image generation model configs for nano banana ?",
-      "url": "https://github.com/google-gemini/gemini-cli/issues/28445",
-      "repo": "google-gemini/gemini-cli",
+      "org": "LLVM Compiler Infrastructure",
+      "github": "llvm/llvm-project",
+      "logo": "https://avatars.githubusercontent.com/llvm",
+      "title": "[libc] Request for Annex K via `__STDC_WANT_LIB_EXT1__` doesn't work as expected",
+      "url": "https://github.com/llvm/llvm-project/issues/195276",
+      "repo": "llvm/llvm-project",
       "labels": [
-        "priority/p2",
-        "area/extensions",
-        "status/bot-triaged",
-        "kind/enhancement",
         "good first issue",
-        "effort/small"
+        "libc"
       ],
-      "comments": 11,
-      "created_at": "2026-07-19T12:44:26Z",
-      "updated_at": "2026-12-10T01:41:40Z",
+      "comments": 18,
+      "created_at": "2026-05-01T15:22:00Z",
+      "updated_at": "2026-12-09T18:55:05Z",
       "language": null
     },
     {
@@ -1445,6 +1460,26 @@
       "language": null
     },
     {
+      "org": "Internet Archive",
+      "github": "internetarchive/openlibrary",
+      "logo": "https://avatars.githubusercontent.com/internetarchive",
+      "title": "Auto-select language if the typed input exactly matches a valid option",
+      "url": "https://github.com/internetarchive/openlibrary/issues/10701",
+      "repo": "internetarchive/openlibrary",
+      "labels": [
+        "Priority: 3",
+        "Good First Issue",
+        "Theme: Editing",
+        "Needs: Breakdown",
+        "Needs: Response",
+        "Lead: @lokesh"
+      ],
+      "comments": 3,
+      "created_at": "2025-04-21T09:56:09Z",
+      "updated_at": "2026-11-18T08:33:40Z",
+      "language": null
+    },
+    {
       "org": "MoFA Org",
       "github": "mofa-org/mofa",
       "logo": "https://avatars.githubusercontent.com/mofa-org",
@@ -1498,23 +1533,6 @@
       "comments": 1,
       "created_at": "2026-03-03T13:26:18Z",
       "updated_at": "2026-11-07T17:03:28Z",
-      "language": null
-    },
-    {
-      "org": "Graphite",
-      "github": "GraphiteEditor/Graphite",
-      "logo": "https://avatars.githubusercontent.com/GraphiteEditor",
-      "title": "Tracking Issue: New nodes",
-      "url": "https://github.com/GraphiteEditor/Graphite/issues/912",
-      "repo": "GraphiteEditor/Graphite",
-      "labels": [
-        "Help Wanted",
-        "Good First Issue",
-        "Graphene"
-      ],
-      "comments": 3,
-      "created_at": "2022-12-25T21:43:07Z",
-      "updated_at": "2026-11-07T11:04:40Z",
       "language": null
     },
     {
@@ -2218,23 +2236,6 @@
       "comments": 20,
       "created_at": "2020-04-16T07:07:18Z",
       "updated_at": "2025-12-20T09:14:52Z",
-      "language": null
-    },
-    {
-      "org": "DBpedia",
-      "github": "dbpedia/databus",
-      "logo": "https://avatars.githubusercontent.com/dbpedia",
-      "title": "Customize initial 401 Unauthorized page (in a private setup)",
-      "url": "https://github.com/dbpedia/databus/issues/149",
-      "repo": "dbpedia/databus",
-      "labels": [
-        "good first issue",
-        "feature",
-        "stretch task"
-      ],
-      "comments": 9,
-      "created_at": "2023-12-11T10:07:22Z",
-      "updated_at": "2025-12-15T16:22:55Z",
       "language": null
     }
   ]

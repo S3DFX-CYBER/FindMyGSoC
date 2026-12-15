@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-14T18:57:54.741Z",
+  "generatedAt": "2026-12-15T22:54:48.218Z",
   "totalIssues": 130,
-  "totalOrgs": 56,
-  "totalLabels": 185,
+  "totalOrgs": 57,
+  "totalLabels": 176,
   "topOrganizations": [
-    "Konflux",
-    "Kiwix",
-    "Meshery",
+    "omegaUp",
     "Oppia Foundation",
-    "LLVM Compiler Infrastructure",
-    "AboutCode",
-    "CircuitVerse.org",
+    "FreeCAD",
+    "Submitty",
+    "Gemini CLI",
     "SageMath",
-    "Open Food Facts",
-    "AnkiDroid"
+    "Konflux",
+    "Meshery",
+    "AboutCode",
+    "LLVM Compiler Infrastructure"
   ]
 }
