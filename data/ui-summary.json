@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-13T17:23:34.736Z",
-  "totalIssues": 129,
+  "generatedAt": "2026-12-14T18:57:54.741Z",
+  "totalIssues": 130,
   "totalOrgs": 56,
-  "totalLabels": 183,
+  "totalLabels": 185,
   "topOrganizations": [
-    "stdlib",
-    "Oppia Foundation",
-    "CircuitVerse.org",
-    "Jenkins",
+    "Konflux",
     "Kiwix",
-    "GNU Radio",
-    "Rizin",
-    "FreeCAD",
+    "Meshery",
+    "Oppia Foundation",
     "LLVM Compiler Infrastructure",
-    "Meshery"
+    "AboutCode",
+    "CircuitVerse.org",
+    "SageMath",
+    "Open Food Facts",
+    "AnkiDroid"
   ]
 }
