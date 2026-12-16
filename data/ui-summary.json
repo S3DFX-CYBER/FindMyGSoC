@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-15T22:54:48.218Z",
-  "totalIssues": 130,
-  "totalOrgs": 57,
-  "totalLabels": 176,
+  "generatedAt": "2026-12-16T14:10:48.711Z",
+  "totalIssues": 127,
+  "totalOrgs": 56,
+  "totalLabels": 173,
   "topOrganizations": [
-    "omegaUp",
     "Oppia Foundation",
-    "FreeCAD",
+    "Graphite",
+    "LLVM Compiler Infrastructure",
     "Submitty",
-    "Gemini CLI",
-    "SageMath",
-    "Konflux",
+    "CircuitVerse.org",
     "Meshery",
+    "stdlib",
+    "AFLplusplus",
     "AboutCode",
-    "LLVM Compiler Infrastructure"
+    "FreeCAD"
   ]
 }

@@ -1,42 +1,315 @@
 {
-  "updated_at": "2026-12-15T22:54:48.182Z",
+  "updated_at": "2026-12-16T14:10:48.595Z",
   "source_org_count": 183,
   "checked_org_count": 183,
-  "total_issues": 130,
+  "total_issues": 127,
   "issues": [
     {
-      "org": "omegaUp",
-      "github": "omegaup/omegaup",
-      "logo": "https://avatars.githubusercontent.com/omegaup",
-      "title": "[BUG] Restore the distraction-free layout for contest participants",
-      "url": "https://github.com/omegaup/omegaup/issues/10747",
-      "repo": "omegaup/omegaup",
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "[Feature Request]: Migrate acceptance tests for exploration-editor from Puppeteer to Playwright",
+      "url": "https://github.com/oppia/oppia/issues/26746",
+      "repo": "oppia/oppia",
+      "labels": [
+        "good first issue",
+        "enhancement",
+        "Impact: Medium",
+        "Work: Medium"
+      ],
+      "comments": 24,
+      "created_at": "2026-07-13T10:14:42Z",
+      "updated_at": "2026-12-16T14:09:14Z",
+      "language": null
+    },
+    {
+      "org": "Graphite",
+      "github": "GraphiteEditor/Graphite",
+      "logo": "https://avatars.githubusercontent.com/GraphiteEditor",
+      "title": "Set exported SVG tag ID to its source layer name",
+      "url": "https://github.com/GraphiteEditor/Graphite/issues/2879",
+      "repo": "GraphiteEditor/Graphite",
+      "labels": [
+        "Good First Issue"
+      ],
+      "comments": 10,
+      "created_at": "2025-07-14T07:57:40Z",
+      "updated_at": "2026-12-16T13:58:38Z",
+      "language": null
+    },
+    {
+      "org": "LLVM Compiler Infrastructure",
+      "github": "llvm/llvm-project",
+      "logo": "https://avatars.githubusercontent.com/llvm",
+      "title": "Clang 22 and 23: std::same_as  ignores access specifiers",
+      "url": "https://github.com/llvm/llvm-project/issues/201911",
+      "repo": "llvm/llvm-project",
+      "labels": [
+        "good first issue",
+        "clang:frontend",
+        "concepts",
+        "diverges-from:gcc",
+        "need-regression-test"
+      ],
+      "comments": 23,
+      "created_at": "2026-06-05T19:02:40Z",
+      "updated_at": "2026-12-16T13:48:19Z",
+      "language": null
+    },
+    {
+      "org": "LLVM Compiler Infrastructure",
+      "github": "llvm/llvm-project",
+      "logo": "https://avatars.githubusercontent.com/llvm",
+      "title": "[libc] Request for Annex K via `__STDC_WANT_LIB_EXT1__` doesn't work as expected",
+      "url": "https://github.com/llvm/llvm-project/issues/195276",
+      "repo": "llvm/llvm-project",
+      "labels": [
+        "good first issue",
+        "libc"
+      ],
+      "comments": 19,
+      "created_at": "2026-05-01T15:22:00Z",
+      "updated_at": "2026-12-16T13:22:08Z",
+      "language": null
+    },
+    {
+      "org": "Submitty",
+      "github": "Submitty/Submitty",
+      "logo": "https://avatars.githubusercontent.com/Submitty",
+      "title": "include name of original author & editor in notification of edited post",
+      "url": "https://github.com/Submitty/Submitty/issues/13365",
+      "repo": "Submitty/Submitty",
       "labels": [
         "bug",
-        "Good first issue"
+        "good first issue",
+        "Discussion Forum / Live Chat",
+        "Notifications / Email"
       ],
-      "comments": 0,
-      "created_at": "2026-12-15T21:25:39Z",
-      "updated_at": "2026-12-15T21:25:39Z",
+      "comments": 7,
+      "created_at": "2026-09-17T14:42:32Z",
+      "updated_at": "2026-12-16T12:53:27Z",
+      "language": null
+    },
+    {
+      "org": "CircuitVerse.org",
+      "github": "CircuitVerse/CircuitVerse",
+      "logo": "https://avatars.githubusercontent.com/CircuitVerse",
+      "title": "UI Improvement of Edit Details Page",
+      "url": "https://github.com/CircuitVerse/CircuitVerse/issues/4470",
+      "repo": "CircuitVerse/CircuitVerse",
+      "labels": [
+        "good first issue",
+        "ui",
+        "ux"
+      ],
+      "comments": 28,
+      "created_at": "2023-12-31T08:16:53Z",
+      "updated_at": "2026-12-16T12:18:44Z",
+      "language": null
+    },
+    {
+      "org": "Submitty",
+      "github": "Submitty/Submitty",
+      "logo": "https://avatars.githubusercontent.com/Submitty",
+      "title": "Scrolling Issue in Grader View",
+      "url": "https://github.com/Submitty/Submitty/issues/13232",
+      "repo": "Submitty/Submitty",
+      "labels": [
+        "bug",
+        "TA Grading / TA UI",
+        "good first issue"
+      ],
+      "comments": 4,
+      "created_at": "2026-09-04T14:43:50Z",
+      "updated_at": "2026-12-16T11:16:06Z",
+      "language": null
+    },
+    {
+      "org": "LLVM Compiler Infrastructure",
+      "github": "llvm/llvm-project",
+      "logo": "https://avatars.githubusercontent.com/llvm",
+      "title": "[CIR] Implement missing X86 builtins",
+      "url": "https://github.com/llvm/llvm-project/issues/167765",
+      "repo": "llvm/llvm-project",
+      "labels": [
+        "good first issue",
+        "ClangIR"
+      ],
+      "comments": 116,
+      "created_at": "2025-11-12T21:45:53Z",
+      "updated_at": "2026-12-16T10:55:30Z",
       "language": null
     },
     {
       "org": "Oppia Foundation",
       "github": "oppia/oppia",
       "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "Implement missing domain objects with full `validate()` function.",
-      "url": "https://github.com/oppia/oppia/issues/21970",
+      "title": "[Feature Request]: Migrate acceptance tests for topic-manager from Puppeteer to Playwright",
+      "url": "https://github.com/oppia/oppia/issues/26736",
       "repo": "oppia/oppia",
       "labels": [
-        "backend",
         "good first issue",
-        "enhancement",
         "Impact: Medium",
         "Work: Low"
       ],
-      "comments": 354,
-      "created_at": "2025-02-21T13:47:28Z",
-      "updated_at": "2026-12-15T20:00:50Z",
+      "comments": 71,
+      "created_at": "2026-07-12T06:17:23Z",
+      "updated_at": "2026-12-16T09:48:48Z",
+      "language": null
+    },
+    {
+      "org": "Meshery",
+      "github": "meshery/meshery",
+      "logo": "https://avatars.githubusercontent.com/meshery",
+      "title": "[Template] Create an UML Diagram template",
+      "url": "https://github.com/meshery/meshery/issues/12451",
+      "repo": "meshery/meshery",
+      "labels": [
+        "kind/enhancement",
+        "help wanted",
+        "good first issue",
+        "issue/willfix",
+        "component/extensions",
+        "type/visual-design"
+      ],
+      "comments": 17,
+      "created_at": "2024-10-22T14:30:55Z",
+      "updated_at": "2026-12-16T09:48:08Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "[Feature Request]: Migrate acceptance tests for logged-out-user from Puppeteer to Playwright",
+      "url": "https://github.com/oppia/oppia/issues/26833",
+      "repo": "oppia/oppia",
+      "labels": [
+        "good first issue",
+        "enhancement",
+        "Impact: Medium",
+        "Work: Medium"
+      ],
+      "comments": 79,
+      "created_at": "2026-07-19T16:01:51Z",
+      "updated_at": "2026-12-16T09:43:56Z",
+      "language": null
+    },
+    {
+      "org": "Submitty",
+      "github": "Submitty/Submitty",
+      "logo": "https://avatars.githubusercontent.com/Submitty",
+      "title": "[Feature:InstructorUI] Improve error / success feedback on course creation",
+      "url": "https://github.com/Submitty/Submitty/issues/13178",
+      "repo": "Submitty/Submitty",
+      "labels": [
+        "enhancement / feature request",
+        "good first issue",
+        "Instructor UI"
+      ],
+      "comments": 4,
+      "created_at": "2026-08-10T16:42:24Z",
+      "updated_at": "2026-12-16T09:12:06Z",
+      "language": null
+    },
+    {
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "[RFC]: Improve doctests for complex number typed arrays in documentation examples (tracking issue)",
+      "url": "https://github.com/stdlib-js/stdlib/issues/4833",
+      "repo": "stdlib-js/stdlib",
+      "labels": [
+        "RFC",
+        "Documentation",
+        "difficulty: 1",
+        "Accepted",
+        "Good First Issue",
+        "Tracking Issue",
+        "JavaScript",
+        "Modernization"
+      ],
+      "comments": 5,
+      "created_at": "2025-01-21T08:58:15Z",
+      "updated_at": "2026-12-16T08:00:32Z",
+      "language": null
+    },
+    {
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "[RFC]: Improve doctests for complex number instances in documentation examples (tracking issue)",
+      "url": "https://github.com/stdlib-js/stdlib/issues/8641",
+      "repo": "stdlib-js/stdlib",
+      "labels": [
+        "RFC",
+        "Documentation",
+        "difficulty: 1",
+        "Accepted",
+        "Good First Issue",
+        "Tracking Issue",
+        "JavaScript",
+        "Modernization"
+      ],
+      "comments": 14,
+      "created_at": "2025-11-30T06:35:21Z",
+      "updated_at": "2026-12-16T07:59:12Z",
+      "language": null
+    },
+    {
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "[RFC]: Improve zero-dimensional ndarray creation in tests and examples",
+      "url": "https://github.com/stdlib-js/stdlib/issues/16654",
+      "repo": "stdlib-js/stdlib",
+      "labels": [
+        "RFC",
+        "Documentation",
+        "difficulty: 1",
+        "Accepted",
+        "Good First Issue",
+        "Tracking Issue",
+        "JavaScript",
+        "Modernization"
+      ],
+      "comments": 5,
+      "created_at": "2026-11-16T08:07:10Z",
+      "updated_at": "2026-12-16T07:58:01Z",
+      "language": null
+    },
+    {
+      "org": "AFLplusplus",
+      "github": "AFLplusplus/AFLplusplus",
+      "logo": "https://avatars.githubusercontent.com/AFLplusplus",
+      "title": "Unify environment variable handling ",
+      "url": "https://github.com/AFLplusplus/AFLplusplus/issues/1564",
+      "repo": "AFLplusplus/AFLplusplus",
+      "labels": [
+        "help wanted",
+        "good first issue"
+      ],
+      "comments": 12,
+      "created_at": "2022-10-21T11:28:23Z",
+      "updated_at": "2026-12-16T05:30:57Z",
+      "language": null
+    },
+    {
+      "org": "AboutCode",
+      "github": "aboutcode-org/scancode-toolkit",
+      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
+      "title": "Author not detected in C++ file",
+      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/4229",
+      "repo": "aboutcode-org/scancode-toolkit",
+      "labels": [
+        "bug",
+        "copyright scan",
+        "easy",
+        "good first issue"
+      ],
+      "comments": 7,
+      "created_at": "2025-04-08T10:04:30Z",
+      "updated_at": "2026-12-16T04:39:37Z",
       "language": null
     },
     {
@@ -56,24 +329,6 @@
       "comments": 1,
       "created_at": "2025-02-22T17:25:18Z",
       "updated_at": "2026-12-15T19:16:11Z",
-      "language": null
-    },
-    {
-      "org": "Submitty",
-      "github": "Submitty/Submitty",
-      "logo": "https://avatars.githubusercontent.com/Submitty",
-      "title": "Gradeables with \"no\" due date should not include a due date in the notification",
-      "url": "https://github.com/Submitty/Submitty/issues/13202",
-      "repo": "Submitty/Submitty",
-      "labels": [
-        "bug",
-        "good first issue",
-        "Notifications / Email",
-        "Student UI"
-      ],
-      "comments": 5,
-      "created_at": "2026-08-28T16:09:04Z",
-      "updated_at": "2026-12-15T19:13:59Z",
       "language": null
     },
     {
@@ -148,39 +403,6 @@
       "language": null
     },
     {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "Implement validation job for prod models inheriting from base models",
-      "url": "https://github.com/oppia/oppia/issues/21869",
-      "repo": "oppia/oppia",
-      "labels": [
-        "good first issue",
-        "enhancement",
-        "Impact: High",
-        "Work: Medium"
-      ],
-      "comments": 97,
-      "created_at": "2025-02-06T18:01:49Z",
-      "updated_at": "2026-12-15T15:53:51Z",
-      "language": null
-    },
-    {
-      "org": "Konflux",
-      "github": "konflux-ci/konflux-ci",
-      "logo": "https://avatars.githubusercontent.com/konflux-ci",
-      "title": "Remove unused Tekton bundle-reference helpers",
-      "url": "https://github.com/konflux-ci/konflux-ci/issues/10518",
-      "repo": "konflux-ci/konflux-ci",
-      "labels": [
-        "good first issue"
-      ],
-      "comments": 2,
-      "created_at": "2026-12-15T10:32:44Z",
-      "updated_at": "2026-12-15T15:28:46Z",
-      "language": null
-    },
-    {
       "org": "Meshery",
       "github": "meshery/meshery",
       "logo": "https://avatars.githubusercontent.com/meshery",
@@ -219,25 +441,6 @@
       "language": null
     },
     {
-      "org": "LLVM Compiler Infrastructure",
-      "github": "llvm/llvm-project",
-      "logo": "https://avatars.githubusercontent.com/llvm",
-      "title": "Clang 22 and 23: std::same_as  ignores access specifiers",
-      "url": "https://github.com/llvm/llvm-project/issues/201911",
-      "repo": "llvm/llvm-project",
-      "labels": [
-        "good first issue",
-        "clang:frontend",
-        "concepts",
-        "diverges-from:gcc",
-        "need-regression-test"
-      ],
-      "comments": 22,
-      "created_at": "2026-06-05T19:02:40Z",
-      "updated_at": "2026-12-15T14:43:41Z",
-      "language": null
-    },
-    {
       "org": "Graphite",
       "github": "GraphiteEditor/Graphite",
       "logo": "https://avatars.githubusercontent.com/GraphiteEditor",
@@ -250,24 +453,6 @@
       "comments": 2,
       "created_at": "2025-11-04T03:41:45Z",
       "updated_at": "2026-12-15T14:40:09Z",
-      "language": null
-    },
-    {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "[Feature Request]: Migrate acceptance tests for curriculum-admin from Puppeteer to Playwright",
-      "url": "https://github.com/oppia/oppia/issues/26820",
-      "repo": "oppia/oppia",
-      "labels": [
-        "good first issue",
-        "enhancement",
-        "Impact: Medium",
-        "Work: Medium"
-      ],
-      "comments": 39,
-      "created_at": "2026-07-18T19:08:55Z",
-      "updated_at": "2026-12-15T14:05:43Z",
       "language": null
     },
     {
@@ -288,24 +473,6 @@
       "language": null
     },
     {
-      "org": "Submitty",
-      "github": "Submitty/Submitty",
-      "logo": "https://avatars.githubusercontent.com/Submitty",
-      "title": "Limited Access Grader Grading Access",
-      "url": "https://github.com/Submitty/Submitty/issues/13379",
-      "repo": "Submitty/Submitty",
-      "labels": [
-        "bug",
-        "TA Grading / TA UI",
-        "good first issue",
-        "Peer Grading"
-      ],
-      "comments": 9,
-      "created_at": "2026-09-22T19:06:48Z",
-      "updated_at": "2026-12-15T08:28:00Z",
-      "language": null
-    },
-    {
       "org": "Kiwix",
       "github": "kiwix/kiwix-android",
       "logo": "https://avatars.githubusercontent.com/kiwix",
@@ -319,23 +486,6 @@
       "comments": 9,
       "created_at": "2026-10-26T07:18:33Z",
       "updated_at": "2026-12-15T03:29:24Z",
-      "language": null
-    },
-    {
-      "org": "Submitty",
-      "github": "Submitty/Submitty",
-      "logo": "https://avatars.githubusercontent.com/Submitty",
-      "title": "Office Hours Edit Queue Close buttons should be reworked",
-      "url": "https://github.com/Submitty/Submitty/issues/13819",
-      "repo": "Submitty/Submitty",
-      "labels": [
-        "enhancement / feature request",
-        "good first issue",
-        "Office Hours/Lab Queue"
-      ],
-      "comments": 2,
-      "created_at": "2026-12-14T23:55:43Z",
-      "updated_at": "2026-12-15T02:55:55Z",
       "language": null
     },
     {
@@ -373,24 +523,6 @@
       "comments": 21,
       "created_at": "2024-10-28T14:47:23Z",
       "updated_at": "2026-12-14T16:09:10Z",
-      "language": null
-    },
-    {
-      "org": "Konflux",
-      "github": "konflux-ci/konflux-ci",
-      "logo": "https://avatars.githubusercontent.com/konflux-ci",
-      "title": "Track follow-up: Add generic GetByGVK method on ObjectStore in pkg/manifests",
-      "url": "https://github.com/konflux-ci/konflux-ci/issues/8211",
-      "repo": "konflux-ci/konflux-ci",
-      "labels": [
-        "enhancement",
-        "good first issue",
-        "triaged",
-        "feature"
-      ],
-      "comments": 6,
-      "created_at": "2026-07-15T11:54:42Z",
-      "updated_at": "2026-12-14T14:08:47Z",
       "language": null
     },
     {
@@ -459,21 +591,6 @@
       "language": null
     },
     {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "Fix broken Markdown link: http://www.gutenberg.org/files/3201/3201.txt",
-      "url": "https://github.com/stdlib-js/stdlib/issues/17027",
-      "repo": "stdlib-js/stdlib",
-      "labels": [
-        "Good First Issue"
-      ],
-      "comments": 2,
-      "created_at": "2026-12-01T02:18:32Z",
-      "updated_at": "2026-12-13T16:12:12Z",
-      "language": null
-    },
-    {
       "org": "CircuitVerse.org",
       "github": "CircuitVerse/CircuitVerse",
       "logo": "https://avatars.githubusercontent.com/CircuitVerse",
@@ -507,21 +624,6 @@
       "comments": 17,
       "created_at": "2016-07-15T16:39:37Z",
       "updated_at": "2026-12-13T09:40:14Z",
-      "language": null
-    },
-    {
-      "org": "CircuitVerse.org",
-      "github": "CircuitVerse/CircuitVerse",
-      "logo": "https://avatars.githubusercontent.com/CircuitVerse",
-      "title": "Migrate Pagination To View Component",
-      "url": "https://github.com/CircuitVerse/CircuitVerse/issues/5827",
-      "repo": "CircuitVerse/CircuitVerse",
-      "labels": [
-        "good first issue"
-      ],
-      "comments": 3,
-      "created_at": "2025-06-20T05:56:29Z",
-      "updated_at": "2026-12-13T09:19:15Z",
       "language": null
     },
     {
@@ -559,26 +661,6 @@
       "language": null
     },
     {
-      "org": "Meshery",
-      "github": "meshery/meshery",
-      "logo": "https://avatars.githubusercontent.com/meshery",
-      "title": "[Template] Create an UML Diagram template",
-      "url": "https://github.com/meshery/meshery/issues/12451",
-      "repo": "meshery/meshery",
-      "labels": [
-        "kind/enhancement",
-        "help wanted",
-        "good first issue",
-        "issue/willfix",
-        "component/extensions",
-        "type/visual-design"
-      ],
-      "comments": 16,
-      "created_at": "2024-10-22T14:30:55Z",
-      "updated_at": "2026-12-12T11:00:01Z",
-      "language": null
-    },
-    {
       "org": "OpenMS Inc",
       "github": "OpenMS/OpenMS",
       "logo": "https://avatars.githubusercontent.com/OpenMS",
@@ -593,43 +675,6 @@
       "comments": 4,
       "created_at": "2026-09-17T16:36:21Z",
       "updated_at": "2026-12-12T10:59:26Z",
-      "language": null
-    },
-    {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "Fix JavaScript lint errors",
-      "url": "https://github.com/stdlib-js/stdlib/issues/17167",
-      "repo": "stdlib-js/stdlib",
-      "labels": [
-        "Good First Issue"
-      ],
-      "comments": 2,
-      "created_at": "2026-12-05T00:09:34Z",
-      "updated_at": "2026-12-12T10:06:59Z",
-      "language": null
-    },
-    {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "[RFC]: Improve zero-dimensional ndarray creation in tests and examples",
-      "url": "https://github.com/stdlib-js/stdlib/issues/16654",
-      "repo": "stdlib-js/stdlib",
-      "labels": [
-        "RFC",
-        "Documentation",
-        "difficulty: 1",
-        "Accepted",
-        "Good First Issue",
-        "Tracking Issue",
-        "JavaScript",
-        "Modernization"
-      ],
-      "comments": 4,
-      "created_at": "2026-11-16T08:07:10Z",
-      "updated_at": "2026-12-12T08:20:11Z",
       "language": null
     },
     {
@@ -650,23 +695,6 @@
       "comments": 4,
       "created_at": "2022-10-11T15:36:59Z",
       "updated_at": "2026-12-11T17:25:02Z",
-      "language": null
-    },
-    {
-      "org": "LLVM Compiler Infrastructure",
-      "github": "llvm/llvm-project",
-      "logo": "https://avatars.githubusercontent.com/llvm",
-      "title": "[AMDGPU][GlobalISel] inreg arguments passed in VGPRs keep a readfirstlane even when only used by VALU",
-      "url": "https://github.com/llvm/llvm-project/issues/236524",
-      "repo": "llvm/llvm-project",
-      "labels": [
-        "good first issue",
-        "backend:AMDGPU",
-        "llvm:globalisel"
-      ],
-      "comments": 4,
-      "created_at": "2026-10-28T17:50:14Z",
-      "updated_at": "2026-12-11T16:52:53Z",
       "language": null
     },
     {
@@ -785,22 +813,6 @@
       "language": null
     },
     {
-      "org": "LLVM Compiler Infrastructure",
-      "github": "llvm/llvm-project",
-      "logo": "https://avatars.githubusercontent.com/llvm",
-      "title": "[libc] Request for Annex K via `__STDC_WANT_LIB_EXT1__` doesn't work as expected",
-      "url": "https://github.com/llvm/llvm-project/issues/195276",
-      "repo": "llvm/llvm-project",
-      "labels": [
-        "good first issue",
-        "libc"
-      ],
-      "comments": 18,
-      "created_at": "2026-05-01T15:22:00Z",
-      "updated_at": "2026-12-09T18:55:05Z",
-      "language": null
-    },
-    {
       "org": "The OpenROAD Initiative",
       "github": "The-OpenROAD-Project/OpenROAD",
       "logo": "https://avatars.githubusercontent.com/The-OpenROAD-Project",
@@ -831,23 +843,6 @@
       "comments": 3,
       "created_at": "2025-04-04T20:04:05Z",
       "updated_at": "2026-12-08T19:52:36Z",
-      "language": null
-    },
-    {
-      "org": "AboutCode",
-      "github": "aboutcode-org/scancode-toolkit",
-      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
-      "title": "Consider adding new documentation_url to Package model",
-      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/4092",
-      "repo": "aboutcode-org/scancode-toolkit",
-      "labels": [
-        "package scan",
-        "new and improved data",
-        "good first issue"
-      ],
-      "comments": 3,
-      "created_at": "2025-01-14T11:12:55Z",
-      "updated_at": "2026-12-08T19:39:59Z",
       "language": null
     },
     {
@@ -1072,22 +1067,6 @@
       "language": null
     },
     {
-      "org": "AFLplusplus",
-      "github": "AFLplusplus/AFLplusplus",
-      "logo": "https://avatars.githubusercontent.com/AFLplusplus",
-      "title": "Unify environment variable handling ",
-      "url": "https://github.com/AFLplusplus/AFLplusplus/issues/1564",
-      "repo": "AFLplusplus/AFLplusplus",
-      "labels": [
-        "help wanted",
-        "good first issue"
-      ],
-      "comments": 11,
-      "created_at": "2022-10-21T11:28:23Z",
-      "updated_at": "2026-12-01T18:34:00Z",
-      "language": null
-    },
-    {
       "org": "FLARE",
       "github": "mandiant/capa",
       "logo": "https://avatars.githubusercontent.com/mandiant",
@@ -1244,22 +1223,6 @@
       "comments": 1,
       "created_at": "2025-06-25T01:42:59Z",
       "updated_at": "2026-11-25T09:43:31Z",
-      "language": null
-    },
-    {
-      "org": "Graphite",
-      "github": "GraphiteEditor/Graphite",
-      "logo": "https://avatars.githubusercontent.com/GraphiteEditor",
-      "title": "Crash in debug mode: dragging a brush layer into a boolean operation layer",
-      "url": "https://github.com/GraphiteEditor/Graphite/issues/3155",
-      "repo": "GraphiteEditor/Graphite",
-      "labels": [
-        "Good First Issue",
-        "Crash"
-      ],
-      "comments": 1,
-      "created_at": "2025-09-09T04:30:18Z",
-      "updated_at": "2026-11-25T09:39:34Z",
       "language": null
     },
     {
