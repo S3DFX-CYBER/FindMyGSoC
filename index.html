@@ -440,7 +440,8 @@ kbd:hover{
     .proposal-btn-primary:hover { background: #7a3500; }
     .proposal-btn-danger { color: #ba1a1a; border-color: #fecaca; }
     .proposal-btn-danger:hover { background: #fef2f2; }
-    .proposal-autosave { display: flex; align-items: center; gap: 0.4rem; font-size: 0.75rem; color: #666; cursor: pointer; user-select: none; border: 1px solid #ddd; padding: 0.3rem 0.55rem; border-radius: 0.75rem; }
+    .proposal-autosave { display: flex; align-items: center; gap: 0.4rem; font-size: 0.75rem; color: #666; user-select: none; border: 1px solid #ddd; padding: 0.3rem 0.55rem; border-radius: 0.75rem; }
+    .proposal-autosave label { display: inline-flex; align-items: center; gap: 0.4rem; cursor: pointer; }
     .proposal-body { display: flex; flex: 1; overflow: hidden; flex-direction: column; }
     @media (min-width: 768px) { .proposal-body { flex-direction: row; } }
     .proposal-editor, .proposal-preview {
@@ -3634,7 +3635,7 @@ body{background:var(--rd-bg);color:var(--rd-ink)}
       <div class="proposal-header-title">
         <h2 id="pwOrgName">Organization Proposal</h2>
           <div class="proposal-autosave">
-            <label>
+            <label for="pwAutosaveToggle">
               <input type="checkbox" id="pwAutosaveToggle" aria-describedby="pwPrivacyNote" />
               Enable autosave
             </label>
