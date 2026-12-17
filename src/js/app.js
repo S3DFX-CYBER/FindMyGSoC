@@ -1901,7 +1901,7 @@ async function renderGoodFirstIssues() {
         .map(l => safeHTML`<span class="text-[10px] px-2 py-0.5 bg-green-100 text-green-700 rounded font-bold">${l}</span>`);
       card.innerHTML = safeHTML`
         <div class="flex items-start justify-between mb-3">
-          <h4 class="font-bold text-sm group-hover:text-primary transition-colors line-clamp-1 dark:text-zinc-100">${issue.title || ''}</h4>
+          <h3 class="font-bold text-sm group-hover:text-primary transition-colors line-clamp-1 dark:text-zinc-100">${issue.title || ''}</h3>
           <span class="material-symbols-outlined text-zinc-300 group-hover:text-primary text-lg">open_in_new</span>
         </div>
         <p class="text-xs text-zinc-500 mb-3 font-mono">${issue.repo || ''}</p>
@@ -1942,7 +1942,7 @@ function renderFallbackOrgSearchCards(container) {
     card.className = 'bg-white dark:bg-zinc-900 rounded-xl p-5 border border-zinc-100 dark:border-zinc-800 hover:shadow-lg transition-all group cursor-pointer block';
     card.innerHTML = safeHTML`
       <div class="flex items-start justify-between mb-3">
-        <h4 class="font-bold text-sm group-hover:text-primary transition-colors line-clamp-1 dark:text-zinc-100">Browse open Good First Issues</h4>
+        <h3 class="font-bold text-sm group-hover:text-primary transition-colors line-clamp-1 dark:text-zinc-100">Browse open Good First Issues</h3>
         <span class="material-symbols-outlined text-zinc-300 group-hover:text-primary text-lg">open_in_new</span>
       </div>
       <p class="text-xs text-zinc-500 mb-3 font-mono">${org.github}</p>

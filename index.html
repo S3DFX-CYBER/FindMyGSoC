@@ -3633,11 +3633,14 @@ body{background:var(--rd-bg);color:var(--rd-ink)}
     <header class="proposal-header">
       <div class="proposal-header-title">
         <h2 id="pwOrgName">Organization Proposal</h2>
-          <label class="proposal-autosave">
-            <input type="checkbox" id="pwAutosaveToggle" aria-describedby="pwPrivacyNote" />
-            Enable autosave
-          </label>
-          <p id="pwPrivacyNote">Drafts are stored only on this device when autosave is enabled.</p>
+          <div class="proposal-autosave">
+            <label>
+              <input type="checkbox" id="pwAutosaveToggle" aria-describedby="pwPrivacyNote" />
+              Enable autosave
+            </label>
+            <p id="pwPrivacyNote">Drafts are stored only on this device when autosave is enabled.</p>
+          </div>
+
           <div id="pwProposalStats" class="proposal-stats" aria-live="polite"></div>
           <p id="pwAcceptedLink" class="proposal-accepted-link" hidden></p>
       </div>
@@ -6595,7 +6598,7 @@ if(org.ideas){
       card.className = 'bg-white rounded-xl p-5 border border-zinc-100 hover:shadow-lg transition-all group cursor-pointer block';
       card.innerHTML = `
         <div class="flex items-start justify-between mb-3">
-          <h4 class="font-bold text-sm group-hover:text-primary transition-colors line-clamp-1">Browse open Good First Issues</h4>
+          <h3 class="font-bold text-sm group-hover:text-primary transition-colors line-clamp-1">Browse open Good First Issues</h3>
           <span class="material-symbols-outlined text-zinc-300 group-hover:text-primary text-lg">open_in_new</span>
         </div>
         <p class="text-xs text-zinc-500 mb-3 font-mono">${escapeHtml(org.github)}</p>
@@ -6653,7 +6656,7 @@ if(org.ideas){
         const labelsHtml = (issue.labels || []).slice(0,2).map(l => `<span class="text-[10px] px-2 py-0.5 bg-green-100 text-green-700 rounded font-bold">${escapeHtml(l)}</span>`).join('');
         card.innerHTML = `
           <div class="flex items-start justify-between mb-3">
-            <h4 class="font-bold text-sm group-hover:text-primary transition-colors line-clamp-1">${safeTitle}</h4>
+            <h3 class="font-bold text-sm group-hover:text-primary transition-colors line-clamp-1">${safeTitle}</h3>
             <span class="material-symbols-outlined text-zinc-300 group-hover:text-primary text-lg">open_in_new</span>
           </div>
           <p class="text-xs text-zinc-500 mb-3 font-mono">${safeRepo}</p>
