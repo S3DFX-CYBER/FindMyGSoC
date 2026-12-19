@@ -20,6 +20,8 @@ jobs:
           node-version: "24"
           cache: "npm"
       - run: npm ci
+      - name: Check service worker cache metadata
+        run: npm run check:sw-cache
       - name: Lint JavaScript
         run: npm run lint:js
       - name: Lint CSS
