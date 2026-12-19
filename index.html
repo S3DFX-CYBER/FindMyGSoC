@@ -18,7 +18,6 @@
   <meta property="og:image:height" content="630" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Live GSoC 2026 Org Finder & Good First Issue Tracker" />
   <meta name="twitter:description" content="Find your best-fit GSoC 2026 org and track beginner-friendly GitHub issues." />
   <meta name="twitter:image" content="https://findmygsoc.vercel.app/src/assets/og-image.jpeg" />
@@ -441,7 +440,8 @@ kbd:hover{
     .proposal-btn-primary:hover { background: #7a3500; }
     .proposal-btn-danger { color: #ba1a1a; border-color: #fecaca; }
     .proposal-btn-danger:hover { background: #fef2f2; }
-    .proposal-autosave { display: flex; align-items: center; gap: 0.4rem; font-size: 0.75rem; color: #666; cursor: pointer; user-select: none; border: 1px solid #ddd; padding: 0.3rem 0.55rem; border-radius: 0.75rem; }
+    .proposal-autosave { display: flex; align-items: center; gap: 0.4rem; font-size: 0.75rem; color: #666; user-select: none; border: 1px solid #ddd; padding: 0.3rem 0.55rem; border-radius: 0.75rem; }
+    .proposal-autosave label { display: inline-flex; align-items: center; gap: 0.4rem; cursor: pointer; }
     .proposal-body { display: flex; flex: 1; overflow: hidden; flex-direction: column; }
     @media (min-width: 768px) { .proposal-body { flex-direction: row; } }
     .proposal-editor, .proposal-preview {
@@ -2589,12 +2589,12 @@ body{background:var(--rd-bg);color:var(--rd-ink)}
   <div id="timeline" class="app-head-aside fade-up" style="animation-delay:.2s">
     <div class="rounded-[22px] border border-[color:var(--rd-line-soft)] bg-[color:var(--rd-bg)] p-6 shadow-sm">
       <div class="flex items-center justify-between mb-5">
-        <h3 class="font-[family-name:var(--rd-display)] text-xl font-medium tracking-tight text-[color:var(--rd-ink)]" id="timeline-heading">2027 Timeline</h3>
+        <h2 class="font-[family-name:var(--rd-display)] text-xl font-medium tracking-tight text-[color:var(--rd-ink)]" id="timeline-heading">2027 Timeline</h2>
         <!-- The heading and badge are set from the active cycle, so a 2026
              fallback never sits under a 2027 title. -->
         <span class="font-[family-name:var(--rd-mono)] text-[10px] uppercase tracking-[0.12em] px-2.5 py-1 rounded-full bg-[color:var(--rd-surface-2)] text-[color:var(--rd-faint)]" id="timeline-year-badge">2027</span>
       </div>
-      <div id="timeline-milestones" aria-label="GSoC timeline milestones"
+      <div id="timeline-milestones" role="region" aria-label="GSoC timeline milestones"
         class="space-y-3 overflow-y-auto max-h-[340px] pl-4 no-scrollbar focus:outline-none focus:ring-2 focus:ring-orange-300 rounded-lg"></div>
       <div class="mt-5 pt-4 border-t border-[color:var(--rd-line-soft)]">
         <div class="flex items-start justify-between gap-3">
@@ -2774,7 +2774,7 @@ body{background:var(--rd-bg);color:var(--rd-ink)}
       <p class="text-zinc-400 font-headline italic">Loading organization directory...</p>
     </div>
   </div>
-  <div id="orgPagination" class="mt-12 flex flex-nowrap items-center justify-center gap-1 overflow-x-auto no-scrollbar" aria-label="Organizations pagination"></div>
+  <nav id="orgPagination" class="mt-12 flex flex-nowrap items-center justify-center gap-1 overflow-x-auto no-scrollbar" aria-label="Organizations pagination"></nav>
   <!-- Empty State -->
   <div id="emptyState" class="hidden py-20 text-center animate-fade-up">
     <div class="mb-4"><span class="material-symbols-outlined" style="font-size:40px;color:var(--rd-faint)">search_off</span></div>
@@ -3005,7 +3005,7 @@ body{background:var(--rd-bg);color:var(--rd-ink)}
   <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
     <div class="bg-white rounded-xl p-5 border border-zinc-100 hover:shadow-lg transition-all group cursor-pointer issue-fallback-card" data-url="https://github.com/rust-lang/rust/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22">
       <div class="flex items-start justify-between mb-3">
-        <h4 class="font-bold text-sm group-hover:text-primary transition-colors">Browse open Good First Issues</h4>
+        <h3 class="font-bold text-sm group-hover:text-primary transition-colors">Browse open Good First Issues</h3>
         <span class="material-symbols-outlined text-zinc-300 group-hover:text-primary text-lg">open_in_new</span>
       </div>
       <p class="text-xs text-zinc-500 mb-3 font-mono">rust-lang/rust</p>
@@ -3016,7 +3016,7 @@ body{background:var(--rd-bg);color:var(--rd-ink)}
     </div>
     <div class="bg-white rounded-xl p-5 border border-zinc-100 hover:shadow-lg transition-all group cursor-pointer issue-fallback-card" data-url="https://github.com/django/django/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22">
       <div class="flex items-start justify-between mb-3">
-        <h4 class="font-bold text-sm group-hover:text-primary transition-colors">Browse open Good First Issues</h4>
+        <h3 class="font-bold text-sm group-hover:text-primary transition-colors">Browse open Good First Issues</h3>
         <span class="material-symbols-outlined text-zinc-300 group-hover:text-primary text-lg">open_in_new</span>
       </div>
       <p class="text-xs text-zinc-500 mb-3 font-mono">django/django</p>
@@ -3027,7 +3027,7 @@ body{background:var(--rd-bg);color:var(--rd-ink)}
     </div>
     <div class="bg-white rounded-xl p-5 border border-zinc-100 hover:shadow-lg transition-all group cursor-pointer issue-fallback-card" data-url="https://github.com/tensorflow/tensorflow/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22">
       <div class="flex items-start justify-between mb-3">
-        <h4 class="font-bold text-sm group-hover:text-primary transition-colors">Browse open Good First Issues</h4>
+        <h3 class="font-bold text-sm group-hover:text-primary transition-colors">Browse open Good First Issues</h3>
         <span class="material-symbols-outlined text-zinc-300 group-hover:text-primary text-lg">open_in_new</span>
       </div>
       <p class="text-xs text-zinc-500 mb-3 font-mono">tensorflow/tensorflow</p>
@@ -3038,7 +3038,7 @@ body{background:var(--rd-bg);color:var(--rd-ink)}
     </div>
     <div class="bg-white rounded-xl p-5 border border-zinc-100 hover:shadow-lg transition-all group cursor-pointer issue-fallback-card" data-url="https://github.com/kubernetes/kubernetes/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22">
       <div class="flex items-start justify-between mb-3">
-        <h4 class="font-bold text-sm group-hover:text-primary transition-colors">Browse open Good First Issues</h4>
+        <h3 class="font-bold text-sm group-hover:text-primary transition-colors">Browse open Good First Issues</h3>
         <span class="material-symbols-outlined text-zinc-300 group-hover:text-primary text-lg">open_in_new</span>
       </div>
       <p class="text-xs text-zinc-500 mb-3 font-mono">kubernetes/kubernetes</p>
@@ -3109,7 +3109,7 @@ body{background:var(--rd-bg);color:var(--rd-ink)}
       </button>
     </div>
   </div>
-  <div id="mentorPagination" class="mt-10 flex flex-nowrap items-center justify-center gap-1 overflow-x-auto no-scrollbar" aria-label="Mentor pagination"></div>
+  <nav id="mentorPagination" class="mt-10 flex flex-nowrap items-center justify-center gap-1 overflow-x-auto no-scrollbar" aria-label="Mentor pagination"></nav>
   </div>
 </section>
 
@@ -3634,11 +3634,14 @@ body{background:var(--rd-bg);color:var(--rd-ink)}
     <header class="proposal-header">
       <div class="proposal-header-title">
         <h2 id="pwOrgName">Organization Proposal</h2>
-          <label class="proposal-autosave">
-            <input type="checkbox" id="pwAutosaveToggle" aria-describedby="pwPrivacyNote" />
-            Enable autosave
+          <div class="proposal-autosave">
+            <label for="pwAutosaveToggle">
+              <input type="checkbox" id="pwAutosaveToggle" aria-describedby="pwPrivacyNote" />
+              Enable autosave
+            </label>
             <p id="pwPrivacyNote">Drafts are stored only on this device when autosave is enabled.</p>
-          </label>
+          </div>
+
           <div id="pwProposalStats" class="proposal-stats" aria-live="polite"></div>
           <p id="pwAcceptedLink" class="proposal-accepted-link" hidden></p>
       </div>
@@ -3662,7 +3665,7 @@ body{background:var(--rd-bg);color:var(--rd-ink)}
         <label for="pwEditor" class="sr-only">Proposal markdown editor</label>
         <textarea id="pwEditor" class="proposal-textarea" spellcheck="true" aria-label="Proposal markdown editor"></textarea>
       </div>
-      <div id="pwPreview" class="proposal-preview" aria-live="polite" aria-label="Proposal preview"></div>
+      <div id="pwPreview" role="region" class="proposal-preview" aria-live="polite" aria-label="Proposal preview"></div>
     </div>
   </div>
 </dialog>
@@ -6596,7 +6599,7 @@ if(org.ideas){
       card.className = 'bg-white rounded-xl p-5 border border-zinc-100 hover:shadow-lg transition-all group cursor-pointer block';
       card.innerHTML = `
         <div class="flex items-start justify-between mb-3">
-          <h4 class="font-bold text-sm group-hover:text-primary transition-colors line-clamp-1">Browse open Good First Issues</h4>
+          <h3 class="font-bold text-sm group-hover:text-primary transition-colors line-clamp-1">Browse open Good First Issues</h3>
           <span class="material-symbols-outlined text-zinc-300 group-hover:text-primary text-lg">open_in_new</span>
         </div>
         <p class="text-xs text-zinc-500 mb-3 font-mono">${escapeHtml(org.github)}</p>
@@ -6654,7 +6657,7 @@ if(org.ideas){
         const labelsHtml = (issue.labels || []).slice(0,2).map(l => `<span class="text-[10px] px-2 py-0.5 bg-green-100 text-green-700 rounded font-bold">${escapeHtml(l)}</span>`).join('');
         card.innerHTML = `
           <div class="flex items-start justify-between mb-3">
-            <h4 class="font-bold text-sm group-hover:text-primary transition-colors line-clamp-1">${safeTitle}</h4>
+            <h3 class="font-bold text-sm group-hover:text-primary transition-colors line-clamp-1">${safeTitle}</h3>
             <span class="material-symbols-outlined text-zinc-300 group-hover:text-primary text-lg">open_in_new</span>
           </div>
           <p class="text-xs text-zinc-500 mb-3 font-mono">${safeRepo}</p>
