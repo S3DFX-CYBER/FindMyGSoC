@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-16T14:10:48.711Z",
+  "generatedAt": "2026-12-19T09:02:40.093Z",
   "totalIssues": 127,
-  "totalOrgs": 56,
-  "totalLabels": 173,
+  "totalOrgs": 55,
+  "totalLabels": 175,
   "topOrganizations": [
     "Oppia Foundation",
-    "Graphite",
-    "LLVM Compiler Infrastructure",
-    "Submitty",
-    "CircuitVerse.org",
-    "Meshery",
+    "SageMath",
+    "OpenELIS Global",
     "stdlib",
-    "AFLplusplus",
-    "AboutCode",
-    "FreeCAD"
+    "PEcAn Project",
+    "Meshery",
+    "FreeCAD",
+    "Open Food Facts",
+    "LLVM Compiler Infrastructure",
+    "AnkiDroid"
   ]
 }
