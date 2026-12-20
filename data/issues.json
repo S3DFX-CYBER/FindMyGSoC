@@ -1,24 +1,70 @@
 {
-  "updated_at": "2026-12-19T09:02:40.054Z",
+  "updated_at": "2026-12-20T09:13:49.159Z",
   "source_org_count": 183,
   "checked_org_count": 183,
-  "total_issues": 127,
+  "total_issues": 128,
   "issues": [
     {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "[Feature Request]: Migrate acceptance tests for topic-manager from Puppeteer to Playwright",
-      "url": "https://github.com/oppia/oppia/issues/26736",
-      "repo": "oppia/oppia",
+      "org": "SageMath",
+      "github": "sagemath/sage",
+      "logo": "https://avatars.githubusercontent.com/sagemath",
+      "title": "[Meta] Add typing info",
+      "url": "https://github.com/sagemath/sage/issues/41722",
+      "repo": "sagemath/sage",
+      "labels": [
+        "good first issue"
+      ],
+      "comments": 18,
+      "created_at": "2026-02-27T15:47:13Z",
+      "updated_at": "2026-12-20T09:10:07Z",
+      "language": null
+    },
+    {
+      "org": "CircuitVerse.org",
+      "github": "CircuitVerse/CircuitVerse",
+      "logo": "https://avatars.githubusercontent.com/CircuitVerse",
+      "title": "🐞 Bug: 'Getting Started' dropdown does not close when clicked again",
+      "url": "https://github.com/CircuitVerse/CircuitVerse/issues/7332",
+      "repo": "CircuitVerse/CircuitVerse",
       "labels": [
         "good first issue",
-        "Impact: Medium",
-        "Work: Low"
+        "🐞 bug"
       ],
-      "comments": 86,
-      "created_at": "2026-07-12T06:17:23Z",
-      "updated_at": "2026-12-19T07:38:38Z",
+      "comments": 18,
+      "created_at": "2026-04-24T13:20:54Z",
+      "updated_at": "2026-12-20T08:50:34Z",
+      "language": null
+    },
+    {
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "Fix broken Markdown link: http://www.gutenberg.org/files/3201/3201.txt",
+      "url": "https://github.com/stdlib-js/stdlib/issues/17027",
+      "repo": "stdlib-js/stdlib",
+      "labels": [
+        "Good First Issue"
+      ],
+      "comments": 3,
+      "created_at": "2026-12-01T02:18:32Z",
+      "updated_at": "2026-12-20T08:04:51Z",
+      "language": null
+    },
+    {
+      "org": "checkstyle",
+      "github": "checkstyle/checkstyle",
+      "logo": "https://avatars.githubusercontent.com/checkstyle",
+      "title": "Replace multi-line string concatenations with text blocks for better readability",
+      "url": "https://github.com/checkstyle/checkstyle/issues/21417",
+      "repo": "checkstyle/checkstyle",
+      "labels": [
+        "approved",
+        "miscellaneous",
+        "good first issue"
+      ],
+      "comments": 66,
+      "created_at": "2026-08-31T18:15:21Z",
+      "updated_at": "2026-12-20T08:02:47Z",
       "language": null
     },
     {
@@ -34,9 +80,44 @@
         "Work: Medium",
         "IUJ TS.3"
       ],
-      "comments": 28,
+      "comments": 32,
       "created_at": "2023-08-02T07:40:27Z",
-      "updated_at": "2026-12-19T05:49:06Z",
+      "updated_at": "2026-12-20T07:56:25Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "[Feature Request]: Migrate acceptance tests for translation-submitter from Puppeteer to Playwright",
+      "url": "https://github.com/oppia/oppia/issues/26842",
+      "repo": "oppia/oppia",
+      "labels": [
+        "good first issue",
+        "enhancement",
+        "Impact: Medium",
+        "Work: Medium"
+      ],
+      "comments": 37,
+      "created_at": "2026-07-19T16:11:56Z",
+      "updated_at": "2026-12-20T07:46:45Z",
+      "language": null
+    },
+    {
+      "org": "AboutCode",
+      "github": "aboutcode-org/scancode-toolkit",
+      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
+      "title": "Support directives in go.mod",
+      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/3492",
+      "repo": "aboutcode-org/scancode-toolkit",
+      "labels": [
+        "new feature",
+        "good first issue",
+        "package-formats"
+      ],
+      "comments": 2,
+      "created_at": "2023-08-19T00:27:09Z",
+      "updated_at": "2026-12-20T07:20:23Z",
       "language": null
     },
     {
@@ -52,39 +133,41 @@
         "Impact: High",
         "Work: Medium"
       ],
-      "comments": 114,
+      "comments": 117,
       "created_at": "2025-02-06T18:01:49Z",
-      "updated_at": "2026-12-19T05:34:19Z",
+      "updated_at": "2026-12-20T07:02:31Z",
       "language": null
     },
     {
-      "org": "SageMath",
-      "github": "sagemath/sage",
-      "logo": "https://avatars.githubusercontent.com/sagemath",
-      "title": "[Meta] Add typing info",
-      "url": "https://github.com/sagemath/sage/issues/41722",
-      "repo": "sagemath/sage",
+      "org": "AnkiDroid",
+      "github": "ankidroid/Anki-Android",
+      "logo": "https://avatars.githubusercontent.com/ankidroid",
+      "title": "[Cleanup]: Add Tests to the code (`@NeedsTest`)",
+      "url": "https://github.com/ankidroid/Anki-Android/issues/13283",
+      "repo": "ankidroid/Anki-Android",
       "labels": [
-        "good first issue"
+        "Good First Issue",
+        "Keep Open",
+        "Tests"
       ],
-      "comments": 18,
-      "created_at": "2026-02-27T15:47:13Z",
-      "updated_at": "2026-12-19T04:49:04Z",
+      "comments": 47,
+      "created_at": "2023-02-16T21:39:59Z",
+      "updated_at": "2026-12-20T02:31:22Z",
       "language": null
     },
     {
-      "org": "OpenELIS Global",
-      "github": "DIGI-UW/OpenELIS-Global-2",
-      "logo": "https://avatars.githubusercontent.com/DIGI-UW",
-      "title": "Patient search: picking a second patient before the first loads can open the first one",
-      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/5339",
-      "repo": "DIGI-UW/OpenELIS-Global-2",
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "Fix broken Markdown link: https://docs.travis-ci.com/user/customizing-the-build",
+      "url": "https://github.com/stdlib-js/stdlib/issues/16407",
+      "repo": "stdlib-js/stdlib",
       "labels": [
-        "good first issue"
+        "Good First Issue"
       ],
       "comments": 1,
-      "created_at": "2026-12-02T13:28:24Z",
-      "updated_at": "2026-12-19T04:34:18Z",
+      "created_at": "2026-11-01T01:22:52Z",
+      "updated_at": "2026-12-19T22:28:29Z",
       "language": null
     },
     {
@@ -92,14 +175,157 @@
       "github": "stdlib-js/stdlib",
       "logo": "https://avatars.githubusercontent.com/stdlib-js",
       "title": "Fix JavaScript lint errors",
-      "url": "https://github.com/stdlib-js/stdlib/issues/17650",
+      "url": "https://github.com/stdlib-js/stdlib/issues/11936",
       "repo": "stdlib-js/stdlib",
       "labels": [
         "Good First Issue"
       ],
+      "comments": 4,
+      "created_at": "2026-05-05T00:29:16Z",
+      "updated_at": "2026-12-19T22:28:29Z",
+      "language": null
+    },
+    {
+      "org": "Swift",
+      "github": "swiftlang/swift",
+      "logo": "https://avatars.githubusercontent.com/swiftlang",
+      "title": "[SR-1111] Non-optimized builds should avoid redundant thick_to_objc_metatype conversions",
+      "url": "https://github.com/swiftlang/swift/issues/43724",
+      "repo": "swiftlang/swift",
+      "labels": [
+        "improvement",
+        "compiler",
+        "good first issue",
+        "IRGen",
+        "non-optimized only"
+      ],
       "comments": 1,
-      "created_at": "2026-12-19T00:07:47Z",
-      "updated_at": "2026-12-19T01:25:17Z",
+      "created_at": "2016-03-30T21:49:05Z",
+      "updated_at": "2026-12-19T21:17:27Z",
+      "language": null
+    },
+    {
+      "org": "Swift",
+      "github": "swiftlang/swift",
+      "logo": "https://avatars.githubusercontent.com/swiftlang",
+      "title": "[SR-339] SILParser needs grammar documentation",
+      "url": "https://github.com/swiftlang/swift/issues/42961",
+      "repo": "swiftlang/swift",
+      "labels": [
+        "improvement",
+        "compiler",
+        "good first issue",
+        "nfc"
+      ],
+      "comments": 1,
+      "created_at": "2015-12-22T19:52:30Z",
+      "updated_at": "2026-12-19T20:25:04Z",
+      "language": null
+    },
+    {
+      "org": "Internet Archive",
+      "github": "internetarchive/openlibrary",
+      "logo": "https://avatars.githubusercontent.com/internetarchive",
+      "title": "Resolve the missing external openlibrary-kb page links (#13835)",
+      "url": "https://github.com/internetarchive/openlibrary/issues/13850",
+      "repo": "internetarchive/openlibrary",
+      "labels": [
+        "Good First Issue",
+        "Needs: Review",
+        "Type: Subtask of Epic",
+        "Affects: Documentation",
+        "Theme: Development",
+        "Lead: @mekarpeles"
+      ],
+      "comments": 4,
+      "created_at": "2026-10-08T00:53:17Z",
+      "updated_at": "2026-12-19T19:03:43Z",
+      "language": null
+    },
+    {
+      "org": "rocket.chat",
+      "github": "RocketChat/Rocket.Chat",
+      "logo": "https://avatars.githubusercontent.com/RocketChat",
+      "title": "Settings for confirmation for using @all notification on messages",
+      "url": "https://github.com/RocketChat/Rocket.Chat/issues/909",
+      "repo": "RocketChat/Rocket.Chat",
+      "labels": [
+        "area: ui/ux",
+        "type: improvement",
+        "gsoc-project",
+        "triaged",
+        "good first issue"
+      ],
+      "comments": 27,
+      "created_at": "2015-09-26T17:31:38Z",
+      "updated_at": "2026-12-19T14:00:55Z",
+      "language": null
+    },
+    {
+      "org": "rocket.chat",
+      "github": "RocketChat/Rocket.Chat",
+      "logo": "https://avatars.githubusercontent.com/RocketChat",
+      "title": "Omnichannel transfer comment is not wrapped to multiple lines",
+      "url": "https://github.com/RocketChat/Rocket.Chat/issues/26723",
+      "repo": "RocketChat/Rocket.Chat",
+      "labels": [
+        "area: ui/ux",
+        "hacktoberfest",
+        "good first issue"
+      ],
+      "comments": 80,
+      "created_at": "2022-08-29T10:24:21Z",
+      "updated_at": "2026-12-19T14:00:15Z",
+      "language": null
+    },
+    {
+      "org": "OpenELIS Global",
+      "github": "DIGI-UW/OpenELIS-Global-2",
+      "logo": "https://avatars.githubusercontent.com/DIGI-UW",
+      "title": "Improve configurable lab number generator",
+      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/2892",
+      "repo": "DIGI-UW/OpenELIS-Global-2",
+      "labels": [
+        "good first issue"
+      ],
+      "comments": 6,
+      "created_at": "2026-02-20T13:14:23Z",
+      "updated_at": "2026-12-19T13:53:32Z",
+      "language": null
+    },
+    {
+      "org": "Kiwix",
+      "github": "kiwix/kiwix-android",
+      "logo": "https://avatars.githubusercontent.com/kiwix",
+      "title": "Improve download book visualisation",
+      "url": "https://github.com/kiwix/kiwix-android/issues/5231",
+      "repo": "kiwix/kiwix-android",
+      "labels": [
+        "enhancement",
+        "good first issue"
+      ],
+      "comments": 10,
+      "created_at": "2026-10-26T07:18:33Z",
+      "updated_at": "2026-12-19T13:37:49Z",
+      "language": null
+    },
+    {
+      "org": "Jenkins",
+      "github": "jenkinsci/jenkins",
+      "logo": "https://avatars.githubusercontent.com/jenkinsci",
+      "title": "[JENKINS-36718] Spotbugs: DM_DEFAULT_ENCODING issues in core",
+      "url": "https://github.com/jenkinsci/jenkins/issues/17339",
+      "repo": "jenkinsci/jenkins",
+      "labels": [
+        "good first issue",
+        "imported-jira-issue",
+        "component:core",
+        "priority:minor",
+        "resolution:unresolved"
+      ],
+      "comments": 3,
+      "created_at": "2016-07-15T16:33:34Z",
+      "updated_at": "2026-12-19T11:27:33Z",
       "language": null
     },
     {
@@ -121,21 +347,6 @@
       "language": null
     },
     {
-      "org": "OpenELIS Global",
-      "github": "DIGI-UW/OpenELIS-Global-2",
-      "logo": "https://avatars.githubusercontent.com/DIGI-UW",
-      "title": "Use CustomDatePicker instead of TextInput for date fields in Questionnaire component",
-      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/1888",
-      "repo": "DIGI-UW/OpenELIS-Global-2",
-      "labels": [
-        "good first issue"
-      ],
-      "comments": 2,
-      "created_at": "2025-04-10T03:51:25Z",
-      "updated_at": "2026-12-18T15:43:05Z",
-      "language": null
-    },
-    {
       "org": "Meshery",
       "github": "meshery/meshery",
       "logo": "https://avatars.githubusercontent.com/meshery",
@@ -153,21 +364,6 @@
       "comments": 23,
       "created_at": "2024-10-28T14:41:25Z",
       "updated_at": "2026-12-18T15:11:29Z",
-      "language": null
-    },
-    {
-      "org": "OpenELIS Global",
-      "github": "DIGI-UW/OpenELIS-Global-2",
-      "logo": "https://avatars.githubusercontent.com/DIGI-UW",
-      "title": "Add Comprehensive Integration Tests for FHIR Patient Provider Error Scenarios",
-      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/3124",
-      "repo": "DIGI-UW/OpenELIS-Global-2",
-      "labels": [
-        "good first issue"
-      ],
-      "comments": 6,
-      "created_at": "2026-03-22T00:34:30Z",
-      "updated_at": "2026-12-18T13:49:30Z",
       "language": null
     },
     {
@@ -256,23 +452,6 @@
       "comments": 120,
       "created_at": "2025-11-12T21:45:53Z",
       "updated_at": "2026-12-18T04:02:39Z",
-      "language": null
-    },
-    {
-      "org": "AnkiDroid",
-      "github": "ankidroid/Anki-Android",
-      "logo": "https://avatars.githubusercontent.com/ankidroid",
-      "title": "[Cleanup]: Add Tests to the code (`@NeedsTest`)",
-      "url": "https://github.com/ankidroid/Anki-Android/issues/13283",
-      "repo": "ankidroid/Anki-Android",
-      "labels": [
-        "Good First Issue",
-        "Keep Open",
-        "Tests"
-      ],
-      "comments": 46,
-      "created_at": "2023-02-16T21:39:59Z",
-      "updated_at": "2026-12-18T03:32:02Z",
       "language": null
     },
     {
@@ -419,6 +598,21 @@
       "language": null
     },
     {
+      "org": "OpenELIS Global",
+      "github": "DIGI-UW/OpenELIS-Global-2",
+      "logo": "https://avatars.githubusercontent.com/DIGI-UW",
+      "title": "NCE corrective action: adding a second discussion date drops the first",
+      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/5350",
+      "repo": "DIGI-UW/OpenELIS-Global-2",
+      "labels": [
+        "good first issue"
+      ],
+      "comments": 1,
+      "created_at": "2026-12-02T16:11:56Z",
+      "updated_at": "2026-12-17T15:50:14Z",
+      "language": null
+    },
+    {
       "org": "Konflux",
       "github": "konflux-ci/konflux-ci",
       "logo": "https://avatars.githubusercontent.com/konflux-ci",
@@ -509,6 +703,21 @@
       "language": null
     },
     {
+      "org": "OpenELIS Global",
+      "github": "DIGI-UW/OpenELIS-Global-2",
+      "logo": "https://avatars.githubusercontent.com/DIGI-UW",
+      "title": "Investigate why FHIR Link Update Fails During Patient Merge  with Primary Patient Resource Not Found",
+      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/2605",
+      "repo": "DIGI-UW/OpenELIS-Global-2",
+      "labels": [
+        "good first issue"
+      ],
+      "comments": 6,
+      "created_at": "2026-01-23T07:32:04Z",
+      "updated_at": "2026-12-17T09:22:12Z",
+      "language": null
+    },
+    {
       "org": "Meshery",
       "github": "meshery/meshery",
       "logo": "https://avatars.githubusercontent.com/meshery",
@@ -526,22 +735,6 @@
       "comments": 22,
       "created_at": "2024-10-28T14:47:23Z",
       "updated_at": "2026-12-17T08:11:56Z",
-      "language": null
-    },
-    {
-      "org": "CircuitVerse.org",
-      "github": "CircuitVerse/CircuitVerse",
-      "logo": "https://avatars.githubusercontent.com/CircuitVerse",
-      "title": "🐞 Bug: 'Getting Started' dropdown does not close when clicked again",
-      "url": "https://github.com/CircuitVerse/CircuitVerse/issues/7332",
-      "repo": "CircuitVerse/CircuitVerse",
-      "labels": [
-        "good first issue",
-        "🐞 bug"
-      ],
-      "comments": 17,
-      "created_at": "2026-04-24T13:20:54Z",
-      "updated_at": "2026-12-17T06:33:40Z",
       "language": null
     },
     {
@@ -620,28 +813,6 @@
       "language": null
     },
     {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "[RFC]: Improve doctests for complex number instances in documentation examples (tracking issue)",
-      "url": "https://github.com/stdlib-js/stdlib/issues/8641",
-      "repo": "stdlib-js/stdlib",
-      "labels": [
-        "RFC",
-        "Documentation",
-        "difficulty: 1",
-        "Accepted",
-        "Good First Issue",
-        "Tracking Issue",
-        "JavaScript",
-        "Modernization"
-      ],
-      "comments": 12,
-      "created_at": "2025-11-30T06:35:21Z",
-      "updated_at": "2026-12-16T14:31:22Z",
-      "language": null
-    },
-    {
       "org": "Rizin",
       "github": "rizinorg/rizin",
       "logo": "https://avatars.githubusercontent.com/rizinorg",
@@ -710,28 +881,6 @@
       "language": null
     },
     {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "[RFC]: Improve doctests for complex number typed arrays in documentation examples (tracking issue)",
-      "url": "https://github.com/stdlib-js/stdlib/issues/4833",
-      "repo": "stdlib-js/stdlib",
-      "labels": [
-        "RFC",
-        "Documentation",
-        "difficulty: 1",
-        "Accepted",
-        "Good First Issue",
-        "Tracking Issue",
-        "JavaScript",
-        "Modernization"
-      ],
-      "comments": 5,
-      "created_at": "2025-01-21T08:58:15Z",
-      "updated_at": "2026-12-16T08:00:32Z",
-      "language": null
-    },
-    {
       "org": "AFLplusplus",
       "github": "AFLplusplus/AFLplusplus",
       "logo": "https://avatars.githubusercontent.com/AFLplusplus",
@@ -766,24 +915,6 @@
       "language": null
     },
     {
-      "org": "AboutCode",
-      "github": "aboutcode-org/scancode-toolkit",
-      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
-      "title": "Collect publiccode metadata as package-like data",
-      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/2851",
-      "repo": "aboutcode-org/scancode-toolkit",
-      "labels": [
-        "package scan",
-        "easy",
-        "good first issue",
-        "package-formats"
-      ],
-      "comments": 6,
-      "created_at": "2022-02-05T07:57:45Z",
-      "updated_at": "2026-12-15T14:49:26Z",
-      "language": null
-    },
-    {
       "org": "Graphite",
       "github": "GraphiteEditor/Graphite",
       "logo": "https://avatars.githubusercontent.com/GraphiteEditor",
@@ -796,22 +927,6 @@
       "comments": 2,
       "created_at": "2025-11-04T03:41:45Z",
       "updated_at": "2026-12-15T14:40:09Z",
-      "language": null
-    },
-    {
-      "org": "Kiwix",
-      "github": "kiwix/kiwix-android",
-      "logo": "https://avatars.githubusercontent.com/kiwix",
-      "title": "Improve download book visualisation",
-      "url": "https://github.com/kiwix/kiwix-android/issues/5231",
-      "repo": "kiwix/kiwix-android",
-      "labels": [
-        "enhancement",
-        "good first issue"
-      ],
-      "comments": 9,
-      "created_at": "2026-10-26T07:18:33Z",
-      "updated_at": "2026-12-15T03:29:24Z",
       "language": null
     },
     {
@@ -1065,42 +1180,6 @@
       "language": null
     },
     {
-      "org": "rocket.chat",
-      "github": "RocketChat/Rocket.Chat",
-      "logo": "https://avatars.githubusercontent.com/RocketChat",
-      "title": "Settings for confirmation for using @all notification on messages",
-      "url": "https://github.com/RocketChat/Rocket.Chat/issues/909",
-      "repo": "RocketChat/Rocket.Chat",
-      "labels": [
-        "area: ui/ux",
-        "type: improvement",
-        "gsoc-project",
-        "triaged",
-        "good first issue"
-      ],
-      "comments": 26,
-      "created_at": "2015-09-26T17:31:38Z",
-      "updated_at": "2026-12-03T16:54:22Z",
-      "language": null
-    },
-    {
-      "org": "rocket.chat",
-      "github": "RocketChat/Rocket.Chat",
-      "logo": "https://avatars.githubusercontent.com/RocketChat",
-      "title": "Search not working on post attachments",
-      "url": "https://github.com/RocketChat/Rocket.Chat/issues/2938",
-      "repo": "RocketChat/Rocket.Chat",
-      "labels": [
-        "type: improvement",
-        "triaged",
-        "good first issue"
-      ],
-      "comments": 19,
-      "created_at": "2016-04-18T20:41:25Z",
-      "updated_at": "2026-12-03T16:52:11Z",
-      "language": null
-    },
-    {
       "org": "cBioPortal for Cancer Genomics",
       "github": "cBioPortal/cbioportal",
       "logo": "https://avatars.githubusercontent.com/cBioPortal",
@@ -1224,25 +1303,6 @@
       "language": null
     },
     {
-      "org": "Swift",
-      "github": "swiftlang/swift",
-      "logo": "https://avatars.githubusercontent.com/swiftlang",
-      "title": "[SR-8797] Misleading compiler errors",
-      "url": "https://github.com/swiftlang/swift/issues/51305",
-      "repo": "swiftlang/swift",
-      "labels": [
-        "bug",
-        "compiler",
-        "good first issue",
-        "diagnostics quality",
-        "type checker"
-      ],
-      "comments": 8,
-      "created_at": "2018-09-19T08:01:44Z",
-      "updated_at": "2026-11-25T14:02:02Z",
-      "language": null
-    },
-    {
       "org": "preCICE",
       "github": "precice/precice",
       "logo": "https://avatars.githubusercontent.com/precice",
@@ -1324,27 +1384,6 @@
       "comments": 7,
       "created_at": "2026-08-06T11:39:39Z",
       "updated_at": "2026-11-23T18:38:09Z",
-      "language": null
-    },
-    {
-      "org": "Internet Archive",
-      "github": "internetarchive/openlibrary",
-      "logo": "https://avatars.githubusercontent.com/internetarchive",
-      "title": "Resolve the missing external openlibrary-kb page links (#13835)",
-      "url": "https://github.com/internetarchive/openlibrary/issues/13850",
-      "repo": "internetarchive/openlibrary",
-      "labels": [
-        "Good First Issue",
-        "Needs: Review",
-        "Type: Subtask of Epic",
-        "Affects: Documentation",
-        "Theme: Development",
-        "Lead: @mekarpeles",
-        "Needs: Response"
-      ],
-      "comments": 4,
-      "created_at": "2026-10-08T00:53:17Z",
-      "updated_at": "2026-11-23T08:34:59Z",
       "language": null
     },
     {
@@ -1612,24 +1651,6 @@
       "language": null
     },
     {
-      "org": "Swift",
-      "github": "swiftlang/swift",
-      "logo": "https://avatars.githubusercontent.com/swiftlang",
-      "title": "[SR-7230] Improve error message for statement that begins with open brace",
-      "url": "https://github.com/swiftlang/swift/issues/49778",
-      "repo": "swiftlang/swift",
-      "labels": [
-        "bug",
-        "compiler",
-        "good first issue",
-        "diagnostics quality"
-      ],
-      "comments": 2,
-      "created_at": "2018-03-19T15:46:57Z",
-      "updated_at": "2026-10-30T06:53:07Z",
-      "language": null
-    },
-    {
       "org": "German Center for Open Source AI",
       "github": "openml/openml-python",
       "logo": "https://avatars.githubusercontent.com/openml",
@@ -1778,26 +1799,6 @@
       "comments": 1,
       "created_at": "2022-02-24T14:50:49Z",
       "updated_at": "2026-09-26T20:56:06Z",
-      "language": null
-    },
-    {
-      "org": "Jenkins",
-      "github": "jenkinsci/jenkins",
-      "logo": "https://avatars.githubusercontent.com/jenkinsci",
-      "title": "[JENKINS-33239] Environment variable resolves variables recursively",
-      "url": "https://github.com/jenkinsci/jenkins/issues/21801",
-      "repo": "jenkinsci/jenkins",
-      "labels": [
-        "regression",
-        "good first issue",
-        "imported-jira-issue",
-        "component:core",
-        "resolution:unresolved",
-        "priority:major"
-      ],
-      "comments": 5,
-      "created_at": "2016-03-01T13:34:25Z",
-      "updated_at": "2026-09-23T15:48:08Z",
       "language": null
     },
     {

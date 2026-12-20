@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-19T09:02:40.093Z",
-  "totalIssues": 127,
-  "totalOrgs": 55,
-  "totalLabels": 175,
+  "generatedAt": "2026-12-20T09:13:49.204Z",
+  "totalIssues": 128,
+  "totalOrgs": 56,
+  "totalLabels": 174,
   "topOrganizations": [
-    "Oppia Foundation",
     "SageMath",
-    "OpenELIS Global",
+    "CircuitVerse.org",
     "stdlib",
-    "PEcAn Project",
-    "Meshery",
-    "FreeCAD",
-    "Open Food Facts",
-    "LLVM Compiler Infrastructure",
-    "AnkiDroid"
+    "checkstyle",
+    "Oppia Foundation",
+    "AboutCode",
+    "AnkiDroid",
+    "Swift",
+    "Internet Archive",
+    "rocket.chat"
   ]
 }
