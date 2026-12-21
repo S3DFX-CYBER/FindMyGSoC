@@ -14,35 +14,6 @@ const bookmarkedSet = new Set(parseStoredBookmarks());
 // Google moves a year's organisation list to /archive/<year>/ once the programme
 // ends; only the live year lives under /programs/<year>/.
 const GSOC_CURRENT_YEAR = 2026;
-/** Project facts for this mirror, loaded once so sizes can be shown. */
-let PROJECT_FACTS = {};
-let ACCEPTED_PROJECTS = {};
-
-async function loadProjectFacts() {
-  try {
-    const [factsRes, acceptedRes] = await Promise.all([
-      fetch('/data/project-facts.json').catch(() => null),
-      fetch(`/data/projects-${GSOC_CURRENT_YEAR}.json`).catch(() => null),
-    ]);
-    const facts = factsRes && factsRes.ok ? await factsRes.json() : null;
-    const accepted = acceptedRes && acceptedRes.ok ? await acceptedRes.json() : null;
-    const isMap = (v) => v && typeof v === 'object' && !Array.isArray(v);
-    PROJECT_FACTS = isMap(facts) ? facts : {};
-    ACCEPTED_PROJECTS = isMap(accepted) ? accepted : {};
-    delete PROJECT_FACTS._meta;
-    delete ACCEPTED_PROJECTS._meta;
-  } catch (_err) {
-    PROJECT_FACTS = {};
-    ACCEPTED_PROJECTS = {};
-  }
-  ORGS.forEach((o) => {
-    // Accepted projects win over ideas pages, as in the inline renderer.
-    const accepted = (ACCEPTED_PROJECTS[o.name] || []).map((p) => p.hours).filter(Number.isFinite);
-    const facts = PROJECT_FACTS[o.name];
-    const ideaSizes = facts && Array.isArray(facts.sizes) ? facts.sizes.filter(Number.isFinite) : [];
-    o.projectSizes = Array.from(new Set(accepted.length ? accepted : ideaSizes)).sort((a, b) => a - b);
-  });
-}
 
 /** Debounce utility to prevent rapid successive function calls with cancellation support */
 function debounce(fn, delay = 250) {
@@ -1901,7 +1872,7 @@ async function renderGoodFirstIssues() {
         .map(l => safeHTML`<span class="text-[10px] px-2 py-0.5 bg-green-100 text-green-700 rounded font-bold">${l}</span>`);
       card.innerHTML = safeHTML`
         <div class="flex items-start justify-between mb-3">
-          <h4 class="font-bold text-sm group-hover:text-primary transition-colors line-clamp-1 dark:text-zinc-100">${issue.title || ''}</h4>
+          <h3 class="font-bold text-sm group-hover:text-primary transition-colors line-clamp-1 dark:text-zinc-100">${issue.title || ''}</h3>
           <span class="material-symbols-outlined text-zinc-300 group-hover:text-primary text-lg">open_in_new</span>
         </div>
         <p class="text-xs text-zinc-500 mb-3 font-mono">${issue.repo || ''}</p>
@@ -1942,7 +1913,7 @@ function renderFallbackOrgSearchCards(container) {
     card.className = 'bg-white dark:bg-zinc-900 rounded-xl p-5 border border-zinc-100 dark:border-zinc-800 hover:shadow-lg transition-all group cursor-pointer block';
     card.innerHTML = safeHTML`
       <div class="flex items-start justify-between mb-3">
-        <h4 class="font-bold text-sm group-hover:text-primary transition-colors line-clamp-1 dark:text-zinc-100">Browse open Good First Issues</h4>
+        <h3 class="font-bold text-sm group-hover:text-primary transition-colors line-clamp-1 dark:text-zinc-100">Browse open Good First Issues</h3>
         <span class="material-symbols-outlined text-zinc-300 group-hover:text-primary text-lg">open_in_new</span>
       </div>
       <p class="text-xs text-zinc-500 mb-3 font-mono">${org.github}</p>
