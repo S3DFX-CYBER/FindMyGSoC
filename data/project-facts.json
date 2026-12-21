@@ -1,7 +1,7 @@
 {
   "AnkiDroid": {
     "source": "https://github.com/ankidroid/Anki-Android/wiki/Google-Summer-of-Code-2026",
-    "fetchedAt": "2026-12-14T20:26:44.277Z",
+    "fetchedAt": "2026-12-21T11:31:28.449Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -23,9 +23,96 @@
       }
     ]
   },
+  "AboutCode": {
+    "source": "https://github.com/aboutcode-org/aboutcode/wiki/GSOC-2026-project-ideas",
+    "fetchedAt": "2026-12-21T11:31:28.468Z",
+    "sizes": [
+      90,
+      175,
+      350
+    ],
+    "difficulty": [
+      "advanced",
+      "intermediate"
+    ],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Abbreviations and acronyms used here",
+        "hours": null
+      },
+      {
+        "title": "PURLdb project ideas",
+        "hours": null
+      },
+      {
+        "title": "VulnerableCode project ideas",
+        "hours": null
+      },
+      {
+        "title": "VulnerableCode: Process unstructured data sources for vulnerabilities (Category A)",
+        "hours": 350
+      },
+      {
+        "title": "VulnerableCode: VulnerableCode Insights (Category B)",
+        "hours": 175
+      },
+      {
+        "title": "ScanCode.io project ideas",
+        "hours": null
+      },
+      {
+        "title": "ScanCode.io: migrate to fetching advisories data from vulnerablecode",
+        "hours": 175
+      },
+      {
+        "title": "ScanCode Toolkit project ideas",
+        "hours": null
+      },
+      {
+        "title": "Mark required phrases for rules automatically using NLP/AI:",
+        "hours": 175
+      },
+      {
+        "title": "Project Priority",
+        "hours": null
+      },
+      {
+        "title": "Project Length",
+        "hours": 90
+      },
+      {
+        "title": "Project Tags",
+        "hours": null
+      },
+      {
+        "title": "Project Difficulty Level",
+        "hours": null
+      },
+      {
+        "title": "Clone this wiki locally",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
   "Accord Project": {
     "source": "https://github.com/accordproject/techdocs/wiki/Google-Summer-of-Code-2026-Ideas-List",
-    "fetchedAt": "2026-12-14T20:26:44.430Z",
+    "fetchedAt": "2026-12-21T11:31:28.473Z",
     "sizes": [
       90,
       175
@@ -137,96 +224,9 @@
       }
     ]
   },
-  "AboutCode": {
-    "source": "https://github.com/aboutcode-org/aboutcode/wiki/GSOC-2026-project-ideas",
-    "fetchedAt": "2026-12-14T20:26:44.452Z",
-    "sizes": [
-      90,
-      175,
-      350
-    ],
-    "difficulty": [
-      "advanced",
-      "intermediate"
-    ],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Abbreviations and acronyms used here",
-        "hours": null
-      },
-      {
-        "title": "PURLdb project ideas",
-        "hours": null
-      },
-      {
-        "title": "VulnerableCode project ideas",
-        "hours": null
-      },
-      {
-        "title": "VulnerableCode: Process unstructured data sources for vulnerabilities (Category A)",
-        "hours": 350
-      },
-      {
-        "title": "VulnerableCode: VulnerableCode Insights (Category B)",
-        "hours": 175
-      },
-      {
-        "title": "ScanCode.io project ideas",
-        "hours": null
-      },
-      {
-        "title": "ScanCode.io: migrate to fetching advisories data from vulnerablecode",
-        "hours": 175
-      },
-      {
-        "title": "ScanCode Toolkit project ideas",
-        "hours": null
-      },
-      {
-        "title": "Mark required phrases for rules automatically using NLP/AI:",
-        "hours": 175
-      },
-      {
-        "title": "Project Priority",
-        "hours": null
-      },
-      {
-        "title": "Project Length",
-        "hours": 90
-      },
-      {
-        "title": "Project Tags",
-        "hours": null
-      },
-      {
-        "title": "Project Difficulty Level",
-        "hours": null
-      },
-      {
-        "title": "Clone this wiki locally",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
   "Apache Software Foundation": {
     "source": "https://community.apache.org/gsoc.html",
-    "fetchedAt": "2026-12-14T20:26:44.688Z",
+    "fetchedAt": "2026-12-21T11:31:28.848Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -302,7 +302,7 @@
   },
   "52°North Spatial Information Research GmbH": {
     "source": "https://52north.org/outreach-dissemination/google-summer-of-code/project-ideas/",
-    "fetchedAt": "2026-12-14T20:26:44.726Z",
+    "fetchedAt": "2026-12-21T11:31:29.180Z",
     "sizes": [
       175
     ],
@@ -374,9 +374,41 @@
       }
     ]
   },
+  "Boa": {
+    "source": "https://github.com/boa-dev/boa/wiki/GSoC-2026",
+    "fetchedAt": "2026-12-21T11:31:29.727Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Talks",
+        "hours": null
+      },
+      {
+        "title": "Clone this wiki locally",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
   "AFLplusplus": {
     "source": "https://github.com/AFLplusplus/LibAFL/issues/3706",
-    "fetchedAt": "2026-12-14T20:26:44.844Z",
+    "fetchedAt": "2026-12-21T11:31:29.884Z",
     "sizes": [
       175,
       350
@@ -485,153 +517,9 @@
       }
     ]
   },
-  "ArduPilot": {
-    "source": "https://github.com/ArduPilot/ardupilot/wiki/GSoC-2026",
-    "fetchedAt": "2026-12-14T20:26:45.036Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Topics",
-        "hours": null
-      },
-      {
-        "title": "Code of conduct",
-        "hours": null
-      },
-      {
-        "title": "Contributing",
-        "hours": null
-      },
-      {
-        "title": "Security policy",
-        "hours": null
-      },
-      {
-        "title": "Stars",
-        "hours": null
-      },
-      {
-        "title": "Watchers",
-        "hours": null
-      },
-      {
-        "title": "Forks",
-        "hours": null
-      },
-      {
-        "title": "Latest commit",
-        "hours": null
-      },
-      {
-        "title": "History",
-        "hours": null
-      },
-      {
-        "title": "Folders and files",
-        "hours": null
-      },
-      {
-        "title": "Repository files navigation",
-        "hours": null
-      },
-      {
-        "title": "The ArduPilot project is made up of",
-        "hours": null
-      },
-      {
-        "title": "User Support Discussion Forums",
-        "hours": null
-      },
-      {
-        "title": "Developer Information",
-        "hours": null
-      },
-      {
-        "title": "Top Contributors",
-        "hours": null
-      },
-      {
-        "title": "How To Get Involved",
-        "hours": null
-      },
-      {
-        "title": "License",
-        "hours": null
-      },
-      {
-        "title": "Maintainers",
-        "hours": null
-      },
-      {
-        "title": "Releases",
-        "hours": null
-      },
-      {
-        "title": "Used by",
-        "hours": null
-      },
-      {
-        "title": "Contributors",
-        "hours": null
-      },
-      {
-        "title": "Languages",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
-  "Boa": {
-    "source": "https://github.com/boa-dev/boa/wiki/GSoC-2026",
-    "fetchedAt": "2026-12-14T20:26:45.228Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Talks",
-        "hours": null
-      },
-      {
-        "title": "Clone this wiki locally",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
   "CCExtractor Development": {
     "source": "https://github.com/CCExtractor/ccextractor/wiki/Google-Summer-of-Code-2026",
-    "fetchedAt": "2026-12-14T20:26:45.314Z",
+    "fetchedAt": "2026-12-21T11:31:30.022Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -655,7 +543,7 @@
   },
   "Ceph": {
     "source": "https://github.com/ceph/ceph/wiki/Google-Summer-of-Code-2026",
-    "fetchedAt": "2026-12-14T20:26:45.362Z",
+    "fetchedAt": "2026-12-21T11:31:30.162Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -679,7 +567,7 @@
   },
   "API Dash": {
     "source": "https://github.com/foss42/apidash/discussions/1054",
-    "fetchedAt": "2026-12-14T20:26:45.589Z",
+    "fetchedAt": "2026-12-21T11:31:30.185Z",
     "sizes": [
       90,
       175,
@@ -854,7 +742,7 @@
   },
   "cBioPortal for Cancer Genomics": {
     "source": "https://github.com/cBioPortal/cbioportal/wiki/Google-Summer-of-Code",
-    "fetchedAt": "2026-12-14T20:26:45.667Z",
+    "fetchedAt": "2026-12-21T11:31:30.199Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -882,7 +770,7 @@
   },
   "CERN-HSF": {
     "source": "https://hepsoftwarefoundation.org/activities/gsoc.html",
-    "fetchedAt": "2026-12-14T20:26:45.786Z",
+    "fetchedAt": "2026-12-21T11:31:30.328Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -916,9 +804,145 @@
       }
     ]
   },
+  "CGAL Project": {
+    "source": "https://github.com/CGAL/cgal/wiki/Project-Ideas-for-GSOC-2026",
+    "fetchedAt": "2026-12-21T11:31:30.457Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "ArduPilot": {
+    "source": "https://github.com/ArduPilot/ardupilot/wiki/GSoC-2026",
+    "fetchedAt": "2026-12-21T11:31:30.541Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Topics",
+        "hours": null
+      },
+      {
+        "title": "Code of conduct",
+        "hours": null
+      },
+      {
+        "title": "Contributing",
+        "hours": null
+      },
+      {
+        "title": "Security policy",
+        "hours": null
+      },
+      {
+        "title": "Stars",
+        "hours": null
+      },
+      {
+        "title": "Watchers",
+        "hours": null
+      },
+      {
+        "title": "Forks",
+        "hours": null
+      },
+      {
+        "title": "Latest commit",
+        "hours": null
+      },
+      {
+        "title": "History",
+        "hours": null
+      },
+      {
+        "title": "Folders and files",
+        "hours": null
+      },
+      {
+        "title": "Repository files navigation",
+        "hours": null
+      },
+      {
+        "title": "The ArduPilot project is made up of",
+        "hours": null
+      },
+      {
+        "title": "User Support Discussion Forums",
+        "hours": null
+      },
+      {
+        "title": "Developer Information",
+        "hours": null
+      },
+      {
+        "title": "Top Contributors",
+        "hours": null
+      },
+      {
+        "title": "How To Get Involved",
+        "hours": null
+      },
+      {
+        "title": "License",
+        "hours": null
+      },
+      {
+        "title": "Maintainers",
+        "hours": null
+      },
+      {
+        "title": "Releases",
+        "hours": null
+      },
+      {
+        "title": "Used by",
+        "hours": null
+      },
+      {
+        "title": "Contributors",
+        "hours": null
+      },
+      {
+        "title": "Languages",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
   "CircuitVerse.org": {
     "source": "https://github.com/CircuitVerse/CircuitVerse/wiki/GSoC'26-Project-List",
-    "fetchedAt": "2026-12-14T20:26:45.972Z",
+    "fetchedAt": "2026-12-21T11:31:30.554Z",
     "sizes": [
       175,
       350
@@ -1001,7 +1025,7 @@
   },
   "checkstyle": {
     "source": "https://github.com/checkstyle/checkstyle/wiki/GSoC-2026-Project-Ideas",
-    "fetchedAt": "2026-12-14T20:26:46.069Z",
+    "fetchedAt": "2026-12-21T11:31:30.706Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -1027,141 +1051,9 @@
       }
     ]
   },
-  "CGAL Project": {
-    "source": "https://github.com/CGAL/cgal/wiki/Project-Ideas-for-GSOC-2026",
-    "fetchedAt": "2026-12-14T20:26:46.077Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
-  "CRIU": {
-    "source": "https://github.com/checkpoint-restore/criu/wiki/GSoC-2026",
-    "fetchedAt": "2026-12-14T20:26:46.377Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Topics",
-        "hours": null
-      },
-      {
-        "title": "Contributing",
-        "hours": null
-      },
-      {
-        "title": "Stars",
-        "hours": null
-      },
-      {
-        "title": "Watchers",
-        "hours": null
-      },
-      {
-        "title": "Forks",
-        "hours": null
-      },
-      {
-        "title": "Latest commit",
-        "hours": null
-      },
-      {
-        "title": "History",
-        "hours": null
-      },
-      {
-        "title": "Folders and files",
-        "hours": null
-      },
-      {
-        "title": "Repository files navigation",
-        "hours": null
-      },
-      {
-        "title": "CRIU -- A project to implement checkpoint/restore functionality for Linux",
-        "hours": null
-      },
-      {
-        "title": "Checkpoint and restore of simple loop process",
-        "hours": null
-      },
-      {
-        "title": "Advanced features",
-        "hours": null
-      },
-      {
-        "title": "Live migration",
-        "hours": null
-      },
-      {
-        "title": "Parasite code injection",
-        "hours": null
-      },
-      {
-        "title": "TCP sockets checkpoint-restore",
-        "hours": null
-      },
-      {
-        "title": "Licence",
-        "hours": null
-      },
-      {
-        "title": "Releases",
-        "hours": null
-      },
-      {
-        "title": "Packages",
-        "hours": null
-      },
-      {
-        "title": "Used by",
-        "hours": null
-      },
-      {
-        "title": "Contributors",
-        "hours": null
-      },
-      {
-        "title": "Languages",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
   "Blender Foundation": {
     "source": "https://developer.blender.org/docs/programs/gsoc/2026",
-    "fetchedAt": "2026-12-14T20:26:46.502Z",
+    "fetchedAt": "2026-12-21T11:31:30.847Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -1271,9 +1163,93 @@
       }
     ]
   },
+  "Debian": {
+    "source": "https://wiki.debian.org/SummerOfCode2026",
+    "fetchedAt": "2026-12-21T11:31:30.999Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "General information",
+        "hours": null
+      },
+      {
+        "title": "How to",
+        "hours": null
+      },
+      {
+        "title": "How to communicate with us",
+        "hours": null
+      },
+      {
+        "title": "GSoC Debian Administrators",
+        "hours": null
+      },
+      {
+        "title": "Important links",
+        "hours": null
+      },
+      {
+        "title": "See also",
+        "hours": null
+      }
+    ]
+  },
+  "DeepChem": {
+    "source": "https://github.com/deepchem/deepchem/wiki/GSoC-2026",
+    "fetchedAt": "2026-12-21T11:31:31.396Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "DBpedia": {
+    "source": "https://github.com/dbpedia/databus/wiki/GSoC-2026",
+    "fetchedAt": "2026-12-21T11:31:31.420Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Clone this wiki locally",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
   "D Language Foundation": {
     "source": "https://github.com/dlang/GSoC",
-    "fetchedAt": "2026-12-14T20:26:46.599Z",
+    "fetchedAt": "2026-12-21T11:31:31.472Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -1351,9 +1327,191 @@
       }
     ]
   },
-  "DBpedia": {
-    "source": "https://github.com/dbpedia/databus/wiki/GSoC-2026",
-    "fetchedAt": "2026-12-14T20:26:46.654Z",
+  "Django Software Foundation": {
+    "source": "https://code.djangoproject.com/wiki/SummerOfCode2026",
+    "fetchedAt": "2026-12-21T11:31:31.800Z",
+    "sizes": [
+      175,
+      350
+    ],
+    "difficulty": [
+      "hard",
+      "medium"
+    ],
+    "projects": [
+      {
+        "title": "Context Navigation",
+        "hours": null
+      },
+      {
+        "title": "Students",
+        "hours": null
+      },
+      {
+        "title": "Communication",
+        "hours": null
+      },
+      {
+        "title": "Ideas",
+        "hours": 175
+      },
+      {
+        "title": "Experimental feature flags and processes",
+        "hours": 350
+      },
+      {
+        "title": "Add types to parts of Django",
+        "hours": 350
+      },
+      {
+        "title": "Add ergonomic control over behaviour of missing variables in templates",
+        "hours": 350
+      },
+      {
+        "title": "Switch to Playwright tests for integration testing",
+        "hours": 175
+      },
+      {
+        "title": "[PLACEHOLDER] Project name",
+        "hours": 175
+      },
+      {
+        "title": "Download in other formats:",
+        "hours": null
+      },
+      {
+        "title": "Learn More",
+        "hours": null
+      },
+      {
+        "title": "Get Involved",
+        "hours": null
+      },
+      {
+        "title": "Get Help",
+        "hours": null
+      },
+      {
+        "title": "Follow Us",
+        "hours": null
+      },
+      {
+        "title": "Support Us",
+        "hours": null
+      }
+    ]
+  },
+  "CRIU": {
+    "source": "https://github.com/checkpoint-restore/criu/wiki/GSoC-2026",
+    "fetchedAt": "2026-12-21T11:31:31.989Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Topics",
+        "hours": null
+      },
+      {
+        "title": "Contributing",
+        "hours": null
+      },
+      {
+        "title": "Stars",
+        "hours": null
+      },
+      {
+        "title": "Watchers",
+        "hours": null
+      },
+      {
+        "title": "Forks",
+        "hours": null
+      },
+      {
+        "title": "Latest commit",
+        "hours": null
+      },
+      {
+        "title": "History",
+        "hours": null
+      },
+      {
+        "title": "Folders and files",
+        "hours": null
+      },
+      {
+        "title": "Repository files navigation",
+        "hours": null
+      },
+      {
+        "title": "CRIU -- A project to implement checkpoint/restore functionality for Linux",
+        "hours": null
+      },
+      {
+        "title": "Checkpoint and restore of simple loop process",
+        "hours": null
+      },
+      {
+        "title": "Advanced features",
+        "hours": null
+      },
+      {
+        "title": "Live migration",
+        "hours": null
+      },
+      {
+        "title": "Parasite code injection",
+        "hours": null
+      },
+      {
+        "title": "TCP sockets checkpoint-restore",
+        "hours": null
+      },
+      {
+        "title": "Licence",
+        "hours": null
+      },
+      {
+        "title": "Releases",
+        "hours": null
+      },
+      {
+        "title": "Packages",
+        "hours": null
+      },
+      {
+        "title": "Used by",
+        "hours": null
+      },
+      {
+        "title": "Contributors",
+        "hours": null
+      },
+      {
+        "title": "Languages",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "dora-rs": {
+    "source": "https://github.com/dora-rs/dora/wiki/GSoC-2026",
+    "fetchedAt": "2026-12-21T11:31:32.001Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -1379,9 +1537,241 @@
       }
     ]
   },
+  "Eclipse Foundation": {
+    "source": "https://wiki.eclipse.org/Google_Summer_of_Code",
+    "fetchedAt": "2026-12-21T11:31:32.125Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Breadcrumbs",
+        "hours": null
+      },
+      {
+        "title": "Contents",
+        "hours": null
+      },
+      {
+        "title": "Students",
+        "hours": null
+      },
+      {
+        "title": "Some Useful Stuff",
+        "hours": null
+      },
+      {
+        "title": "Current Year",
+        "hours": null
+      },
+      {
+        "title": "Past Years",
+        "hours": null
+      },
+      {
+        "title": "Eclipse Foundation",
+        "hours": null
+      },
+      {
+        "title": "Legal",
+        "hours": null
+      },
+      {
+        "title": "Useful Links",
+        "hours": null
+      },
+      {
+        "title": "Other",
+        "hours": null
+      }
+    ]
+  },
+  "Drupal Association": {
+    "source": "https://www.drupal.org/community/contributor-guide/reference-information/google-summer-of-code",
+    "fetchedAt": "2026-12-21T11:31:32.245Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "For GSoC students: where to start",
+        "hours": null
+      },
+      {
+        "title": "How to write a GSoC proposal",
+        "hours": null
+      },
+      {
+        "title": "GSoC proposal template",
+        "hours": null
+      },
+      {
+        "title": "General requirements for all GSoC projects",
+        "hours": null
+      },
+      {
+        "title": "History of Google Summer of Code",
+        "hours": null
+      },
+      {
+        "title": "Google Summer of Code Archive",
+        "hours": null
+      },
+      {
+        "title": "Tags",
+        "hours": null
+      },
+      {
+        "title": "Guide maintainers",
+        "hours": null
+      },
+      {
+        "title": "Documentation",
+        "hours": null
+      },
+      {
+        "title": "Drupal code base",
+        "hours": null
+      },
+      {
+        "title": "Governance of community",
+        "hours": null
+      }
+    ]
+  },
+  "Fortran-lang": {
+    "source": "https://github.com/fortran-lang/stdlib/wiki/GSOC-2026",
+    "fetchedAt": "2026-12-21T11:31:32.746Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Clone this wiki locally",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "FOSSology": {
+    "source": "https://github.com/fossology/fossology/wiki/GSoC-2026",
+    "fetchedAt": "2026-12-21T11:31:32.768Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Contribute to FOSSology",
+        "hours": null
+      },
+      {
+        "title": "Using FOSSology",
+        "hours": null
+      },
+      {
+        "title": "Get Started with Development",
+        "hours": null
+      },
+      {
+        "title": "Administration of FOSSology",
+        "hours": null
+      },
+      {
+        "title": "Developer Documentation",
+        "hours": null
+      },
+      {
+        "title": "Infrastructure",
+        "hours": null
+      },
+      {
+        "title": "Agents and Jobs",
+        "hours": null
+      },
+      {
+        "title": "User Interface",
+        "hours": null
+      },
+      {
+        "title": "Testing",
+        "hours": null
+      },
+      {
+        "title": "Releasing",
+        "hours": null
+      },
+      {
+        "title": "Notice",
+        "hours": null
+      },
+      {
+        "title": "Installation",
+        "hours": null
+      },
+      {
+        "title": "Deprecated",
+        "hours": null
+      },
+      {
+        "title": "Using",
+        "hours": null
+      },
+      {
+        "title": "Agents",
+        "hours": null
+      },
+      {
+        "title": "Administration",
+        "hours": null
+      },
+      {
+        "title": "Development",
+        "hours": null
+      },
+      {
+        "title": "GSoC Proposals",
+        "hours": null
+      },
+      {
+        "title": "Contacts",
+        "hours": null
+      },
+      {
+        "title": "Clone this wiki locally",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
   "Dart": {
     "source": "https://github.com/dart-lang/sdk/wiki/Google-Summer-of-Code-2026",
-    "fetchedAt": "2026-12-14T20:26:46.664Z",
+    "fetchedAt": "2026-12-21T11:31:33.130Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -1487,399 +1877,9 @@
       }
     ]
   },
-  "Debian": {
-    "source": "https://wiki.debian.org/SummerOfCode2026",
-    "fetchedAt": "2026-12-14T20:26:46.668Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "General information",
-        "hours": null
-      },
-      {
-        "title": "How to",
-        "hours": null
-      },
-      {
-        "title": "How to communicate with us",
-        "hours": null
-      },
-      {
-        "title": "GSoC Debian Administrators",
-        "hours": null
-      },
-      {
-        "title": "Important links",
-        "hours": null
-      },
-      {
-        "title": "See also",
-        "hours": null
-      }
-    ]
-  },
-  "Django Software Foundation": {
-    "source": "https://code.djangoproject.com/wiki/SummerOfCode2026",
-    "fetchedAt": "2026-12-14T20:26:46.883Z",
-    "sizes": [
-      175,
-      350
-    ],
-    "difficulty": [
-      "hard",
-      "medium"
-    ],
-    "projects": [
-      {
-        "title": "Context Navigation",
-        "hours": null
-      },
-      {
-        "title": "Students",
-        "hours": null
-      },
-      {
-        "title": "Communication",
-        "hours": null
-      },
-      {
-        "title": "Ideas",
-        "hours": 175
-      },
-      {
-        "title": "Experimental feature flags and processes",
-        "hours": 350
-      },
-      {
-        "title": "Add types to parts of Django",
-        "hours": 350
-      },
-      {
-        "title": "Add ergonomic control over behaviour of missing variables in templates",
-        "hours": 350
-      },
-      {
-        "title": "Switch to Playwright tests for integration testing",
-        "hours": 175
-      },
-      {
-        "title": "[PLACEHOLDER] Project name",
-        "hours": 175
-      },
-      {
-        "title": "Download in other formats:",
-        "hours": null
-      },
-      {
-        "title": "Learn More",
-        "hours": null
-      },
-      {
-        "title": "Get Involved",
-        "hours": null
-      },
-      {
-        "title": "Get Help",
-        "hours": null
-      },
-      {
-        "title": "Follow Us",
-        "hours": null
-      },
-      {
-        "title": "Support Us",
-        "hours": null
-      }
-    ]
-  },
-  "DeepChem": {
-    "source": "https://github.com/deepchem/deepchem/wiki/GSoC-2026",
-    "fetchedAt": "2026-12-14T20:26:46.904Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
-  "dora-rs": {
-    "source": "https://github.com/dora-rs/dora/wiki/GSoC-2026",
-    "fetchedAt": "2026-12-14T20:26:47.105Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Clone this wiki locally",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
-  "Eclipse Foundation": {
-    "source": "https://wiki.eclipse.org/Google_Summer_of_Code",
-    "fetchedAt": "2026-12-14T20:26:47.150Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Breadcrumbs",
-        "hours": null
-      },
-      {
-        "title": "Contents",
-        "hours": null
-      },
-      {
-        "title": "Students",
-        "hours": null
-      },
-      {
-        "title": "Some Useful Stuff",
-        "hours": null
-      },
-      {
-        "title": "Current Year",
-        "hours": null
-      },
-      {
-        "title": "Past Years",
-        "hours": null
-      },
-      {
-        "title": "Eclipse Foundation",
-        "hours": null
-      },
-      {
-        "title": "Legal",
-        "hours": null
-      },
-      {
-        "title": "Useful Links",
-        "hours": null
-      },
-      {
-        "title": "Other",
-        "hours": null
-      }
-    ]
-  },
-  "Drupal Association": {
-    "source": "https://www.drupal.org/community/contributor-guide/reference-information/google-summer-of-code",
-    "fetchedAt": "2026-12-14T20:26:47.618Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "For GSoC students: where to start",
-        "hours": null
-      },
-      {
-        "title": "How to write a GSoC proposal",
-        "hours": null
-      },
-      {
-        "title": "GSoC proposal template",
-        "hours": null
-      },
-      {
-        "title": "General requirements for all GSoC projects",
-        "hours": null
-      },
-      {
-        "title": "History of Google Summer of Code",
-        "hours": null
-      },
-      {
-        "title": "Google Summer of Code Archive",
-        "hours": null
-      },
-      {
-        "title": "Tags",
-        "hours": null
-      },
-      {
-        "title": "Guide maintainers",
-        "hours": null
-      },
-      {
-        "title": "Documentation",
-        "hours": null
-      },
-      {
-        "title": "Drupal code base",
-        "hours": null
-      },
-      {
-        "title": "Governance of community",
-        "hours": null
-      }
-    ]
-  },
-  "FOSSology": {
-    "source": "https://github.com/fossology/fossology/wiki/GSoC-2026",
-    "fetchedAt": "2026-12-14T20:26:47.630Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Contribute to FOSSology",
-        "hours": null
-      },
-      {
-        "title": "Using FOSSology",
-        "hours": null
-      },
-      {
-        "title": "Get Started with Development",
-        "hours": null
-      },
-      {
-        "title": "Administration of FOSSology",
-        "hours": null
-      },
-      {
-        "title": "Developer Documentation",
-        "hours": null
-      },
-      {
-        "title": "Infrastructure",
-        "hours": null
-      },
-      {
-        "title": "Agents and Jobs",
-        "hours": null
-      },
-      {
-        "title": "User Interface",
-        "hours": null
-      },
-      {
-        "title": "Testing",
-        "hours": null
-      },
-      {
-        "title": "Releasing",
-        "hours": null
-      },
-      {
-        "title": "Notice",
-        "hours": null
-      },
-      {
-        "title": "Installation",
-        "hours": null
-      },
-      {
-        "title": "Deprecated",
-        "hours": null
-      },
-      {
-        "title": "Using",
-        "hours": null
-      },
-      {
-        "title": "Agents",
-        "hours": null
-      },
-      {
-        "title": "Administration",
-        "hours": null
-      },
-      {
-        "title": "Development",
-        "hours": null
-      },
-      {
-        "title": "GSoC Proposals",
-        "hours": null
-      },
-      {
-        "title": "Contacts",
-        "hours": null
-      },
-      {
-        "title": "Clone this wiki locally",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
-  "Fortran-lang": {
-    "source": "https://github.com/fortran-lang/stdlib/wiki/GSOC-2026",
-    "fetchedAt": "2026-12-14T20:26:47.682Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Clone this wiki locally",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
   "FFmpeg": {
     "source": "https://trac.ffmpeg.org/wiki/SponsoringPrograms/GSoC/2026",
-    "fetchedAt": "2026-12-14T20:26:47.704Z",
+    "fetchedAt": "2026-12-21T11:31:33.135Z",
     "sizes": [
       175,
       350
@@ -1947,9 +1947,463 @@
       }
     ]
   },
+  "Free and Open Source Silicon Foundation": {
+    "source": "https://github.com/fossi-foundation/fossi-foundation-web/wiki/GSoC2026",
+    "fetchedAt": "2026-12-21T11:31:34.319Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Stars",
+        "hours": null
+      },
+      {
+        "title": "Watchers",
+        "hours": null
+      },
+      {
+        "title": "Forks",
+        "hours": null
+      },
+      {
+        "title": "Latest commit",
+        "hours": null
+      },
+      {
+        "title": "History",
+        "hours": null
+      },
+      {
+        "title": "Folders and files",
+        "hours": null
+      },
+      {
+        "title": "Repository files navigation",
+        "hours": null
+      },
+      {
+        "title": "Contributing content",
+        "hours": null
+      },
+      {
+        "title": "Contributing more than content",
+        "hours": null
+      },
+      {
+        "title": "Option 1: Local installation",
+        "hours": null
+      },
+      {
+        "title": "Option 2: VS Code Dev Container",
+        "hours": null
+      },
+      {
+        "title": "Design",
+        "hours": null
+      },
+      {
+        "title": "Maintainance",
+        "hours": null
+      },
+      {
+        "title": "Further topics",
+        "hours": null
+      },
+      {
+        "title": "Icons",
+        "hours": null
+      },
+      {
+        "title": "Conference talk schedules",
+        "hours": null
+      },
+      {
+        "title": "License",
+        "hours": null
+      },
+      {
+        "title": "Used by",
+        "hours": null
+      },
+      {
+        "title": "Contributors",
+        "hours": null
+      },
+      {
+        "title": "Languages",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "FreeCAD": {
+    "source": "https://github.com/FreeCAD/FreeCAD/wiki/Google-Summer-of-Code-2026",
+    "fetchedAt": "2026-12-21T11:31:34.458Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Topics",
+        "hours": null
+      },
+      {
+        "title": "Code of conduct",
+        "hours": null
+      },
+      {
+        "title": "Contributing",
+        "hours": null
+      },
+      {
+        "title": "Security policy",
+        "hours": null
+      },
+      {
+        "title": "Stars",
+        "hours": null
+      },
+      {
+        "title": "Watchers",
+        "hours": null
+      },
+      {
+        "title": "Forks",
+        "hours": null
+      },
+      {
+        "title": "Latest commit",
+        "hours": null
+      },
+      {
+        "title": "History",
+        "hours": null
+      },
+      {
+        "title": "Folders and files",
+        "hours": null
+      },
+      {
+        "title": "Repository files navigation",
+        "hours": null
+      },
+      {
+        "title": "Installing",
+        "hours": null
+      },
+      {
+        "title": "Compiling",
+        "hours": null
+      },
+      {
+        "title": "Reporting Issues",
+        "hours": null
+      },
+      {
+        "title": "Contributing Code",
+        "hours": null
+      },
+      {
+        "title": "Usage Getting Help",
+        "hours": null
+      },
+      {
+        "title": "Releases",
+        "hours": null
+      },
+      {
+        "title": "Sponsor this project",
+        "hours": null
+      },
+      {
+        "title": "Packages",
+        "hours": null
+      },
+      {
+        "title": "Used by",
+        "hours": null
+      },
+      {
+        "title": "Contributors",
+        "hours": null
+      },
+      {
+        "title": "Languages",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "Git": {
+    "source": "https://git.github.io/SoC-2026-Ideas/",
+    "fetchedAt": "2026-12-21T11:31:34.507Z",
+    "sizes": [
+      175,
+      350
+    ],
+    "difficulty": [
+      "medium",
+      "hard"
+    ],
+    "projects": [
+      {
+        "title": "Git Development",
+        "hours": null
+      },
+      {
+        "title": "Git Rev News",
+        "hours": null
+      },
+      {
+        "title": "Mentoring",
+        "hours": null
+      },
+      {
+        "title": "Mentoring-SoC",
+        "hours": null
+      },
+      {
+        "title": "Mentoring-Outreachy",
+        "hours": null
+      },
+      {
+        "title": "Summer of code main project ideas",
+        "hours": null
+      },
+      {
+        "title": "Note about limit of project selection",
+        "hours": null
+      },
+      {
+        "title": "Refactoring in order to reduce Git’s global state",
+        "hours": 175
+      },
+      {
+        "title": "Improve the new git repo command",
+        "hours": 175
+      },
+      {
+        "title": "Improve disk space recovery for partial clones",
+        "hours": 175
+      },
+      {
+        "title": "Implement promisor remote fetch ordering",
+        "hours": 175
+      },
+      {
+        "title": "Enhance promisor-remote protocol for better-connected remotes",
+        "hours": 175
+      },
+      {
+        "title": "Complete and extend the remote-object-info command for git cat-file",
+        "hours": 175
+      }
+    ]
+  },
+  "Gemini CLI": {
+    "source": "https://github.com/google-gemini/gemini-cli/discussions",
+    "fetchedAt": "2026-12-21T11:31:34.866Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Pinned Discussions",
+        "hours": null
+      },
+      {
+        "title": "Public Roadmap for Gemini CLI v1",
+        "hours": null
+      },
+      {
+        "title": "Service update: mitigating abuse and prioritizing traffic",
+        "hours": null
+      },
+      {
+        "title": "Categories, most helpful, and community links",
+        "hours": null
+      },
+      {
+        "title": "Categories",
+        "hours": null
+      },
+      {
+        "title": "Community links",
+        "hours": null
+      },
+      {
+        "title": "Testing a portable Gemini CLI skill with a three-question Git quiz",
+        "hours": null
+      },
+      {
+        "title": "Gemini 3.6 Flash Support",
+        "hours": null
+      },
+      {
+        "title": "Addressing Antigravity Bans Reinstating Access",
+        "hours": null
+      },
+      {
+        "title": "2026 Gemini CLI year in numbers and charts",
+        "hours": null
+      },
+      {
+        "title": "cacheburn: zero-dependency local CLI live TTL meter for Gemini CLI prompt-cache hits/misses",
+        "hours": null
+      },
+      {
+        "title": "Testing a portable product-scoping skill with Gemini CLI skill discovery",
+        "hours": null
+      },
+      {
+        "title": "Gemini CLI found my workspace skill after one change, with no reinstall",
+        "hours": null
+      },
+      {
+        "title": "(removed by the author)",
+        "hours": null
+      },
+      {
+        "title": "Show: RunLater, hosted cron for HTTP requests with an MCP server",
+        "hours": null
+      },
+      {
+        "title": "Show HN: 35 small task-specific models behind one API and MCP server",
+        "hours": null
+      },
+      {
+        "title": "Optional badge: Gemini CLI on an open-source coding agent leaderboard",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "Gambit: The package for computation in game theory": {
+    "source": "https://github.com/gambitproject/gambit/wiki/Google-Summer-of-Code-2026",
+    "fetchedAt": "2026-12-21T11:31:35.089Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Topics",
+        "hours": null
+      },
+      {
+        "title": "Stars",
+        "hours": null
+      },
+      {
+        "title": "Watchers",
+        "hours": null
+      },
+      {
+        "title": "Forks",
+        "hours": null
+      },
+      {
+        "title": "Latest commit",
+        "hours": null
+      },
+      {
+        "title": "History",
+        "hours": null
+      },
+      {
+        "title": "Folders and files",
+        "hours": null
+      },
+      {
+        "title": "Repository files navigation",
+        "hours": null
+      },
+      {
+        "title": "How to get Gambit",
+        "hours": null
+      },
+      {
+        "title": "Contributors",
+        "hours": null
+      },
+      {
+        "title": "Releases",
+        "hours": null
+      },
+      {
+        "title": "Packages",
+        "hours": null
+      },
+      {
+        "title": "Used by",
+        "hours": null
+      },
+      {
+        "title": "Languages",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
   "FLARE": {
     "source": "https://github.com/mandiant/flare-vm/wiki/GSoC-2026",
-    "fetchedAt": "2026-12-14T20:26:47.710Z",
+    "fetchedAt": "2026-12-21T11:31:35.100Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -2083,459 +2537,9 @@
       }
     ]
   },
-  "Git": {
-    "source": "https://git.github.io/SoC-2026-Ideas/",
-    "fetchedAt": "2026-12-14T20:26:47.999Z",
-    "sizes": [
-      175,
-      350
-    ],
-    "difficulty": [
-      "medium",
-      "hard"
-    ],
-    "projects": [
-      {
-        "title": "Git Development",
-        "hours": null
-      },
-      {
-        "title": "Git Rev News",
-        "hours": null
-      },
-      {
-        "title": "Mentoring",
-        "hours": null
-      },
-      {
-        "title": "Mentoring-SoC",
-        "hours": null
-      },
-      {
-        "title": "Mentoring-Outreachy",
-        "hours": null
-      },
-      {
-        "title": "Summer of code main project ideas",
-        "hours": null
-      },
-      {
-        "title": "Note about limit of project selection",
-        "hours": null
-      },
-      {
-        "title": "Refactoring in order to reduce Git’s global state",
-        "hours": 175
-      },
-      {
-        "title": "Improve the new git repo command",
-        "hours": 175
-      },
-      {
-        "title": "Improve disk space recovery for partial clones",
-        "hours": 175
-      },
-      {
-        "title": "Implement promisor remote fetch ordering",
-        "hours": 175
-      },
-      {
-        "title": "Enhance promisor-remote protocol for better-connected remotes",
-        "hours": 175
-      },
-      {
-        "title": "Complete and extend the remote-object-info command for git cat-file",
-        "hours": 175
-      }
-    ]
-  },
-  "Gemini CLI": {
-    "source": "https://github.com/google-gemini/gemini-cli/discussions",
-    "fetchedAt": "2026-12-14T20:26:48.106Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Pinned Discussions",
-        "hours": null
-      },
-      {
-        "title": "Public Roadmap for Gemini CLI v1",
-        "hours": null
-      },
-      {
-        "title": "Service update: mitigating abuse and prioritizing traffic",
-        "hours": null
-      },
-      {
-        "title": "Categories, most helpful, and community links",
-        "hours": null
-      },
-      {
-        "title": "Categories",
-        "hours": null
-      },
-      {
-        "title": "Community links",
-        "hours": null
-      },
-      {
-        "title": "Addressing Antigravity Bans Reinstating Access",
-        "hours": null
-      },
-      {
-        "title": "Testing a portable product-scoping skill with Gemini CLI skill discovery",
-        "hours": null
-      },
-      {
-        "title": "Gemini CLI found my workspace skill after one change, with no reinstall",
-        "hours": null
-      },
-      {
-        "title": "(removed by the author)",
-        "hours": null
-      },
-      {
-        "title": "Show: RunLater, hosted cron for HTTP requests with an MCP server",
-        "hours": null
-      },
-      {
-        "title": "Show HN: 35 small task-specific models behind one API and MCP server",
-        "hours": null
-      },
-      {
-        "title": "Optional badge: Gemini CLI on an open-source coding agent leaderboard",
-        "hours": null
-      },
-      {
-        "title": "Replay an MCP tool error and test the agent's next call",
-        "hours": null
-      },
-      {
-        "title": "Verre brings Gemini CLI sessions to a lightweight desktop and browser UI",
-        "hours": null
-      },
-      {
-        "title": "Tracking Gemini CLI token usage and Code Assist quotas with Agent Cat",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
-  "Free and Open Source Silicon Foundation": {
-    "source": "https://github.com/fossi-foundation/fossi-foundation-web/wiki/GSoC2026",
-    "fetchedAt": "2026-12-14T20:26:48.172Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Stars",
-        "hours": null
-      },
-      {
-        "title": "Watchers",
-        "hours": null
-      },
-      {
-        "title": "Forks",
-        "hours": null
-      },
-      {
-        "title": "Latest commit",
-        "hours": null
-      },
-      {
-        "title": "History",
-        "hours": null
-      },
-      {
-        "title": "Folders and files",
-        "hours": null
-      },
-      {
-        "title": "Repository files navigation",
-        "hours": null
-      },
-      {
-        "title": "Contributing content",
-        "hours": null
-      },
-      {
-        "title": "Contributing more than content",
-        "hours": null
-      },
-      {
-        "title": "Option 1: Local installation",
-        "hours": null
-      },
-      {
-        "title": "Option 2: VS Code Dev Container",
-        "hours": null
-      },
-      {
-        "title": "Design",
-        "hours": null
-      },
-      {
-        "title": "Maintainance",
-        "hours": null
-      },
-      {
-        "title": "Further topics",
-        "hours": null
-      },
-      {
-        "title": "Icons",
-        "hours": null
-      },
-      {
-        "title": "Conference talk schedules",
-        "hours": null
-      },
-      {
-        "title": "License",
-        "hours": null
-      },
-      {
-        "title": "Used by",
-        "hours": null
-      },
-      {
-        "title": "Contributors",
-        "hours": null
-      },
-      {
-        "title": "Languages",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
-  "Gambit: The package for computation in game theory": {
-    "source": "https://github.com/gambitproject/gambit/wiki/Google-Summer-of-Code-2026",
-    "fetchedAt": "2026-12-14T20:26:48.198Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Topics",
-        "hours": null
-      },
-      {
-        "title": "Stars",
-        "hours": null
-      },
-      {
-        "title": "Watchers",
-        "hours": null
-      },
-      {
-        "title": "Forks",
-        "hours": null
-      },
-      {
-        "title": "Latest commit",
-        "hours": null
-      },
-      {
-        "title": "History",
-        "hours": null
-      },
-      {
-        "title": "Folders and files",
-        "hours": null
-      },
-      {
-        "title": "Repository files navigation",
-        "hours": null
-      },
-      {
-        "title": "How to get Gambit",
-        "hours": null
-      },
-      {
-        "title": "Contributors",
-        "hours": null
-      },
-      {
-        "title": "Releases",
-        "hours": null
-      },
-      {
-        "title": "Packages",
-        "hours": null
-      },
-      {
-        "title": "Used by",
-        "hours": null
-      },
-      {
-        "title": "Languages",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
-  "FreeCAD": {
-    "source": "https://github.com/FreeCAD/FreeCAD/wiki/Google-Summer-of-Code-2026",
-    "fetchedAt": "2026-12-14T20:26:48.247Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Topics",
-        "hours": null
-      },
-      {
-        "title": "Code of conduct",
-        "hours": null
-      },
-      {
-        "title": "Contributing",
-        "hours": null
-      },
-      {
-        "title": "Security policy",
-        "hours": null
-      },
-      {
-        "title": "Stars",
-        "hours": null
-      },
-      {
-        "title": "Watchers",
-        "hours": null
-      },
-      {
-        "title": "Forks",
-        "hours": null
-      },
-      {
-        "title": "Latest commit",
-        "hours": null
-      },
-      {
-        "title": "History",
-        "hours": null
-      },
-      {
-        "title": "Folders and files",
-        "hours": null
-      },
-      {
-        "title": "Repository files navigation",
-        "hours": null
-      },
-      {
-        "title": "Installing",
-        "hours": null
-      },
-      {
-        "title": "Compiling",
-        "hours": null
-      },
-      {
-        "title": "Reporting Issues",
-        "hours": null
-      },
-      {
-        "title": "Contributing Code",
-        "hours": null
-      },
-      {
-        "title": "Usage Getting Help",
-        "hours": null
-      },
-      {
-        "title": "Releases",
-        "hours": null
-      },
-      {
-        "title": "Sponsor this project",
-        "hours": null
-      },
-      {
-        "title": "Packages",
-        "hours": null
-      },
-      {
-        "title": "Used by",
-        "hours": null
-      },
-      {
-        "title": "Contributors",
-        "hours": null
-      },
-      {
-        "title": "Languages",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
   "GNU Mailman": {
     "source": "https://wiki.list.org/DEV/Google%20Summer%20of%20Code%202026",
-    "fetchedAt": "2026-12-07T14:41:25.922Z",
+    "fetchedAt": "2026-12-21T11:31:35.627Z",
     "sizes": [
       175,
       350
@@ -2619,6 +2623,48 @@
       }
     ]
   },
+  "GNU Octave": {
+    "source": "https://wiki.octave.org/Summer_of_Code_-_Getting_Started",
+    "fetchedAt": "2026-12-21T11:31:35.732Z",
+    "sizes": [
+      350
+    ],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Contents",
+        "hours": null
+      },
+      {
+        "title": "Implement missing ODE capabilities to support Chebfun",
+        "hours": 350
+      },
+      {
+        "title": "Navigation menu",
+        "hours": null
+      },
+      {
+        "title": "Personal tools",
+        "hours": null
+      },
+      {
+        "title": "Namespaces",
+        "hours": null
+      },
+      {
+        "title": "Views",
+        "hours": null
+      },
+      {
+        "title": "Navigation",
+        "hours": null
+      },
+      {
+        "title": "Tools",
+        "hours": null
+      }
+    ]
+  },
   "GNU Project": {
     "source": "https://www.gnu.org/software/soc-projects/ideas-2026.html",
     "fetchedAt": "2026-12-14T20:26:49.049Z",
@@ -2694,139 +2740,9 @@
       }
     ]
   },
-  "GNU Octave": {
-    "source": "https://wiki.octave.org/Summer_of_Code_-_Getting_Started",
-    "fetchedAt": "2026-12-14T20:26:49.069Z",
-    "sizes": [
-      350
-    ],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Contents",
-        "hours": null
-      },
-      {
-        "title": "Implement missing ODE capabilities to support Chebfun",
-        "hours": 350
-      },
-      {
-        "title": "Navigation menu",
-        "hours": null
-      },
-      {
-        "title": "Personal tools",
-        "hours": null
-      },
-      {
-        "title": "Namespaces",
-        "hours": null
-      },
-      {
-        "title": "Views",
-        "hours": null
-      },
-      {
-        "title": "Navigation",
-        "hours": null
-      },
-      {
-        "title": "Tools",
-        "hours": null
-      }
-    ]
-  },
-  "GeomScale": {
-    "source": "https://github.com/GeomScale/geomscale.github.io/wiki/Google-Summer-of-Code",
-    "fetchedAt": "2026-12-14T20:26:49.084Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Topics",
-        "hours": null
-      },
-      {
-        "title": "Stars",
-        "hours": null
-      },
-      {
-        "title": "Watchers",
-        "hours": null
-      },
-      {
-        "title": "Forks",
-        "hours": null
-      },
-      {
-        "title": "Latest commit",
-        "hours": null
-      },
-      {
-        "title": "History",
-        "hours": null
-      },
-      {
-        "title": "Folders and files",
-        "hours": null
-      },
-      {
-        "title": "Repository files navigation",
-        "hours": null
-      },
-      {
-        "title": "Build locally",
-        "hours": null
-      },
-      {
-        "title": "Deployment",
-        "hours": null
-      },
-      {
-        "title": "Writing",
-        "hours": null
-      },
-      {
-        "title": "Releases",
-        "hours": null
-      },
-      {
-        "title": "Packages",
-        "hours": null
-      },
-      {
-        "title": "Used by",
-        "hours": null
-      },
-      {
-        "title": "Contributors",
-        "hours": null
-      },
-      {
-        "title": "Languages",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
   "GNU Compiler Collection (GCC)": {
     "source": "https://gcc.gnu.org/wiki/SummerOfCode",
-    "fetchedAt": "2026-12-14T20:26:49.142Z",
+    "fetchedAt": "2026-12-21T11:31:35.982Z",
     "sizes": [
       175,
       350
@@ -2966,9 +2882,21 @@
       }
     ]
   },
+  "Haiku": {
+    "source": "https://www.haiku-os.org/community/gsoc/2026/",
+    "fetchedAt": "2026-12-21T11:31:35.998Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Current status of the program",
+        "hours": null
+      }
+    ]
+  },
   "GRAME": {
     "source": "https://github.com/grame-cncm/faust/wiki/GSoC-2026",
-    "fetchedAt": "2026-12-14T20:26:49.627Z",
+    "fetchedAt": "2026-12-21T11:31:36.278Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -2998,21 +2926,177 @@
       }
     ]
   },
-  "Haiku": {
-    "source": "https://www.haiku-os.org/community/gsoc/2026/",
-    "fetchedAt": "2026-12-14T20:26:49.651Z",
+  "International Catrobat Association": {
+    "source": "https://github.com/Catrobat/Catroid/wiki/Google-Summer-of-Code-2026",
+    "fetchedAt": "2026-12-21T11:31:36.562Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
       {
-        "title": "Current status of the program",
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "Internet Archive": {
+    "source": "https://github.com/internetarchive/openlibrary/wiki/Google-Summer-of-Code-2026",
+    "fetchedAt": "2026-12-21T11:31:36.834Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Clone this wiki locally",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "GeomScale": {
+    "source": "https://github.com/GeomScale/geomscale.github.io/wiki/Google-Summer-of-Code",
+    "fetchedAt": "2026-12-21T11:31:36.975Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Topics",
+        "hours": null
+      },
+      {
+        "title": "Stars",
+        "hours": null
+      },
+      {
+        "title": "Watchers",
+        "hours": null
+      },
+      {
+        "title": "Forks",
+        "hours": null
+      },
+      {
+        "title": "Latest commit",
+        "hours": null
+      },
+      {
+        "title": "History",
+        "hours": null
+      },
+      {
+        "title": "Folders and files",
+        "hours": null
+      },
+      {
+        "title": "Repository files navigation",
+        "hours": null
+      },
+      {
+        "title": "Build locally",
+        "hours": null
+      },
+      {
+        "title": "Deployment",
+        "hours": null
+      },
+      {
+        "title": "Writing",
+        "hours": null
+      },
+      {
+        "title": "Releases",
+        "hours": null
+      },
+      {
+        "title": "Packages",
+        "hours": null
+      },
+      {
+        "title": "Used by",
+        "hours": null
+      },
+      {
+        "title": "Contributors",
+        "hours": null
+      },
+      {
+        "title": "Languages",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "Invesalius": {
+    "source": "https://github.com/invesalius/invesalius3/wiki/GSoC-2026",
+    "fetchedAt": "2026-12-21T11:31:37.123Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Clone this wiki locally",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
         "hours": null
       }
     ]
   },
   "Graphite": {
     "source": "https://github.com/GraphiteEditor/Graphite/wiki/Google-Summer-of-Code-2026",
-    "fetchedAt": "2026-12-14T20:26:49.674Z",
+    "fetchedAt": "2026-12-21T11:31:37.131Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -3104,7 +3188,7 @@
   },
   "gprMax": {
     "source": "https://github.com/gprMax/gprMax/wiki/Google-Summer-of-Code",
-    "fetchedAt": "2026-12-14T20:26:49.710Z",
+    "fetchedAt": "2026-12-21T11:31:37.300Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -3242,9 +3326,9 @@
       }
     ]
   },
-  "International Catrobat Association": {
-    "source": "https://github.com/Catrobat/Catroid/wiki/Google-Summer-of-Code-2026",
-    "fetchedAt": "2026-12-14T20:26:49.771Z",
+  "JabRef e.V.": {
+    "source": "https://github.com/JabRef/jabref/wiki/Google-Summer-of-Code",
+    "fetchedAt": "2026-12-21T11:31:37.373Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -3254,6 +3338,14 @@
       },
       {
         "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "General Information Available in this Wiki",
+        "hours": null
+      },
+      {
+        "title": "Clone this wiki locally",
         "hours": null
       },
       {
@@ -3268,7 +3360,7 @@
   },
   "Jenkins": {
     "source": "https://www.jenkins.io/projects/gsoc/2026/project-ideas/",
-    "fetchedAt": "2026-12-14T20:26:50.107Z",
+    "fetchedAt": "2026-12-21T11:31:37.634Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -3286,9 +3378,9 @@
       }
     ]
   },
-  "Internet Archive": {
-    "source": "https://github.com/internetarchive/openlibrary/wiki/Google-Summer-of-Code-2026",
-    "fetchedAt": "2026-12-14T20:26:50.206Z",
+  "JSON Schema": {
+    "source": "https://github.com/json-schema-org/community/wiki/GSoC-2026",
+    "fetchedAt": "2026-12-21T11:31:37.878Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -3298,6 +3390,18 @@
       },
       {
         "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "@gregsdennis",
+        "hours": null
+      },
+      {
+        "title": "@relequestual",
+        "hours": null
+      },
+      {
+        "title": "@jdesrosiers",
         "hours": null
       },
       {
@@ -3316,7 +3420,7 @@
   },
   "IOOS": {
     "source": "https://github.com/ioos/gsoc",
-    "fetchedAt": "2026-12-14T20:26:50.221Z",
+    "fetchedAt": "2026-12-21T11:31:37.959Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -3398,69 +3502,9 @@
       }
     ]
   },
-  "Invesalius": {
-    "source": "https://github.com/invesalius/invesalius3/wiki/GSoC-2026",
-    "fetchedAt": "2026-12-14T20:26:50.265Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Clone this wiki locally",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
-  "JabRef e.V.": {
-    "source": "https://github.com/JabRef/jabref/wiki/Google-Summer-of-Code",
-    "fetchedAt": "2026-12-14T20:26:50.315Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "General Information Available in this Wiki",
-        "hours": null
-      },
-      {
-        "title": "Clone this wiki locally",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
   "Jitsi": {
     "source": "https://github.com/jitsi/jitsi-meet/wiki/GSoC-2026",
-    "fetchedAt": "2026-12-14T20:26:50.730Z",
+    "fetchedAt": "2026-12-21T11:31:38.273Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -3558,9 +3602,9 @@
       }
     ]
   },
-  "JSON Schema": {
-    "source": "https://github.com/json-schema-org/community/wiki/GSoC-2026",
-    "fetchedAt": "2026-12-14T20:26:50.807Z",
+  "Kiwix": {
+    "source": "https://github.com/kiwix/kiwix-android/wiki/Google-Summer-of-Code-2026",
+    "fetchedAt": "2026-12-21T11:31:38.431Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -3570,18 +3614,6 @@
       },
       {
         "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "@gregsdennis",
-        "hours": null
-      },
-      {
-        "title": "@relequestual",
-        "hours": null
-      },
-      {
-        "title": "@jdesrosiers",
         "hours": null
       },
       {
@@ -3600,7 +3632,7 @@
   },
   "Joplin": {
     "source": "https://github.com/laurent22/joplin/wiki/GSoC-2026",
-    "fetchedAt": "2026-12-14T20:26:50.852Z",
+    "fetchedAt": "2026-12-21T11:31:38.699Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -3686,9 +3718,113 @@
       }
     ]
   },
+  "Kornia": {
+    "source": "https://github.com/kornia/kornia/wiki/GSoC-2026",
+    "fetchedAt": "2026-12-21T11:31:38.783Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Meeting notes",
+        "hours": null
+      },
+      {
+        "title": "Kornia Ecosystem",
+        "hours": null
+      },
+      {
+        "title": "Supporting organizations:",
+        "hours": null
+      },
+      {
+        "title": "Contributors from:",
+        "hours": null
+      },
+      {
+        "title": "Frameworks using Kornia:",
+        "hours": null
+      },
+      {
+        "title": "Kornia in education:",
+        "hours": null
+      },
+      {
+        "title": "Clone this wiki locally",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "KubeVirt": {
+    "source": "https://github.com/kubevirt/kubevirt/wiki/Google-Summer-of-Code-2026",
+    "fetchedAt": "2026-12-21T11:31:39.196Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Clone this wiki locally",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "Learning Unlimited": {
+    "source": "https://github.com/learning-unlimited/ESP-Website/wiki/GSoC-2026",
+    "fetchedAt": "2026-12-21T11:31:39.654Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
   "JdeRobot": {
     "source": "https://github.com/JdeRobot/jderobot.github.io/wiki/GSoC-2026",
-    "fetchedAt": "2026-12-14T20:26:50.867Z",
+    "fetchedAt": "2026-12-21T11:31:39.660Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -3786,141 +3922,9 @@
       }
     ]
   },
-  "Kiwix": {
-    "source": "https://github.com/kiwix/kiwix-android/wiki/Google-Summer-of-Code-2026",
-    "fetchedAt": "2026-12-14T20:26:50.923Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Clone this wiki locally",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
-  "Kornia": {
-    "source": "https://github.com/kornia/kornia/wiki/GSoC-2026",
-    "fetchedAt": "2026-12-14T20:26:51.445Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Meeting notes",
-        "hours": null
-      },
-      {
-        "title": "Kornia Ecosystem",
-        "hours": null
-      },
-      {
-        "title": "Supporting organizations:",
-        "hours": null
-      },
-      {
-        "title": "Contributors from:",
-        "hours": null
-      },
-      {
-        "title": "Frameworks using Kornia:",
-        "hours": null
-      },
-      {
-        "title": "Kornia in education:",
-        "hours": null
-      },
-      {
-        "title": "Clone this wiki locally",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
-  "KubeVirt": {
-    "source": "https://github.com/kubevirt/kubevirt/wiki/Google-Summer-of-Code-2026",
-    "fetchedAt": "2026-12-14T20:26:51.447Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Clone this wiki locally",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
-  "Learning Unlimited": {
-    "source": "https://github.com/learning-unlimited/ESP-Website/wiki/GSoC-2026",
-    "fetchedAt": "2026-12-14T20:26:51.499Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
   "Learning Equality": {
     "source": "https://github.com/learningequality/kolibri/wiki/Google-Summer-of-Code-2026",
-    "fetchedAt": "2026-12-14T20:26:51.618Z",
+    "fetchedAt": "2026-12-21T11:31:39.712Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -3942,13 +3946,173 @@
       },
       {
         "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "Liquid Galaxy project": {
+    "source": "https://github.com/LiquidGalaxyLAB/liquid-galaxy/wiki/Google-Summer-of-Code-2026",
+    "fetchedAt": "2026-12-21T11:31:40.408Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Clone this wiki locally",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "MDAnalysis": {
+    "source": "https://github.com/MDAnalysis/mdanalysis/wiki/Google-Summer-of-Code",
+    "fetchedAt": "2026-12-21T11:31:40.769Z",
+    "sizes": [
+      90,
+      175,
+      350
+    ],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Prerequisites",
+        "hours": null
+      },
+      {
+        "title": "Available mentors",
+        "hours": null
+      },
+      {
+        "title": "Application Requirements and Timeline",
+        "hours": null
+      },
+      {
+        "title": "Interactions and Engagement with MDAnalysis",
+        "hours": null
+      },
+      {
+        "title": "Submitting a pre-proposal",
+        "hours": 90
+      },
+      {
+        "title": "Video Interview",
+        "hours": null
+      },
+      {
+        "title": "Full application",
+        "hours": null
+      },
+      {
+        "title": "Project selection",
+        "hours": null
+      },
+      {
+        "title": "Project Information",
+        "hours": null
+      },
+      {
+        "title": "Essentials",
+        "hours": null
+      },
+      {
+        "title": "Programs",
+        "hours": null
+      },
+      {
+        "title": "Links",
+        "hours": null
+      },
+      {
+        "title": "Clone this wiki locally",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "LibreOffice": {
+    "source": "https://wiki.documentfoundation.org/Development/GSoC/2026",
+    "fetchedAt": "2026-12-21T11:31:40.927Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Contents",
+        "hours": null
+      },
+      {
+        "title": "Preamble",
+        "hours": null
+      },
+      {
+        "title": "Important dates",
+        "hours": null
+      },
+      {
+        "title": "How to apply",
+        "hours": null
+      },
+      {
+        "title": "2026 GSoC application",
+        "hours": null
+      },
+      {
+        "title": "Organization Profile",
+        "hours": null
+      },
+      {
+        "title": "Public Profile",
+        "hours": null
+      },
+      {
+        "title": "Descriptions",
+        "hours": null
+      },
+      {
+        "title": "Proposals",
+        "hours": null
+      },
+      {
+        "title": "Links",
+        "hours": null
+      },
+      {
+        "title": "Application",
         "hours": null
       }
     ]
   },
   "Konflux": {
     "source": "https://github.com/konflux-ci/konflux-ci/wiki/GSoC-2026",
-    "fetchedAt": "2026-12-14T20:26:51.810Z",
+    "fetchedAt": "2026-12-21T11:31:41.069Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -4050,9 +4214,45 @@
       }
     ]
   },
+  "MetaBrainz Foundation Inc": {
+    "source": "https://wiki.musicbrainz.org/Development/Summer_of_Code/2026",
+    "fetchedAt": "2026-12-21T11:31:41.261Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Contents",
+        "hours": null
+      },
+      {
+        "title": "Important Schedule Note",
+        "hours": null
+      },
+      {
+        "title": "Where to start",
+        "hours": null
+      },
+      {
+        "title": "Application template",
+        "hours": null
+      },
+      {
+        "title": "BookBrainz",
+        "hours": null
+      },
+      {
+        "title": "ListenBrainz",
+        "hours": null
+      },
+      {
+        "title": "MusicBrainz",
+        "hours": null
+      }
+    ]
+  },
   "LLVM Compiler Infrastructure": {
     "source": "https://github.com/llvm/llvm-project/wiki/GSoC-2026",
-    "fetchedAt": "2026-12-14T20:26:52.241Z",
+    "fetchedAt": "2026-12-21T11:31:41.548Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -4138,205 +4338,9 @@
       }
     ]
   },
-  "Liquid Galaxy project": {
-    "source": "https://github.com/LiquidGalaxyLAB/liquid-galaxy/wiki/Google-Summer-of-Code-2026",
-    "fetchedAt": "2026-12-14T20:26:52.307Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Clone this wiki locally",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
-  "LibreOffice": {
-    "source": "https://wiki.documentfoundation.org/Development/GSoC/2026",
-    "fetchedAt": "2026-12-14T20:26:52.471Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Contents",
-        "hours": null
-      },
-      {
-        "title": "Preamble",
-        "hours": null
-      },
-      {
-        "title": "Important dates",
-        "hours": null
-      },
-      {
-        "title": "How to apply",
-        "hours": null
-      },
-      {
-        "title": "2026 GSoC application",
-        "hours": null
-      },
-      {
-        "title": "Organization Profile",
-        "hours": null
-      },
-      {
-        "title": "Public Profile",
-        "hours": null
-      },
-      {
-        "title": "Descriptions",
-        "hours": null
-      },
-      {
-        "title": "Proposals",
-        "hours": null
-      },
-      {
-        "title": "Links",
-        "hours": null
-      },
-      {
-        "title": "Application",
-        "hours": null
-      }
-    ]
-  },
-  "MDAnalysis": {
-    "source": "https://github.com/MDAnalysis/mdanalysis/wiki/Google-Summer-of-Code",
-    "fetchedAt": "2026-12-14T20:26:52.541Z",
-    "sizes": [
-      90,
-      175,
-      350
-    ],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Prerequisites",
-        "hours": null
-      },
-      {
-        "title": "Available mentors",
-        "hours": null
-      },
-      {
-        "title": "Application Requirements and Timeline",
-        "hours": null
-      },
-      {
-        "title": "Interactions and Engagement with MDAnalysis",
-        "hours": null
-      },
-      {
-        "title": "Submitting a pre-proposal",
-        "hours": 90
-      },
-      {
-        "title": "Video Interview",
-        "hours": null
-      },
-      {
-        "title": "Full application",
-        "hours": null
-      },
-      {
-        "title": "Project selection",
-        "hours": null
-      },
-      {
-        "title": "Project Information",
-        "hours": null
-      },
-      {
-        "title": "Essentials",
-        "hours": null
-      },
-      {
-        "title": "Programs",
-        "hours": null
-      },
-      {
-        "title": "Links",
-        "hours": null
-      },
-      {
-        "title": "Clone this wiki locally",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
-  "MetaBrainz Foundation Inc": {
-    "source": "https://wiki.musicbrainz.org/Development/Summer_of_Code/2026",
-    "fetchedAt": "2026-12-14T20:26:52.663Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Contents",
-        "hours": null
-      },
-      {
-        "title": "Important Schedule Note",
-        "hours": null
-      },
-      {
-        "title": "Where to start",
-        "hours": null
-      },
-      {
-        "title": "Application template",
-        "hours": null
-      },
-      {
-        "title": "BookBrainz",
-        "hours": null
-      },
-      {
-        "title": "ListenBrainz",
-        "hours": null
-      },
-      {
-        "title": "MusicBrainz",
-        "hours": null
-      }
-    ]
-  },
   "Meshery": {
     "source": "https://github.com/meshery/meshery/wiki/GSoC-2026",
-    "fetchedAt": "2026-12-14T20:26:52.881Z",
+    "fetchedAt": "2026-12-21T11:31:41.694Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -4462,41 +4466,9 @@
       }
     ]
   },
-  "Metasploit": {
-    "source": "https://github.com/rapid7/metasploit-framework/wiki",
-    "fetchedAt": "2026-12-14T20:26:53.000Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Metasploit Wiki Pages",
-        "hours": null
-      },
-      {
-        "title": "Clone this wiki locally",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
   "MIT App Inventor": {
     "source": "https://github.com/mit-cml/appinventor-sources/wiki/Google-Summer-of-Code-2026",
-    "fetchedAt": "2026-12-14T20:26:53.027Z",
+    "fetchedAt": "2026-12-21T11:31:41.844Z",
     "sizes": [
       175,
       350
@@ -4582,7 +4554,7 @@
   },
   "Metaflow": {
     "source": "https://github.com/Netflix/metaflow/wiki/GSoC-2026",
-    "fetchedAt": "2026-12-14T20:26:53.076Z",
+    "fetchedAt": "2026-12-21T11:31:42.112Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -4672,9 +4644,181 @@
       }
     ]
   },
+  "Metasploit": {
+    "source": "https://github.com/rapid7/metasploit-framework/wiki",
+    "fetchedAt": "2026-12-21T11:31:42.182Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Metasploit Wiki Pages",
+        "hours": null
+      },
+      {
+        "title": "Clone this wiki locally",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "Mixxx": {
+    "source": "https://github.com/mixxxdj/mixxx/wiki/Gsoc2026",
+    "fetchedAt": "2026-12-21T11:31:42.545Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Mixxx",
+        "hours": null
+      },
+      {
+        "title": "User Documentation",
+        "hours": null
+      },
+      {
+        "title": "Troubleshooting",
+        "hours": null
+      },
+      {
+        "title": "Getting Involved",
+        "hours": null
+      },
+      {
+        "title": "Extras",
+        "hours": null
+      },
+      {
+        "title": "Community Resources",
+        "hours": null
+      },
+      {
+        "title": "Contributing",
+        "hours": null
+      },
+      {
+        "title": "Communication",
+        "hours": null
+      },
+      {
+        "title": "Controller Mapping Documentation",
+        "hours": null
+      },
+      {
+        "title": "Skin Documentation",
+        "hours": null
+      },
+      {
+        "title": "Developer Documentation",
+        "hours": null
+      },
+      {
+        "title": "Compile Mixxx From Source Code",
+        "hours": null
+      },
+      {
+        "title": "Development Topics",
+        "hours": null
+      },
+      {
+        "title": "Specs",
+        "hours": null
+      },
+      {
+        "title": "Archives",
+        "hours": null
+      },
+      {
+        "title": "Users",
+        "hours": null
+      },
+      {
+        "title": "Developers",
+        "hours": null
+      },
+      {
+        "title": "Mapping Creators",
+        "hours": null
+      },
+      {
+        "title": "Clone this wiki locally",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "Neovim": {
+    "source": "https://github.com/neovim/neovim/wiki/GSoC-2026-Ideas",
+    "fetchedAt": "2026-12-21T11:31:43.038Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "For Users",
+        "hours": null
+      },
+      {
+        "title": "For Developers",
+        "hours": null
+      },
+      {
+        "title": "GSoC",
+        "hours": null
+      },
+      {
+        "title": "Clone this wiki locally",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
   "MetaCall": {
     "source": "https://github.com/metacall/core/wiki/Google-Summer-Of-Code-2026",
-    "fetchedAt": "2026-12-14T20:26:53.424Z",
+    "fetchedAt": "2026-12-21T11:31:43.237Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -4772,9 +4916,73 @@
       }
     ]
   },
+  "MoganLab": {
+    "source": "https://github.com/MoganLab/GSoC-2026-MoganLab",
+    "fetchedAt": "2026-12-21T11:31:43.434Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Stars",
+        "hours": null
+      },
+      {
+        "title": "Watchers",
+        "hours": null
+      },
+      {
+        "title": "Forks",
+        "hours": null
+      },
+      {
+        "title": "Latest commit",
+        "hours": null
+      },
+      {
+        "title": "History",
+        "hours": null
+      },
+      {
+        "title": "Folders and files",
+        "hours": null
+      },
+      {
+        "title": "Repository files navigation",
+        "hours": null
+      },
+      {
+        "title": "Releases",
+        "hours": null
+      },
+      {
+        "title": "Packages",
+        "hours": null
+      },
+      {
+        "title": "Contributors",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
   "MoFA Org": {
     "source": "https://github.com/mofa-org/GSoC/blob/main/ideas-list.md",
-    "fetchedAt": "2026-12-14T20:26:53.473Z",
+    "fetchedAt": "2026-12-21T11:31:43.638Z",
     "sizes": [
       350
     ],
@@ -4918,9 +5126,281 @@
       }
     ]
   },
-  "MoganLab": {
-    "source": "https://github.com/MoganLab/GSoC-2026-MoganLab",
-    "fetchedAt": "2026-12-14T20:26:53.736Z",
+  "NixOS Foundation": {
+    "source": "https://github.com/NixOS/nixpkgs/wiki/Google-Summer-of-Code-2026",
+    "fetchedAt": "2026-12-21T11:31:44.694Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Topics",
+        "hours": null
+      },
+      {
+        "title": "Code of conduct",
+        "hours": null
+      },
+      {
+        "title": "Contributing",
+        "hours": null
+      },
+      {
+        "title": "Security policy",
+        "hours": null
+      },
+      {
+        "title": "Stars",
+        "hours": null
+      },
+      {
+        "title": "Watchers",
+        "hours": null
+      },
+      {
+        "title": "Forks",
+        "hours": null
+      },
+      {
+        "title": "Latest commit",
+        "hours": null
+      },
+      {
+        "title": "History",
+        "hours": null
+      },
+      {
+        "title": "Folders and files",
+        "hours": null
+      },
+      {
+        "title": "Repository files navigation",
+        "hours": null
+      },
+      {
+        "title": "Releases",
+        "hours": null
+      },
+      {
+        "title": "Sponsor this project",
+        "hours": null
+      },
+      {
+        "title": "Used by",
+        "hours": null
+      },
+      {
+        "title": "Contributors",
+        "hours": null
+      },
+      {
+        "title": "Languages",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "Neutralinojs": {
+    "source": "https://github.com/neutralinojs/gsoc2026",
+    "fetchedAt": "2026-12-21T11:31:44.720Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Topics",
+        "hours": null
+      },
+      {
+        "title": "Stars",
+        "hours": null
+      },
+      {
+        "title": "Watchers",
+        "hours": null
+      },
+      {
+        "title": "Forks",
+        "hours": null
+      },
+      {
+        "title": "Latest commit",
+        "hours": null
+      },
+      {
+        "title": "History",
+        "hours": null
+      },
+      {
+        "title": "Folders and files",
+        "hours": null
+      },
+      {
+        "title": "Repository files navigation",
+        "hours": null
+      },
+      {
+        "title": "Contribution guide",
+        "hours": null
+      },
+      {
+        "title": "Using AI-powered programming tools during GSoC",
+        "hours": null
+      },
+      {
+        "title": "Contributors",
+        "hours": null
+      },
+      {
+        "title": "Past programs",
+        "hours": null
+      },
+      {
+        "title": "Used by",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "Neuroinformatics Unit": {
+    "source": "https://github.com/neuroinformatics-unit/gsoc",
+    "fetchedAt": "2026-12-21T11:31:44.933Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Code of conduct",
+        "hours": null
+      },
+      {
+        "title": "Contributing",
+        "hours": null
+      },
+      {
+        "title": "Stars",
+        "hours": null
+      },
+      {
+        "title": "Watchers",
+        "hours": null
+      },
+      {
+        "title": "Forks",
+        "hours": null
+      },
+      {
+        "title": "Latest commit",
+        "hours": null
+      },
+      {
+        "title": "History",
+        "hours": null
+      },
+      {
+        "title": "Folders and files",
+        "hours": null
+      },
+      {
+        "title": "Repository files navigation",
+        "hours": null
+      },
+      {
+        "title": "Welcome to the proposals site for GSoC 2025! ☀️",
+        "hours": null
+      },
+      {
+        "title": "Steps",
+        "hours": null
+      },
+      {
+        "title": "Releases",
+        "hours": null
+      },
+      {
+        "title": "Packages",
+        "hours": null
+      },
+      {
+        "title": "Used by",
+        "hours": null
+      },
+      {
+        "title": "Contributors",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "omegaUp": {
+    "source": "https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code",
+    "fetchedAt": "2026-12-21T11:31:44.990Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "National Resource for Network Biology (NRNB)": {
+    "source": "https://github.com/nrnb/GoogleSummerOfCode/wiki/2026-Ideas",
+    "fetchedAt": "2026-12-21T11:31:45.001Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -4982,9 +5462,33 @@
       }
     ]
   },
+  "Open Food Facts": {
+    "source": "https://github.com/openfoodfacts/openfoodfacts-server/wiki/Google-Summer-Of-Code",
+    "fetchedAt": "2026-12-21T11:31:45.020Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
   "MLLAM": {
     "source": "https://github.com/mllam/mllam-data-prep/wiki/GSoC-2026",
-    "fetchedAt": "2026-12-14T20:26:53.886Z",
+    "fetchedAt": "2026-12-21T11:31:45.092Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -5106,9 +5610,9 @@
       }
     ]
   },
-  "Mixxx": {
-    "source": "https://github.com/mixxxdj/mixxx/wiki/Gsoc2026",
-    "fetchedAt": "2026-12-14T20:26:53.909Z",
+  "NumFOCUS": {
+    "source": "https://github.com/numfocus/gsoc/blob/master/2026/ideas-list.md",
+    "fetchedAt": "2026-12-21T11:31:45.355Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -5121,163 +5625,11 @@
         "hours": null
       },
       {
-        "title": "Mixxx",
+        "title": "Files Expand file tree",
         "hours": null
       },
       {
-        "title": "User Documentation",
-        "hours": null
-      },
-      {
-        "title": "Troubleshooting",
-        "hours": null
-      },
-      {
-        "title": "Getting Involved",
-        "hours": null
-      },
-      {
-        "title": "Extras",
-        "hours": null
-      },
-      {
-        "title": "Community Resources",
-        "hours": null
-      },
-      {
-        "title": "Contributing",
-        "hours": null
-      },
-      {
-        "title": "Communication",
-        "hours": null
-      },
-      {
-        "title": "Controller Mapping Documentation",
-        "hours": null
-      },
-      {
-        "title": "Skin Documentation",
-        "hours": null
-      },
-      {
-        "title": "Developer Documentation",
-        "hours": null
-      },
-      {
-        "title": "Compile Mixxx From Source Code",
-        "hours": null
-      },
-      {
-        "title": "Development Topics",
-        "hours": null
-      },
-      {
-        "title": "Specs",
-        "hours": null
-      },
-      {
-        "title": "Archives",
-        "hours": null
-      },
-      {
-        "title": "Users",
-        "hours": null
-      },
-      {
-        "title": "Developers",
-        "hours": null
-      },
-      {
-        "title": "Mapping Creators",
-        "hours": null
-      },
-      {
-        "title": "Clone this wiki locally",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
-  "Neovim": {
-    "source": "https://github.com/neovim/neovim/wiki/GSoC-2026-Ideas",
-    "fetchedAt": "2026-12-14T20:26:53.994Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "For Users",
-        "hours": null
-      },
-      {
-        "title": "For Developers",
-        "hours": null
-      },
-      {
-        "title": "GSoC",
-        "hours": null
-      },
-      {
-        "title": "Clone this wiki locally",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
-  "Neuroinformatics Unit": {
-    "source": "https://github.com/neuroinformatics-unit/gsoc",
-    "fetchedAt": "2026-12-14T20:26:54.079Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Code of conduct",
-        "hours": null
-      },
-      {
-        "title": "Contributing",
-        "hours": null
-      },
-      {
-        "title": "Stars",
-        "hours": null
-      },
-      {
-        "title": "Watchers",
-        "hours": null
-      },
-      {
-        "title": "Forks",
+        "title": "Breadcrumbs",
         "hours": null
       },
       {
@@ -5289,99 +5641,7 @@
         "hours": null
       },
       {
-        "title": "Folders and files",
-        "hours": null
-      },
-      {
-        "title": "Repository files navigation",
-        "hours": null
-      },
-      {
-        "title": "Welcome to the proposals site for GSoC 2025! ☀️",
-        "hours": null
-      },
-      {
-        "title": "Steps",
-        "hours": null
-      },
-      {
-        "title": "Releases",
-        "hours": null
-      },
-      {
-        "title": "Packages",
-        "hours": null
-      },
-      {
-        "title": "Used by",
-        "hours": null
-      },
-      {
-        "title": "Contributors",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
-  "National Resource for Network Biology (NRNB)": {
-    "source": "https://github.com/nrnb/GoogleSummerOfCode/wiki/2026-Ideas",
-    "fetchedAt": "2026-12-14T20:26:54.086Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Stars",
-        "hours": null
-      },
-      {
-        "title": "Watchers",
-        "hours": null
-      },
-      {
-        "title": "Forks",
-        "hours": null
-      },
-      {
-        "title": "Latest commit",
-        "hours": null
-      },
-      {
-        "title": "History",
-        "hours": null
-      },
-      {
-        "title": "Folders and files",
-        "hours": null
-      },
-      {
-        "title": "Repository files navigation",
-        "hours": null
-      },
-      {
-        "title": "Releases",
-        "hours": null
-      },
-      {
-        "title": "Packages",
-        "hours": null
-      },
-      {
-        "title": "Contributors",
+        "title": "File metadata and controls",
         "hours": null
       },
       {
@@ -5396,7 +5656,7 @@
   },
   "Open Genome Informatics": {
     "source": "https://gmod.org/wiki/GSOC_Project_Ideas_2026",
-    "fetchedAt": "2026-12-14T20:26:54.230Z",
+    "fetchedAt": "2026-12-21T11:31:45.458Z",
     "sizes": [
       350
     ],
@@ -5447,9 +5707,9 @@
       }
     ]
   },
-  "Neutralinojs": {
-    "source": "https://github.com/neutralinojs/gsoc2026",
-    "fetchedAt": "2026-12-14T20:26:54.287Z",
+  "OpenMS Inc": {
+    "source": "https://github.com/OpenMS/OpenMS/wiki/Google-Summer-of-Code",
+    "fetchedAt": "2026-12-21T11:31:46.092Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -5459,238 +5719,6 @@
       },
       {
         "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Topics",
-        "hours": null
-      },
-      {
-        "title": "Stars",
-        "hours": null
-      },
-      {
-        "title": "Watchers",
-        "hours": null
-      },
-      {
-        "title": "Forks",
-        "hours": null
-      },
-      {
-        "title": "Latest commit",
-        "hours": null
-      },
-      {
-        "title": "History",
-        "hours": null
-      },
-      {
-        "title": "Folders and files",
-        "hours": null
-      },
-      {
-        "title": "Repository files navigation",
-        "hours": null
-      },
-      {
-        "title": "Contribution guide",
-        "hours": null
-      },
-      {
-        "title": "Using AI-powered programming tools during GSoC",
-        "hours": null
-      },
-      {
-        "title": "Contributors",
-        "hours": null
-      },
-      {
-        "title": "Past programs",
-        "hours": null
-      },
-      {
-        "title": "Used by",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
-  "omegaUp": {
-    "source": "https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code",
-    "fetchedAt": "2026-12-14T20:26:54.323Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
-  "NumFOCUS": {
-    "source": "https://github.com/numfocus/gsoc/blob/master/2026/ideas-list.md",
-    "fetchedAt": "2026-12-14T20:26:54.338Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Files Expand file tree",
-        "hours": null
-      },
-      {
-        "title": "Breadcrumbs",
-        "hours": null
-      },
-      {
-        "title": "Latest commit",
-        "hours": null
-      },
-      {
-        "title": "History",
-        "hours": null
-      },
-      {
-        "title": "File metadata and controls",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
-  "Open Food Facts": {
-    "source": "https://github.com/openfoodfacts/openfoodfacts-server/wiki/Google-Summer-Of-Code",
-    "fetchedAt": "2026-12-14T20:26:54.403Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
-  "NixOS Foundation": {
-    "source": "https://github.com/NixOS/nixpkgs/wiki/Google-Summer-of-Code-2026",
-    "fetchedAt": "2026-12-14T20:26:54.528Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Topics",
-        "hours": null
-      },
-      {
-        "title": "Code of conduct",
-        "hours": null
-      },
-      {
-        "title": "Contributing",
-        "hours": null
-      },
-      {
-        "title": "Security policy",
-        "hours": null
-      },
-      {
-        "title": "Stars",
-        "hours": null
-      },
-      {
-        "title": "Watchers",
-        "hours": null
-      },
-      {
-        "title": "Forks",
-        "hours": null
-      },
-      {
-        "title": "Latest commit",
-        "hours": null
-      },
-      {
-        "title": "History",
-        "hours": null
-      },
-      {
-        "title": "Folders and files",
-        "hours": null
-      },
-      {
-        "title": "Repository files navigation",
-        "hours": null
-      },
-      {
-        "title": "Releases",
-        "hours": null
-      },
-      {
-        "title": "Sponsor this project",
-        "hours": null
-      },
-      {
-        "title": "Used by",
-        "hours": null
-      },
-      {
-        "title": "Contributors",
-        "hours": null
-      },
-      {
-        "title": "Languages",
         "hours": null
       },
       {
@@ -5705,7 +5733,7 @@
   },
   "Open Transit Software Foundation": {
     "source": "https://github.com/OneBusAway/onebusaway-android/wiki/Google-Summer-of-Code",
-    "fetchedAt": "2026-12-14T20:26:54.945Z",
+    "fetchedAt": "2026-12-21T11:31:46.288Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -5727,33 +5755,39 @@
       }
     ]
   },
-  "OpenMS Inc": {
-    "source": "https://github.com/OpenMS/OpenMS/wiki/Google-Summer-of-Code",
-    "fetchedAt": "2026-12-14T20:26:55.024Z",
-    "sizes": [],
+  "OpenStreetMap": {
+    "source": "https://wiki.openstreetmap.org/wiki/Google_Summer_of_Code/2026",
+    "fetchedAt": "2026-12-21T11:31:46.561Z",
+    "sizes": [
+      350
+    ],
     "difficulty": [],
     "projects": [
       {
-        "title": "Navigation Menu",
+        "title": "Contents",
         "hours": null
       },
       {
-        "title": "Repository navigation",
+        "title": "Accepted projects",
         "hours": null
       },
       {
-        "title": "Footer",
+        "title": "Participant applications",
         "hours": null
       },
       {
-        "title": "Footer navigation",
+        "title": "Preparing for GSoC",
         "hours": null
+      },
+      {
+        "title": "Writing the application",
+        "hours": 350
       }
     ]
   },
   "Open Science Labs": {
     "source": "https://github.com/OpenScienceLabs/gsoc",
-    "fetchedAt": "2026-12-14T20:26:55.041Z",
+    "fetchedAt": "2026-12-21T11:31:46.673Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -5815,39 +5849,53 @@
       }
     ]
   },
-  "OpenStreetMap": {
-    "source": "https://wiki.openstreetmap.org/wiki/Google_Summer_of_Code/2026",
-    "fetchedAt": "2026-12-14T20:26:55.526Z",
-    "sizes": [
-      350
-    ],
+  "OSGeo (Open Source Geospatial Foundation)": {
+    "source": "https://wiki.osgeo.org/wiki/Google_Summer_of_Code",
+    "fetchedAt": "2026-12-21T11:31:46.836Z",
+    "sizes": [],
     "difficulty": [],
     "projects": [
       {
-        "title": "Contents",
+        "title": "Welcome to the OSGeo Google Summer of Code 2020 page",
         "hours": null
       },
       {
-        "title": "Accepted projects",
+        "title": "Navigation menu",
         "hours": null
       },
       {
-        "title": "Participant applications",
+        "title": "Personal tools",
         "hours": null
       },
       {
-        "title": "Preparing for GSoC",
+        "title": "Namespaces",
         "hours": null
       },
       {
-        "title": "Writing the application",
-        "hours": 350
+        "title": "Variants",
+        "hours": null
+      },
+      {
+        "title": "Views",
+        "hours": null
+      },
+      {
+        "title": "More",
+        "hours": null
+      },
+      {
+        "title": "Navigation",
+        "hours": null
+      },
+      {
+        "title": "Tools",
+        "hours": null
       }
     ]
   },
   "OpenVINO Toolkit": {
     "source": "https://github.com/openvinotoolkit/openvino/wiki/GSoC",
-    "fetchedAt": "2026-12-14T20:26:55.626Z",
+    "fetchedAt": "2026-12-21T11:31:46.972Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -5891,7 +5939,7 @@
   },
   "Oppia Foundation": {
     "source": "https://github.com/oppia/oppia/wiki/Google-Summer-of-Code-2026",
-    "fetchedAt": "2026-12-14T20:26:55.673Z",
+    "fetchedAt": "2026-12-21T11:31:47.002Z",
     "sizes": [
       175,
       350
@@ -6019,53 +6067,9 @@
       }
     ]
   },
-  "OSGeo (Open Source Geospatial Foundation)": {
-    "source": "https://wiki.osgeo.org/wiki/Google_Summer_of_Code",
-    "fetchedAt": "2026-12-14T20:26:55.682Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Welcome to the OSGeo Google Summer of Code 2020 page",
-        "hours": null
-      },
-      {
-        "title": "Navigation menu",
-        "hours": null
-      },
-      {
-        "title": "Personal tools",
-        "hours": null
-      },
-      {
-        "title": "Namespaces",
-        "hours": null
-      },
-      {
-        "title": "Variants",
-        "hours": null
-      },
-      {
-        "title": "Views",
-        "hours": null
-      },
-      {
-        "title": "More",
-        "hours": null
-      },
-      {
-        "title": "Navigation",
-        "hours": null
-      },
-      {
-        "title": "Tools",
-        "hours": null
-      }
-    ]
-  },
   "PostgreSQL": {
     "source": "https://wiki.postgresql.org/wiki/GSoC_2026",
-    "fetchedAt": "2026-12-14T20:26:55.893Z",
+    "fetchedAt": "2026-12-21T11:31:47.155Z",
     "sizes": [
       350
     ],
@@ -6159,51 +6163,9 @@
       }
     ]
   },
-  "Python Software Foundation": {
-    "source": "https://python-gsoc.org/",
-    "fetchedAt": "2026-12-14T20:26:56.213Z",
-    "sizes": [
-      350
-    ],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Python",
-        "hours": null
-      },
-      {
-        "title": "Google Summer of Code",
-        "hours": null
-      },
-      {
-        "title": "How to apply",
-        "hours": null
-      },
-      {
-        "title": "Getting in Touch",
-        "hours": null
-      },
-      {
-        "title": "Live chat",
-        "hours": null
-      },
-      {
-        "title": "Specific sub-orgs",
-        "hours": null
-      },
-      {
-        "title": "Org admins",
-        "hours": null
-      },
-      {
-        "title": "Other Stuff",
-        "hours": null
-      }
-    ]
-  },
   "Pharo Consortium": {
     "source": "https://github.com/pharo-project/pharo/wiki/GSoC-2026-Ideas",
-    "fetchedAt": "2026-12-14T20:26:56.221Z",
+    "fetchedAt": "2026-12-21T11:31:47.355Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -6213,38 +6175,6 @@
       },
       {
         "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Clone this wiki locally",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
-  "Processing Foundation": {
-    "source": "https://github.com/processing/processing4/wiki/Project-List-GSoC-2026",
-    "fetchedAt": "2026-12-14T20:26:56.364Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Contributions",
         "hours": null
       },
       {
@@ -6263,7 +6193,7 @@
   },
   "PEcAn Project": {
     "source": "https://github.com/PecanProject/pecan/wiki/GSoC",
-    "fetchedAt": "2026-12-14T20:26:56.414Z",
+    "fetchedAt": "2026-12-21T11:31:47.531Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -6385,9 +6315,83 @@
       }
     ]
   },
+  "Processing Foundation": {
+    "source": "https://github.com/processing/processing4/wiki/Project-List-GSoC-2026",
+    "fetchedAt": "2026-12-21T11:31:47.556Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Contributions",
+        "hours": null
+      },
+      {
+        "title": "Clone this wiki locally",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "Python Software Foundation": {
+    "source": "https://python-gsoc.org/",
+    "fetchedAt": "2026-12-21T11:31:47.749Z",
+    "sizes": [
+      350
+    ],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Python",
+        "hours": null
+      },
+      {
+        "title": "Google Summer of Code",
+        "hours": null
+      },
+      {
+        "title": "How to apply",
+        "hours": null
+      },
+      {
+        "title": "Getting in Touch",
+        "hours": null
+      },
+      {
+        "title": "Live chat",
+        "hours": null
+      },
+      {
+        "title": "Specific sub-orgs",
+        "hours": null
+      },
+      {
+        "title": "Org admins",
+        "hours": null
+      },
+      {
+        "title": "Other Stuff",
+        "hours": null
+      }
+    ]
+  },
   "Project Mesa": {
     "source": "https://github.com/projectmesa/mesa/wiki/Google-Summer-of-Code",
-    "fetchedAt": "2026-12-14T20:26:56.528Z",
+    "fetchedAt": "2026-12-21T11:31:47.762Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -6421,9 +6425,149 @@
       }
     ]
   },
+  "RTEMS Project": {
+    "source": "https://projects.rtems.org/gsoc/",
+    "fetchedAt": "2026-12-21T11:31:47.970Z",
+    "sizes": [
+      90,
+      175,
+      350
+    ],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Potential Contributors",
+        "hours": null
+      },
+      {
+        "title": "Communications",
+        "hours": null
+      },
+      {
+        "title": "AI Usage",
+        "hours": null
+      },
+      {
+        "title": "Researching a Project Idea",
+        "hours": null
+      },
+      {
+        "title": "Writing a Proposal",
+        "hours": 350
+      }
+    ]
+  },
+  "Ruby": {
+    "source": "https://github.com/rubygsoc/rubygsoc/wiki/Ideas-List",
+    "fetchedAt": "2026-12-21T11:31:48.338Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "rocket.chat": {
+    "source": "https://docs.rocket.chat/",
+    "fetchedAt": "2026-12-21T11:31:48.407Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Documentation Index",
+        "hours": null
+      },
+      {
+        "title": "Deployment",
+        "hours": null
+      },
+      {
+        "title": "Security",
+        "hours": null
+      },
+      {
+        "title": "Customization",
+        "hours": null
+      },
+      {
+        "title": "Developers",
+        "hours": null
+      },
+      {
+        "title": "Browse by product offerings",
+        "hours": null
+      },
+      {
+        "title": "Collaborate",
+        "hours": null
+      },
+      {
+        "title": "Voice",
+        "hours": null
+      },
+      {
+        "title": "Federation",
+        "hours": null
+      },
+      {
+        "title": "Rocket.Chat AI",
+        "hours": null
+      },
+      {
+        "title": "Browse by deployment",
+        "hours": null
+      },
+      {
+        "title": "Air-gapped",
+        "hours": null
+      },
+      {
+        "title": "On-premise",
+        "hours": null
+      },
+      {
+        "title": "Cloud",
+        "hours": null
+      },
+      {
+        "title": "Recent updates",
+        "hours": null
+      },
+      {
+        "title": "Release notes",
+        "hours": null
+      },
+      {
+        "title": "Deploy with Launchpad",
+        "hours": null
+      },
+      {
+        "title": "Monitor Workspace",
+        "hours": null
+      },
+      {
+        "title": "Rocket.Chat Cloud",
+        "hours": null
+      }
+    ]
+  },
   "preCICE": {
     "source": "https://github.com/precice/precice.github.io/wiki/GSoC-2026",
-    "fetchedAt": "2026-12-14T20:26:56.772Z",
+    "fetchedAt": "2026-12-21T11:31:49.393Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -6525,125 +6669,9 @@
       }
     ]
   },
-  "RTEMS Project": {
-    "source": "https://projects.rtems.org/gsoc/",
-    "fetchedAt": "2026-12-14T20:26:56.874Z",
-    "sizes": [
-      90,
-      175,
-      350
-    ],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Potential Contributors",
-        "hours": null
-      },
-      {
-        "title": "Communications",
-        "hours": null
-      },
-      {
-        "title": "AI Usage",
-        "hours": null
-      },
-      {
-        "title": "Researching a Project Idea",
-        "hours": null
-      },
-      {
-        "title": "Writing a Proposal",
-        "hours": 350
-      }
-    ]
-  },
-  "rocket.chat": {
-    "source": "https://docs.rocket.chat/",
-    "fetchedAt": "2026-12-14T20:26:56.980Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Documentation Index",
-        "hours": null
-      },
-      {
-        "title": "Deployment",
-        "hours": null
-      },
-      {
-        "title": "Security",
-        "hours": null
-      },
-      {
-        "title": "Customization",
-        "hours": null
-      },
-      {
-        "title": "Developers",
-        "hours": null
-      },
-      {
-        "title": "Browse by product offerings",
-        "hours": null
-      },
-      {
-        "title": "Collaborate",
-        "hours": null
-      },
-      {
-        "title": "Voice",
-        "hours": null
-      },
-      {
-        "title": "Federation",
-        "hours": null
-      },
-      {
-        "title": "Rocket.Chat AI",
-        "hours": null
-      },
-      {
-        "title": "Browse by deployment",
-        "hours": null
-      },
-      {
-        "title": "Air-gapped",
-        "hours": null
-      },
-      {
-        "title": "On-premise",
-        "hours": null
-      },
-      {
-        "title": "Cloud",
-        "hours": null
-      },
-      {
-        "title": "Recent updates",
-        "hours": null
-      },
-      {
-        "title": "Release notes",
-        "hours": null
-      },
-      {
-        "title": "Deploy with Launchpad",
-        "hours": null
-      },
-      {
-        "title": "Monitor Workspace",
-        "hours": null
-      },
-      {
-        "title": "Rocket.Chat Cloud",
-        "hours": null
-      }
-    ]
-  },
   "Rizin": {
     "source": "https://github.com/rizinorg/rizin/wiki/GSoC-2026-Ideas",
-    "fetchedAt": "2026-12-14T20:26:57.118Z",
+    "fetchedAt": "2026-12-21T11:31:49.467Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -6757,33 +6785,9 @@
       }
     ]
   },
-  "Ruby": {
-    "source": "https://github.com/rubygsoc/rubygsoc/wiki/Ideas-List",
-    "fetchedAt": "2026-12-14T20:26:57.193Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
   "QC-Devs": {
     "source": "https://github.com/theochem/gbasis/wiki/Google-Summer-of-Code",
-    "fetchedAt": "2026-12-14T20:26:57.198Z",
+    "fetchedAt": "2026-12-21T11:31:49.772Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -6885,125 +6889,9 @@
       }
     ]
   },
-  "ScummVM": {
-    "source": "https://github.com/scummvm/scummvm/wiki/GSoC-Ideas-2026",
-    "fetchedAt": "2026-12-14T20:26:57.507Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Topics",
-        "hours": null
-      },
-      {
-        "title": "Contributing",
-        "hours": null
-      },
-      {
-        "title": "Stars",
-        "hours": null
-      },
-      {
-        "title": "Watchers",
-        "hours": null
-      },
-      {
-        "title": "Forks",
-        "hours": null
-      },
-      {
-        "title": "Latest commit",
-        "hours": null
-      },
-      {
-        "title": "History",
-        "hours": null
-      },
-      {
-        "title": "Folders and files",
-        "hours": null
-      },
-      {
-        "title": "Repository files navigation",
-        "hours": null
-      },
-      {
-        "title": "Quickstart",
-        "hours": null
-      },
-      {
-        "title": "Reporting a bug",
-        "hours": null
-      },
-      {
-        "title": "Documentation",
-        "hours": null
-      },
-      {
-        "title": "User documentation",
-        "hours": null
-      },
-      {
-        "title": "The ScummVM Wiki",
-        "hours": null
-      },
-      {
-        "title": "Changelog",
-        "hours": null
-      },
-      {
-        "title": "SAST Tools",
-        "hours": null
-      },
-      {
-        "title": "Credits",
-        "hours": null
-      },
-      {
-        "title": "Releases",
-        "hours": null
-      },
-      {
-        "title": "Sponsor this project",
-        "hours": null
-      },
-      {
-        "title": "Packages",
-        "hours": null
-      },
-      {
-        "title": "Used by",
-        "hours": null
-      },
-      {
-        "title": "Contributors",
-        "hours": null
-      },
-      {
-        "title": "Languages",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
   "Ste||ar group": {
     "source": "https://github.com/TheHPXProject/hpx/wiki/Google-Summer-of-Code-(GSoC)-2026",
-    "fetchedAt": "2026-12-14T20:26:57.546Z",
+    "fetchedAt": "2026-12-21T11:31:49.830Z",
     "sizes": [
       175,
       350
@@ -7175,14 +7063,10 @@
       }
     ]
   },
-  "stdlib": {
-    "source": "https://github.com/stdlib-js/google-summer-of-code",
-    "fetchedAt": "2026-12-14T20:26:57.603Z",
-    "sizes": [
-      90,
-      175,
-      350
-    ],
+  "ScummVM": {
+    "source": "https://github.com/scummvm/scummvm/wiki/GSoC-Ideas-2026",
+    "fetchedAt": "2026-12-21T11:31:50.060Z",
+    "sizes": [],
     "difficulty": [],
     "projects": [
       {
@@ -7198,7 +7082,7 @@
         "hours": null
       },
       {
-        "title": "Security policy",
+        "title": "Contributing",
         "hours": null
       },
       {
@@ -7230,35 +7114,47 @@
         "hours": null
       },
       {
-        "title": "Time Commitment",
-        "hours": 350
-      },
-      {
-        "title": "Application Process",
+        "title": "Quickstart",
         "hours": null
       },
       {
-        "title": "Questions",
+        "title": "Reporting a bug",
         "hours": null
       },
       {
-        "title": "Patch Requirement",
+        "title": "Documentation",
         "hours": null
       },
       {
-        "title": "Showcase Requirement",
+        "title": "User documentation",
         "hours": null
       },
       {
-        "title": "Plagiarism",
+        "title": "The ScummVM Wiki",
         "hours": null
       },
       {
-        "title": "Attribution",
+        "title": "Changelog",
         "hours": null
       },
       {
-        "title": "License",
+        "title": "SAST Tools",
+        "hours": null
+      },
+      {
+        "title": "Credits",
+        "hours": null
+      },
+      {
+        "title": "Releases",
+        "hours": null
+      },
+      {
+        "title": "Sponsor this project",
+        "hours": null
+      },
+      {
+        "title": "Packages",
         "hours": null
       },
       {
@@ -7283,18 +7179,11 @@
       }
     ]
   },
-  "Sugar Labs": {
-    "source": "https://github.com/sugarlabs/GSoC/blob/master/Ideas-2026.md",
-    "fetchedAt": "2026-12-07T14:41:35.730Z",
-    "sizes": [
-      90,
-      175,
-      350
-    ],
-    "difficulty": [
-      "hard",
-      "medium"
-    ],
+  "SW360": {
+    "source": "https://github.com/eclipse-sw360/sw360/wiki/GSoC-Ideas",
+    "fetchedAt": "2026-12-21T11:31:50.316Z",
+    "sizes": [],
+    "difficulty": [],
     "projects": [
       {
         "title": "Navigation Menu",
@@ -7305,95 +7194,23 @@
         "hours": null
       },
       {
-        "title": "Files Expand file tree",
+        "title": "Where to start",
         "hours": null
       },
       {
-        "title": "Breadcrumbs",
+        "title": "Project",
         "hours": null
       },
       {
-        "title": "Latest commit",
+        "title": "Communication",
         "hours": null
       },
       {
-        "title": "History",
+        "title": "Meetings - Everyone is welcome",
         "hours": null
       },
       {
-        "title": "File metadata and controls",
-        "hours": null
-      },
-      {
-        "title": "Git Backend for Music Blocks Part 2",
-        "hours": 350
-      },
-      {
-        "title": "GTK4 Transition Part 1 Fructose",
-        "hours": 350
-      },
-      {
-        "title": "GTK4 Transition Part 2 Sugar Shell",
-        "hours": 350
-      },
-      {
-        "title": "GTK4 Transition Part 3 Wayland",
-        "hours": 350
-      },
-      {
-        "title": "Sugar Activity on Demand",
-        "hours": 350
-      },
-      {
-        "title": "AI Optimization",
-        "hours": null
-      },
-      {
-        "title": "AI Reflection in the Sugar Journal",
-        "hours": 350
-      },
-      {
-        "title": "Automated Release Pipeline for Music Blocks",
-        "hours": 350
-      },
-      {
-        "title": "Music Blocks Maintenance",
-        "hours": null
-      },
-      {
-        "title": "Music Blocks Performance",
-        "hours": null
-      },
-      {
-        "title": "Music Blocks Temperament",
-        "hours": 350
-      },
-      {
-        "title": "Sugarizer Connect the Dots Activity",
-        "hours": 175
-      },
-      {
-        "title": "Speak-AI Multilingual Support",
-        "hours": 90
-      },
-      {
-        "title": "Criteria for Ideas",
-        "hours": null
-      },
-      {
-        "title": "Coding Mentors",
-        "hours": null
-      },
-      {
-        "title": "Assisting Mentors",
-        "hours": null
-      },
-      {
-        "title": "Everyone Else",
-        "hours": null
-      },
-      {
-        "title": "Suggested Issues",
+        "title": "Clone this wiki locally",
         "hours": null
       },
       {
@@ -7408,7 +7225,7 @@
   },
   "Submitty": {
     "source": "https://github.com/Submitty/Submitty/wiki/Google-Summer-of-Code",
-    "fetchedAt": "2026-12-14T20:26:57.860Z",
+    "fetchedAt": "2026-12-21T11:31:50.812Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -7490,237 +7307,9 @@
       }
     ]
   },
-  "SW360": {
-    "source": "https://github.com/eclipse-sw360/sw360/wiki/GSoC-Ideas",
-    "fetchedAt": "2026-12-14T20:26:58.144Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Where to start",
-        "hours": null
-      },
-      {
-        "title": "Project",
-        "hours": null
-      },
-      {
-        "title": "Communication",
-        "hours": null
-      },
-      {
-        "title": "Meetings - Everyone is welcome",
-        "hours": null
-      },
-      {
-        "title": "Clone this wiki locally",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
-  "TARDIS RT Collaboration": {
-    "source": "https://github.com/tardis-sn/tardis/wiki/GSOC",
-    "fetchedAt": "2026-12-14T20:26:58.250Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
-  "Synfig": {
-    "source": "https://github.com/synfig/synfig/wiki/GSoC",
-    "fetchedAt": "2026-12-14T20:26:58.259Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
-  "Swift": {
-    "source": "https://github.com/apple/swift/wiki/GSoC-2026-Ideas",
-    "fetchedAt": "2026-12-14T20:26:58.305Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Code of conduct",
-        "hours": null
-      },
-      {
-        "title": "Contributing",
-        "hours": null
-      },
-      {
-        "title": "Security policy",
-        "hours": null
-      },
-      {
-        "title": "Stars",
-        "hours": null
-      },
-      {
-        "title": "Watchers",
-        "hours": null
-      },
-      {
-        "title": "Forks",
-        "hours": null
-      },
-      {
-        "title": "Latest commit",
-        "hours": null
-      },
-      {
-        "title": "History",
-        "hours": null
-      },
-      {
-        "title": "Folders and files",
-        "hours": null
-      },
-      {
-        "title": "Repository files navigation",
-        "hours": null
-      },
-      {
-        "title": "Welcome to Swift",
-        "hours": null
-      },
-      {
-        "title": "Contributing to Swift",
-        "hours": null
-      },
-      {
-        "title": "Swift Toolchains",
-        "hours": null
-      },
-      {
-        "title": "Building",
-        "hours": null
-      },
-      {
-        "title": "Installing into Xcode",
-        "hours": null
-      },
-      {
-        "title": "Build Failures",
-        "hours": null
-      },
-      {
-        "title": "Releases",
-        "hours": null
-      },
-      {
-        "title": "Used by",
-        "hours": null
-      },
-      {
-        "title": "Contributors",
-        "hours": null
-      },
-      {
-        "title": "Languages",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
-  "The FreeBSD Project": {
-    "source": "https://wiki.freebsd.org/SummerOfCode",
-    "fetchedAt": "2026-12-14T20:26:58.411Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Previous Years",
-        "hours": null
-      }
-    ]
-  },
-  "The Honeynet Project": {
-    "source": "https://www.honeynet.org/gsoc/gsoc-2026/",
-    "fetchedAt": "2026-12-14T20:26:58.574Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Contacting Us",
-        "hours": null
-      },
-      {
-        "title": "Organizational Administrators",
-        "hours": null
-      },
-      {
-        "title": "Other ways to get involved",
-        "hours": null
-      }
-    ]
-  },
   "SymPy": {
     "source": "https://github.com/sympy/sympy/wiki/GSoC-Ideas",
-    "fetchedAt": "2026-12-14T20:26:58.679Z",
+    "fetchedAt": "2026-12-21T11:31:51.026Z",
     "sizes": [
       90,
       175,
@@ -7895,32 +7484,400 @@
       }
     ]
   },
-  "The NetBSD Foundation": {
-    "source": "https://wiki.netbsd.org/projects/gsoc/",
-    "fetchedAt": "2026-12-14T20:26:58.820Z",
+  "Sugar Labs": {
+    "source": "https://github.com/sugarlabs/GSoC/blob/master/Ideas-2026.md",
+    "fetchedAt": "2026-12-07T14:41:35.730Z",
     "sizes": [
+      90,
+      175,
+      350
+    ],
+    "difficulty": [
+      "hard",
+      "medium"
+    ],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Files Expand file tree",
+        "hours": null
+      },
+      {
+        "title": "Breadcrumbs",
+        "hours": null
+      },
+      {
+        "title": "Latest commit",
+        "hours": null
+      },
+      {
+        "title": "History",
+        "hours": null
+      },
+      {
+        "title": "File metadata and controls",
+        "hours": null
+      },
+      {
+        "title": "Git Backend for Music Blocks Part 2",
+        "hours": 350
+      },
+      {
+        "title": "GTK4 Transition Part 1 Fructose",
+        "hours": 350
+      },
+      {
+        "title": "GTK4 Transition Part 2 Sugar Shell",
+        "hours": 350
+      },
+      {
+        "title": "GTK4 Transition Part 3 Wayland",
+        "hours": 350
+      },
+      {
+        "title": "Sugar Activity on Demand",
+        "hours": 350
+      },
+      {
+        "title": "AI Optimization",
+        "hours": null
+      },
+      {
+        "title": "AI Reflection in the Sugar Journal",
+        "hours": 350
+      },
+      {
+        "title": "Automated Release Pipeline for Music Blocks",
+        "hours": 350
+      },
+      {
+        "title": "Music Blocks Maintenance",
+        "hours": null
+      },
+      {
+        "title": "Music Blocks Performance",
+        "hours": null
+      },
+      {
+        "title": "Music Blocks Temperament",
+        "hours": 350
+      },
+      {
+        "title": "Sugarizer Connect the Dots Activity",
+        "hours": 175
+      },
+      {
+        "title": "Speak-AI Multilingual Support",
+        "hours": 90
+      },
+      {
+        "title": "Criteria for Ideas",
+        "hours": null
+      },
+      {
+        "title": "Coding Mentors",
+        "hours": null
+      },
+      {
+        "title": "Assisting Mentors",
+        "hours": null
+      },
+      {
+        "title": "Everyone Else",
+        "hours": null
+      },
+      {
+        "title": "Suggested Issues",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "TARDIS RT Collaboration": {
+    "source": "https://github.com/tardis-sn/tardis/wiki/GSOC",
+    "fetchedAt": "2026-12-21T11:31:51.348Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "The FreeBSD Project": {
+    "source": "https://wiki.freebsd.org/SummerOfCode",
+    "fetchedAt": "2026-12-21T11:31:51.454Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Previous Years",
+        "hours": null
+      }
+    ]
+  },
+  "The Honeynet Project": {
+    "source": "https://www.honeynet.org/gsoc/gsoc-2026/",
+    "fetchedAt": "2026-12-21T11:31:51.520Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Contacting Us",
+        "hours": null
+      },
+      {
+        "title": "Organizational Administrators",
+        "hours": null
+      },
+      {
+        "title": "Other ways to get involved",
+        "hours": null
+      }
+    ]
+  },
+  "stdlib": {
+    "source": "https://github.com/stdlib-js/google-summer-of-code",
+    "fetchedAt": "2026-12-21T11:31:51.618Z",
+    "sizes": [
+      90,
       175,
       350
     ],
     "difficulty": [],
     "projects": [
       {
-        "title": "Easy",
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Topics",
+        "hours": null
+      },
+      {
+        "title": "Security policy",
+        "hours": null
+      },
+      {
+        "title": "Stars",
+        "hours": null
+      },
+      {
+        "title": "Watchers",
+        "hours": null
+      },
+      {
+        "title": "Forks",
+        "hours": null
+      },
+      {
+        "title": "Latest commit",
+        "hours": null
+      },
+      {
+        "title": "History",
+        "hours": null
+      },
+      {
+        "title": "Folders and files",
+        "hours": null
+      },
+      {
+        "title": "Repository files navigation",
+        "hours": null
+      },
+      {
+        "title": "Time Commitment",
         "hours": 350
       },
       {
-        "title": "Medium",
-        "hours": 175
+        "title": "Application Process",
+        "hours": null
       },
       {
-        "title": "Hard",
-        "hours": 350
+        "title": "Questions",
+        "hours": null
+      },
+      {
+        "title": "Patch Requirement",
+        "hours": null
+      },
+      {
+        "title": "Showcase Requirement",
+        "hours": null
+      },
+      {
+        "title": "Plagiarism",
+        "hours": null
+      },
+      {
+        "title": "Attribution",
+        "hours": null
+      },
+      {
+        "title": "License",
+        "hours": null
+      },
+      {
+        "title": "Used by",
+        "hours": null
+      },
+      {
+        "title": "Contributors",
+        "hours": null
+      },
+      {
+        "title": "Languages",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "Swift": {
+    "source": "https://github.com/apple/swift/wiki/GSoC-2026-Ideas",
+    "fetchedAt": "2026-12-21T11:31:51.760Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Code of conduct",
+        "hours": null
+      },
+      {
+        "title": "Contributing",
+        "hours": null
+      },
+      {
+        "title": "Security policy",
+        "hours": null
+      },
+      {
+        "title": "Stars",
+        "hours": null
+      },
+      {
+        "title": "Watchers",
+        "hours": null
+      },
+      {
+        "title": "Forks",
+        "hours": null
+      },
+      {
+        "title": "Latest commit",
+        "hours": null
+      },
+      {
+        "title": "History",
+        "hours": null
+      },
+      {
+        "title": "Folders and files",
+        "hours": null
+      },
+      {
+        "title": "Repository files navigation",
+        "hours": null
+      },
+      {
+        "title": "Welcome to Swift",
+        "hours": null
+      },
+      {
+        "title": "Contributing to Swift",
+        "hours": null
+      },
+      {
+        "title": "Swift Toolchains",
+        "hours": null
+      },
+      {
+        "title": "Building",
+        "hours": null
+      },
+      {
+        "title": "Installing into Xcode",
+        "hours": null
+      },
+      {
+        "title": "Build Failures",
+        "hours": null
+      },
+      {
+        "title": "Releases",
+        "hours": null
+      },
+      {
+        "title": "Used by",
+        "hours": null
+      },
+      {
+        "title": "Contributors",
+        "hours": null
+      },
+      {
+        "title": "Languages",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
       }
     ]
   },
   "The JPF team": {
     "source": "https://github.com/javapathfinder/jpf-core/wiki/GSoC-2026",
-    "fetchedAt": "2026-12-14T20:26:59.090Z",
+    "fetchedAt": "2026-12-21T11:31:52.020Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -7950,9 +7907,56 @@
       }
     ]
   },
+  "The NetBSD Foundation": {
+    "source": "https://wiki.netbsd.org/projects/gsoc/",
+    "fetchedAt": "2026-12-21T11:31:52.194Z",
+    "sizes": [
+      175,
+      350
+    ],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Easy",
+        "hours": 350
+      },
+      {
+        "title": "Medium",
+        "hours": 175
+      },
+      {
+        "title": "Hard",
+        "hours": 350
+      }
+    ]
+  },
+  "Synfig": {
+    "source": "https://github.com/synfig/synfig/wiki/GSoC",
+    "fetchedAt": "2026-12-21T11:31:52.268Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
   "The Libreswan Project": {
     "source": "https://libreswan.org/wiki/GSoC",
-    "fetchedAt": "2026-12-14T20:26:59.305Z",
+    "fetchedAt": "2026-12-21T11:31:52.512Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -8044,7 +8048,7 @@
   },
   "The ns-3 Network Simulator Project": {
     "source": "https://www.nsnam.org/wiki/GSOC2026Projects",
-    "fetchedAt": "2026-12-14T20:26:59.475Z",
+    "fetchedAt": "2026-12-21T11:31:52.797Z",
     "sizes": [
       90,
       175,
@@ -8186,9 +8190,79 @@
       }
     ]
   },
+  "Tiled": {
+    "source": "https://github.com/mapeditor/tiled/wiki/GSoC-2026",
+    "fetchedAt": "2026-12-21T11:31:53.142Z",
+    "sizes": [
+      175,
+      350
+    ],
+    "difficulty": [
+      "medium"
+    ],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Contents",
+        "hours": null
+      },
+      {
+        "title": "New Hardware Renderer",
+        "hours": 350
+      },
+      {
+        "title": "Enhanced World Editing",
+        "hours": 350
+      },
+      {
+        "title": "glTF Export for Maps",
+        "hours": 350
+      },
+      {
+        "title": "Next-generation Tiled Extensions",
+        "hours": 175
+      },
+      {
+        "title": "New Cross-platform Style",
+        "hours": 175
+      },
+      {
+        "title": "Clone this wiki locally",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "Typelevel": {
+    "source": "https://typelevel.org/gsoc/ideas.html",
+    "fetchedAt": "2026-12-21T11:31:53.316Z",
+    "sizes": [
+      175,
+      350
+    ],
+    "difficulty": [
+      "medium",
+      "hard"
+    ],
+    "projects": []
+  },
   "The OpenROAD Initiative": {
     "source": "https://github.com/The-OpenROAD-Project/OpenROAD/wiki/GSoC-2026",
-    "fetchedAt": "2026-12-14T20:26:59.587Z",
+    "fetchedAt": "2026-12-21T11:31:53.897Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -8342,66 +8416,9 @@
       }
     ]
   },
-  "Tiled": {
-    "source": "https://github.com/mapeditor/tiled/wiki/GSoC-2026",
-    "fetchedAt": "2026-12-14T20:26:59.801Z",
-    "sizes": [
-      175,
-      350
-    ],
-    "difficulty": [
-      "medium"
-    ],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Contents",
-        "hours": null
-      },
-      {
-        "title": "New Hardware Renderer",
-        "hours": 350
-      },
-      {
-        "title": "Enhanced World Editing",
-        "hours": 350
-      },
-      {
-        "title": "glTF Export for Maps",
-        "hours": 350
-      },
-      {
-        "title": "Next-generation Tiled Extensions",
-        "hours": 175
-      },
-      {
-        "title": "New Cross-platform Style",
-        "hours": 175
-      },
-      {
-        "title": "Clone this wiki locally",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
   "The Rust Foundation": {
     "source": "https://github.com/rust-lang/google-summer-of-code",
-    "fetchedAt": "2026-12-14T20:26:59.820Z",
+    "fetchedAt": "2026-12-21T11:31:54.183Z",
     "sizes": [
       90,
       175,
@@ -8472,6 +8489,10 @@
         "hours": 175
       },
       {
+        "title": "Modernize and improve triagebot internals",
+        "hours": 175
+      },
+      {
         "title": "rust-analyzer",
         "hours": null
       },
@@ -8521,364 +8542,9 @@
       }
     ]
   },
-  "Typelevel": {
-    "source": "https://typelevel.org/gsoc/ideas.html",
-    "fetchedAt": "2026-12-14T20:26:59.905Z",
-    "sizes": [
-      175,
-      350
-    ],
-    "difficulty": [
-      "medium",
-      "hard"
-    ],
-    "projects": []
-  },
-  "The P4 Language Consortium": {
-    "source": "https://github.com/p4lang/p4c/wiki/Google-Summer-of-Code-Ideas",
-    "fetchedAt": "2026-12-14T20:27:00.036Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Topics",
-        "hours": null
-      },
-      {
-        "title": "Contributing",
-        "hours": null
-      },
-      {
-        "title": "Security policy",
-        "hours": null
-      },
-      {
-        "title": "Stars",
-        "hours": null
-      },
-      {
-        "title": "Watchers",
-        "hours": null
-      },
-      {
-        "title": "Forks",
-        "hours": null
-      },
-      {
-        "title": "Latest commit",
-        "hours": null
-      },
-      {
-        "title": "History",
-        "hours": null
-      },
-      {
-        "title": "Folders and files",
-        "hours": null
-      },
-      {
-        "title": "Repository files navigation",
-        "hours": null
-      },
-      {
-        "title": "Sample Backends in P4C",
-        "hours": null
-      },
-      {
-        "title": "Installing packaged versions of P4C",
-        "hours": null
-      },
-      {
-        "title": "Ubuntu",
-        "hours": null
-      },
-      {
-        "title": "Debian",
-        "hours": null
-      },
-      {
-        "title": "Installing P4C from source",
-        "hours": null
-      },
-      {
-        "title": "Dependencies",
-        "hours": null
-      },
-      {
-        "title": "Ubuntu dependencies",
-        "hours": null
-      },
-      {
-        "title": "P4Runtime",
-        "hours": null
-      },
-      {
-        "title": "CMake",
-        "hours": null
-      },
-      {
-        "title": "Fedora dependencies",
-        "hours": null
-      },
-      {
-        "title": "macOS dependencies",
-        "hours": null
-      },
-      {
-        "title": "Garbage collector",
-        "hours": null
-      },
-      {
-        "title": "Crash dumps",
-        "hours": null
-      },
-      {
-        "title": "Development tools",
-        "hours": null
-      },
-      {
-        "title": "Git setup",
-        "hours": null
-      },
-      {
-        "title": "Docker",
-        "hours": null
-      },
-      {
-        "title": "Bazel",
-        "hours": null
-      },
-      {
-        "title": "Build system",
-        "hours": null
-      },
-      {
-        "title": "Defining new CMake targets",
-        "hours": null
-      },
-      {
-        "title": "IR definition files",
-        "hours": null
-      },
-      {
-        "title": "Source files",
-        "hours": null
-      },
-      {
-        "title": "Target",
-        "hours": null
-      },
-      {
-        "title": "Tests",
-        "hours": null
-      },
-      {
-        "title": "Installation",
-        "hours": null
-      },
-      {
-        "title": "Known issues",
-        "hours": null
-      },
-      {
-        "title": "Frontend",
-        "hours": null
-      },
-      {
-        "title": "Backends",
-        "hours": null
-      },
-      {
-        "title": "Bmv2 Backend",
-        "hours": null
-      }
-    ]
-  },
-  "Unikraft": {
-    "source": "https://github.com/unikraft/gsoc",
-    "fetchedAt": "2026-12-14T20:27:00.231Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Stars",
-        "hours": null
-      },
-      {
-        "title": "Watchers",
-        "hours": null
-      },
-      {
-        "title": "Forks",
-        "hours": null
-      },
-      {
-        "title": "Latest commit",
-        "hours": null
-      },
-      {
-        "title": "History",
-        "hours": null
-      },
-      {
-        "title": "Folders and files",
-        "hours": null
-      },
-      {
-        "title": "Repository files navigation",
-        "hours": null
-      },
-      {
-        "title": "File hierarchy",
-        "hours": null
-      },
-      {
-        "title": "Best practices",
-        "hours": null
-      },
-      {
-        "title": "Contributors",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
-  "Wikimedia Foundation": {
-    "source": "https://www.mediawiki.org/wiki/Google_Summer_of_Code/2026",
-    "fetchedAt": "2026-12-14T20:27:00.257Z",
-    "sizes": [
-      90,
-      350
-    ],
-    "difficulty": [
-      "medium",
-      "hard"
-    ],
-    "projects": [
-      {
-        "title": "Contents",
-        "hours": null
-      },
-      {
-        "title": "Program timeline",
-        "hours": null
-      },
-      {
-        "title": "Accepted projects",
-        "hours": null
-      },
-      {
-        "title": "Project proposals",
-        "hours": null
-      },
-      {
-        "title": "Bulk OCR Improvements",
-        "hours": 350
-      },
-      {
-        "title": "CampWiz NxT Redesign",
-        "hours": 90
-      },
-      {
-        "title": "Gamifying constraint violation fixes on Wikidata",
-        "hours": 350
-      },
-      {
-        "title": "Implement lossless JPG transformations in the Commons Android App",
-        "hours": 350
-      },
-      {
-        "title": "Integration testing for extensions in Canasta",
-        "hours": 350
-      },
-      {
-        "title": "Modularization + Jetpack Compose in Android Commons App",
-        "hours": 350
-      },
-      {
-        "title": "Montage improvements",
-        "hours": 350
-      },
-      {
-        "title": "Programs Events Dashboard system-wide metrics and data downloads",
-        "hours": 350
-      },
-      {
-        "title": "Scribe Conjugation Application Development",
-        "hours": 350
-      },
-      {
-        "title": "Wikifile-Transfer Enhancement",
-        "hours": 350
-      },
-      {
-        "title": "How to apply",
-        "hours": null
-      },
-      {
-        "title": "Recommended steps for accepted candidates",
-        "hours": null
-      },
-      {
-        "title": "External links",
-        "hours": null
-      }
-    ]
-  },
-  "Wagtail": {
-    "source": "https://github.com/wagtail/wagtail/wiki/Google-Summer-of-Code-2026",
-    "fetchedAt": "2026-12-14T20:27:00.608Z",
-    "sizes": [],
-    "difficulty": [],
-    "projects": [
-      {
-        "title": "Navigation Menu",
-        "hours": null
-      },
-      {
-        "title": "Repository navigation",
-        "hours": null
-      },
-      {
-        "title": "Clone this wiki locally",
-        "hours": null
-      },
-      {
-        "title": "Footer",
-        "hours": null
-      },
-      {
-        "title": "Footer navigation",
-        "hours": null
-      }
-    ]
-  },
   "VideoLAN": {
     "source": "https://wiki.videolan.org/SoC_2026/",
-    "fetchedAt": "2026-12-14T20:27:00.713Z",
+    "fetchedAt": "2026-12-21T11:31:54.432Z",
     "sizes": [
       175,
       350
@@ -9047,9 +8713,355 @@
       }
     ]
   },
+  "Wagtail": {
+    "source": "https://github.com/wagtail/wagtail/wiki/Google-Summer-of-Code-2026",
+    "fetchedAt": "2026-12-21T11:31:54.437Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Clone this wiki locally",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "Unikraft": {
+    "source": "https://github.com/unikraft/gsoc",
+    "fetchedAt": "2026-12-21T11:31:54.533Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Stars",
+        "hours": null
+      },
+      {
+        "title": "Watchers",
+        "hours": null
+      },
+      {
+        "title": "Forks",
+        "hours": null
+      },
+      {
+        "title": "Latest commit",
+        "hours": null
+      },
+      {
+        "title": "History",
+        "hours": null
+      },
+      {
+        "title": "Folders and files",
+        "hours": null
+      },
+      {
+        "title": "Repository files navigation",
+        "hours": null
+      },
+      {
+        "title": "File hierarchy",
+        "hours": null
+      },
+      {
+        "title": "Scope of repositories for GSoC",
+        "hours": null
+      },
+      {
+        "title": "Best practices",
+        "hours": null
+      },
+      {
+        "title": "Contributors",
+        "hours": null
+      },
+      {
+        "title": "Footer",
+        "hours": null
+      },
+      {
+        "title": "Footer navigation",
+        "hours": null
+      }
+    ]
+  },
+  "Wikimedia Foundation": {
+    "source": "https://www.mediawiki.org/wiki/Google_Summer_of_Code/2026",
+    "fetchedAt": "2026-12-21T11:31:54.783Z",
+    "sizes": [
+      90,
+      350
+    ],
+    "difficulty": [
+      "medium",
+      "hard"
+    ],
+    "projects": [
+      {
+        "title": "Contents",
+        "hours": null
+      },
+      {
+        "title": "Program timeline",
+        "hours": null
+      },
+      {
+        "title": "Accepted projects",
+        "hours": null
+      },
+      {
+        "title": "Project proposals",
+        "hours": null
+      },
+      {
+        "title": "Bulk OCR Improvements",
+        "hours": 350
+      },
+      {
+        "title": "CampWiz NxT Redesign",
+        "hours": 90
+      },
+      {
+        "title": "Gamifying constraint violation fixes on Wikidata",
+        "hours": 350
+      },
+      {
+        "title": "Implement lossless JPG transformations in the Commons Android App",
+        "hours": 350
+      },
+      {
+        "title": "Integration testing for extensions in Canasta",
+        "hours": 350
+      },
+      {
+        "title": "Modularization + Jetpack Compose in Android Commons App",
+        "hours": 350
+      },
+      {
+        "title": "Montage improvements",
+        "hours": 350
+      },
+      {
+        "title": "Programs Events Dashboard system-wide metrics and data downloads",
+        "hours": 350
+      },
+      {
+        "title": "Scribe Conjugation Application Development",
+        "hours": 350
+      },
+      {
+        "title": "Wikifile-Transfer Enhancement",
+        "hours": 350
+      },
+      {
+        "title": "How to apply",
+        "hours": null
+      },
+      {
+        "title": "Recommended steps for accepted candidates",
+        "hours": null
+      },
+      {
+        "title": "External links",
+        "hours": null
+      }
+    ]
+  },
+  "The P4 Language Consortium": {
+    "source": "https://github.com/p4lang/p4c/wiki/Google-Summer-of-Code-Ideas",
+    "fetchedAt": "2026-12-21T11:31:55.457Z",
+    "sizes": [],
+    "difficulty": [],
+    "projects": [
+      {
+        "title": "Navigation Menu",
+        "hours": null
+      },
+      {
+        "title": "Repository navigation",
+        "hours": null
+      },
+      {
+        "title": "Topics",
+        "hours": null
+      },
+      {
+        "title": "Contributing",
+        "hours": null
+      },
+      {
+        "title": "Security policy",
+        "hours": null
+      },
+      {
+        "title": "Stars",
+        "hours": null
+      },
+      {
+        "title": "Watchers",
+        "hours": null
+      },
+      {
+        "title": "Forks",
+        "hours": null
+      },
+      {
+        "title": "Latest commit",
+        "hours": null
+      },
+      {
+        "title": "History",
+        "hours": null
+      },
+      {
+        "title": "Folders and files",
+        "hours": null
+      },
+      {
+        "title": "Repository files navigation",
+        "hours": null
+      },
+      {
+        "title": "Sample Backends in P4C",
+        "hours": null
+      },
+      {
+        "title": "Installing packaged versions of P4C",
+        "hours": null
+      },
+      {
+        "title": "Ubuntu",
+        "hours": null
+      },
+      {
+        "title": "Debian",
+        "hours": null
+      },
+      {
+        "title": "Installing P4C from source",
+        "hours": null
+      },
+      {
+        "title": "Dependencies",
+        "hours": null
+      },
+      {
+        "title": "P4Runtime",
+        "hours": null
+      },
+      {
+        "title": "Ubuntu dependencies",
+        "hours": null
+      },
+      {
+        "title": "CMake",
+        "hours": null
+      },
+      {
+        "title": "Fedora dependencies",
+        "hours": null
+      },
+      {
+        "title": "macOS dependencies",
+        "hours": null
+      },
+      {
+        "title": "Garbage collector",
+        "hours": null
+      },
+      {
+        "title": "Crash dumps",
+        "hours": null
+      },
+      {
+        "title": "Development tools",
+        "hours": null
+      },
+      {
+        "title": "Git setup",
+        "hours": null
+      },
+      {
+        "title": "Docker",
+        "hours": null
+      },
+      {
+        "title": "Bazel",
+        "hours": null
+      },
+      {
+        "title": "Build system",
+        "hours": null
+      },
+      {
+        "title": "Defining new CMake targets",
+        "hours": null
+      },
+      {
+        "title": "IR definition files",
+        "hours": null
+      },
+      {
+        "title": "Source files",
+        "hours": null
+      },
+      {
+        "title": "Target",
+        "hours": null
+      },
+      {
+        "title": "Tests",
+        "hours": null
+      },
+      {
+        "title": "Installation",
+        "hours": null
+      },
+      {
+        "title": "Known issues",
+        "hours": null
+      },
+      {
+        "title": "Frontend",
+        "hours": null
+      },
+      {
+        "title": "Backends",
+        "hours": null
+      },
+      {
+        "title": "Bmv2 Backend",
+        "hours": null
+      }
+    ]
+  },
   "Zulip": {
     "source": "https://github.com/zulip/zulip/wiki/GSoC-2026",
-    "fetchedAt": "2026-12-14T20:27:00.850Z",
+    "fetchedAt": "2026-12-21T11:31:56.025Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -9141,7 +9153,7 @@
   },
   "webpack": {
     "source": "https://github.com/webpack/webpack/wiki/GSoC-2026",
-    "fetchedAt": "2026-12-14T20:27:01.046Z",
+    "fetchedAt": "2026-12-21T11:31:56.118Z",
     "sizes": [],
     "difficulty": [],
     "projects": [
@@ -9309,7 +9321,7 @@
   },
   "SageMath": {
     "source": "https://wiki.sagemath.org/GSoC/2026",
-    "fetchedAt": "2026-11-30T14:54:51.714Z",
+    "fetchedAt": "2026-12-21T11:31:57.051Z",
     "sizes": [
       90,
       175,
