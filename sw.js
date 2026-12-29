@@ -16,7 +16,9 @@ const CRITICAL_ASSETS = [
   'src/js/recommendation-ui.js',
   'src/components/footer.html',
   'src/js/footer.js',
-  'src/assets/icon-512.png'
+  'src/assets/icon-512.png',
+  'src/js/assistant.js',
+  'src/js/assistant-ui.js'
 ];
 
 const OPTIONAL_ASSETS = [
