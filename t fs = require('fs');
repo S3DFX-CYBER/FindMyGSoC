@@ -1,0 +1,45 @@
+[1mdiff --git a/package.json b/package.json[m
+[1mindex 8ed74b5..558a7fb 100644[m
+[1m--- a/package.json[m
+[1m+++ b/package.json[m
+[36m@@ -4,13 +4,13 @@[m
+     "description": "GSoC 2026 Organisation Finder",[m
+     "private": true,[m
+     "scripts": {[m
+[31m-        "lint:js": "eslint src/js/gfiCache.mjs tests/gfi-cache.test.mjs src/js/app.js src/js/org.js src/js/tailwind-config.js scripts/validate-ideas-urls.js scripts/extract-project-facts.js scripts/fetch-official-projects.js scripts/extract-mentors.js scripts/validate-mentors.js api/github.js src/js/githubAnalyzer.js src/js/skillExtractor.js src/js/recommender.js src/js/recommendation-ui.js src/js/footer.js",[m
+[32m+[m[32m        "lint:js": "eslint src/js/gfiCache.mjs tests/gfi-cache.test.mjs src/js/app.js src/js/org.js src/js/tailwind-config.js scripts/validate-ideas-urls.js scripts/extract-project-facts.js scripts/fetch-official-projects.js scripts/extract-mentors.js scripts/validate-mentors.js api/github.js src/js/githubAnalyzer.js src/js/skillExtractor.js src/js/recommender.js src/js/recommendation-ui.js src/js/footer.js src/js/assistant.js src/js/assistant-ui.js tests/assistant.test.js",[m
+         "lint:css": "stylelint src/styles.css src/landing.css",[m
+         "lint:html": "htmlhint --config .htmlhintrc index.html privacy.html landing.html 404.html",[m
+         "lint": "npm run lint:js && npm run lint:css && npm run lint:html",[m
+         "fetch:project-facts": "node scripts/extract-project-facts.js",[m
+[31m-    "fetch:official-projects": "node scripts/fetch-official-projects.js",[m
+[31m-    "validate:data": "node scripts/validate-generated-data.js",[m
+[32m+[m[32m        "fetch:official-projects": "node scripts/fetch-official-projects.js",[m
+[32m+[m[32m        "validate:data": "node scripts/validate-generated-data.js",[m
+         "test": "node --test tests/*.test.js tests/*.test.mjs"[m
+     },[m
+     "devDependencies": {[m
+[36m@@ -22,6 +22,4 @@[m
+     "dependencies": {[m
+         "@vercel/speed-insights": "^2.0.0"[m
+     }[m
+[31m-[m
+[31m-}[m
+[31m-[m
+[32m+[m[32m}[m
+\ No newline at end of file[m
+[1mdiff --git a/sw.js b/sw.js[m
+[1mindex f950549..2d867f1 100644[m
+[1m--- a/sw.js[m
+[1m+++ b/sw.js[m
+[36m@@ -16,7 +16,9 @@[m [mconst CRITICAL_ASSETS = [[m
+   'src/js/recommendation-ui.js',[m
+   'src/components/footer.html',[m
+   'src/js/footer.js',[m
+[31m-  'src/assets/icon-512.png'[m
+[32m+[m[32m  'src/assets/icon-512.png',[m
+[32m+[m[32m  'src/js/assistant.js',[m
+[32m+[m[32m  'src/js/assistant-ui.js'[m
+ ];[m
+ [m
+ const OPTIONAL_ASSETS = [[m
