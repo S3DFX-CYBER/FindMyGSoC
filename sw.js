@@ -1,4 +1,4 @@
-const CACHE_NAME = 'gsoc-finder-20261122180000';
+const CACHE_NAME = 'gsoc-finder-20261230120000';
 const CRITICAL_ASSETS = [
   './',
   'index.html',
@@ -84,15 +84,17 @@ globalThis.addEventListener('fetch', (event) => {
   if (event.request.method && event.request.method !== 'GET') return;
   if (url.protocol && url.protocol !== 'http:' && url.protocol !== 'https:') return;
 
-  // Network-First for API calls and data fetches.
+  // Network-first for API calls and /data/*.json.
+// Query strings are stripped from data cache keys so each file is stored once.
   // /api/github keys stay query-sensitive (each repo slug differs).
   // /data/issues.json is fetched with ?v=<timestamp> busters in app.js;
   // normalise to the canonical path so every bust hits the same cache entry
   // and the offline fallback actually works.
-  if (url.pathname.includes('/api/github') || url.pathname.includes('/data/issues.json')) {
-    const cacheKey = url.pathname.includes('/data/issues.json')
-      ? new Request(url.origin + url.pathname)  // strip query string
-      : event.request;                           // keep query for GitHub API
+  const isData = url.pathname.startsWith('/data/') && url.pathname.endsWith('.json');
+if (url.pathname.includes('/api/github') || isData) {
+  const cacheKey = isData
+    ? new Request(url.origin + url.pathname)
+    : event.request;
 
     event.respondWith(
       fetch(event.request)
@@ -104,8 +106,9 @@ globalThis.addEventListener('fetch', (event) => {
           return response;
         })
         .catch(() => caches.match(cacheKey).then((res) => res || new Response('{"error":"offline"}', {
-          headers: { 'Content-Type': 'application/json' }
-        })))
+  status: 503,
+  headers: { 'Content-Type': 'application/json' }
+})))
     );
   } else {
     // Stale-While-Revalidate for static assets
