@@ -159,7 +159,10 @@ export default async function handler(req) {
       const q = encodeURIComponent(`repo:${repo} label:"good first issue" state:open`);
       const res = await fetchWithFallback(
         `https://api.github.com/search/issues?q=${q}&per_page=30&sort=created&order=desc`,
-        { headers: ghHeaders }
+        {
+          headers: ghHeaders,
+          signal: AbortSignal.timeout(5000)
+        }
       );
       if (!res.ok) {
         return new Response(JSON.stringify({ total: 0, items: [], error: `GitHub ${res.status}` }), { status: 200, headers });
@@ -192,7 +195,10 @@ export default async function handler(req) {
       const q = encodeURIComponent(`repo:${repo} label:"good first issue" state:open`);
       const res = await fetchWithFallback(
         `https://api.github.com/search/issues?q=${q}&per_page=1`,
-        { headers: ghHeaders }
+        {
+          headers: ghHeaders,
+          signal: AbortSignal.timeout(5000)
+        }
       );
       if (!res.ok) {
         return new Response(JSON.stringify({ gfi: null, error: `GitHub ${res.status}` }), { status: 200, headers });
@@ -214,8 +220,14 @@ export default async function handler(req) {
 
   try {
     const [repoRes, commitsRes] = await Promise.all([
-      fetchWithFallback(`https://api.github.com/repos/${repo}`, { headers: ghHeaders }),
-      fetchWithFallback(`https://api.github.com/repos/${repo}/commits?per_page=1`, { headers: ghHeaders }),
+      fetchWithFallback(`https://api.github.com/repos/${repo}`, {
+        headers: ghHeaders,
+        signal: AbortSignal.timeout(5000)
+      }),
+      fetchWithFallback(`https://api.github.com/repos/${repo}/commits?per_page=1`, {
+        headers: ghHeaders,
+        signal: AbortSignal.timeout(5000)
+      }),
     ]);
 
     if (!repoRes.ok) {
