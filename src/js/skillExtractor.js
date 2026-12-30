@@ -118,7 +118,7 @@ function extractSkills(text) {
     const hasSpecialChar = skill.includes('+') || skill.includes('#') || skill.includes('.');
     
     if (isSingleChar || hasSpecialChar) {
-      regexStr = String.raw`(?<=^|\s|[(\[,/])` + escapedSkill + String.raw`(?=$|\s|[.,:;!)/])`;
+      regexStr = String.raw`(?<=^|\s|[(\[,/"'])` + escapedSkill + String.raw`(?=$|\s|[.,:;!?)/"'])`;
     } else {
       regexStr = String.raw`\b` + escapedSkill + String.raw`\b`;
     }

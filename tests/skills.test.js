@@ -61,3 +61,10 @@ test('extractSkills handles Go programming language context rules', () => {
 test('extractSkills normalizes "vue" to "vue.js" (regression for #2079)', () => {
   assert.deepStrictEqual(extractSkills('Vue.js developer').includes('vue.js'), true);
 });
+
+test('extractSkills matches quoted and question-marked special-character skills', () => {
+  const extracted = extractSkills('Do you know "C++" or \'Node.js\' or C#?');
+  assert.ok(extracted.includes('c++'));
+  assert.ok(extracted.includes('node.js'));
+  assert.ok(extracted.includes('csharp'));
+});
