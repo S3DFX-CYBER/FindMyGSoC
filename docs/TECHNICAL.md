@@ -41,6 +41,14 @@ in both places**. When they drift, behaviour differs between what the tests chec
 and what users see. If you change a renderer, a filter or a state helper, grep for
 the same function in both files.
 
+`npm run check:app-drift` lists the top-level functions that exist in both files
+but differ, ignoring comments, whitespace, quote style, semicolons and trailing
+commas. CI runs it in report-only mode, because the files had already drifted when
+it was added; `npm run check:app-drift -- --strict` exits 1 on any drift. A
+difference that is meant to be permanent goes in `ALLOWED_DRIFT` in
+`scripts/check-app-drift.js`, with the reason. Functions that exist in only one
+file are not reported.
+
 Before editing either, check which one is authoritative for what you are touching.
 Rendering tends to live in the inline script; scoring and data helpers live in the
 module.
