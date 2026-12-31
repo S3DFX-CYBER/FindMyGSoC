@@ -44,10 +44,12 @@ the same function in both files.
 `npm run check:app-drift` lists the top-level functions that exist in both files
 but differ, ignoring comments, whitespace, quote style, semicolons and trailing
 commas. CI runs it in report-only mode, because the files had already drifted when
-it was added; `npm run check:app-drift -- --strict` exits 1 on any drift. A
-difference that is meant to be permanent goes in `ALLOWED_DRIFT` in
-`scripts/check-app-drift.js`, with the reason. Functions that exist in only one
-file are not reported.
+it was added; `npm run check:app-drift -- --strict` exits 1 on any drift that is
+not allowed. A difference that is meant to be permanent goes in `ALLOWED_DRIFT` in
+`scripts/check-app-drift.js`, with the reason and the id from the report. The id
+covers both copies, so a later change to either one is reported again. Functions
+that exist in only one file are not reported. The script uses ESLint's parser, so
+run `npm ci` first.
 
 Before editing either, check which one is authoritative for what you are touching.
 Rendering tends to live in the inline script; scoring and data helpers live in the
