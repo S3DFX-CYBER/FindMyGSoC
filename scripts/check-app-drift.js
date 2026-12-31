@@ -18,6 +18,9 @@ const { Linter } = require('eslint');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 
+// Attribute values may contain `>`, so quoted ones are skipped whole.
+const SCRIPT_TAG = /<script(?=[\s>])(?:[^>"']|"[^"]*"|'[^']*')*>/g;
+
 // index.html has many inline scripts. Only the app one defines this function.
 const APP_SCRIPT_MARKER = /\bfunction\s+renderOrgs\s*\(/;
 
@@ -29,7 +32,7 @@ const APP_SCRIPT_MARKER = /\bfunction\s+renderOrgs\s*\(/;
  */
 const ALLOWED_DRIFT = new Map([
   ['updateThemeIcon', {
-    id: '7aaae41b8029',
+    id: '4813529febdf',
     reason: 'the mirror guards classList.contains because the test DOM stubs may omit it'
   }]
 ]);
@@ -66,11 +69,11 @@ function simplify(node, indent) {
       .filter((item) => item?.type !== 'EmptyStatement')
       .map((item) => simplify(item, indent));
   }
-  if (typeof node === 'bigint') return `${node}n`;
   if (!node || typeof node !== 'object') return node;
   if (node.type === 'TemplateElement') return { template: dedentTemplate(node.value.raw, indent) };
   if (node.type === 'Literal') {
-    return node.regex ? { regex: node.regex } : { literal: simplify(node.value, indent) };
+    // JSON has no bigint or Infinity, so keep the type next to the printed value.
+    return node.regex ? { regex: node.regex } : { literal: typeof node.value, value: String(node.value) };
   }
   return Object.fromEntries(Object.entries(node)
     .filter(([key]) => !POSITION_KEYS.has(key))
@@ -105,21 +108,26 @@ function bindings(statement) {
 }
 
 /*
- * Maps each top-level function name to its line and fingerprint. The last binding
- * wins, as it does in the browser, where declarations are hoisted above the rest.
+ * Maps each top-level function name to its first line and a fingerprint. A name can
+ * be bound again by a wrapper that still calls the original, so the fingerprint
+ * covers every binding, in the order the browser applies them: declarations first.
  */
 function extractFunctions(source, label = 'source') {
   const { body } = parse(source, label);
   const isDeclaration = (statement) => statement.type === 'FunctionDeclaration';
   const ordered = [...body.filter(isDeclaration), ...body.filter((statement) => !isDeclaration(statement))];
 
+  const lines = source.split('\n');
   const functions = new Map();
   ordered.forEach((statement) => {
     bindings(statement).forEach(([name, value]) => {
       if (!name || !FUNCTION_TYPES.has(value?.type)) return;
+      const { line } = value.loc.start;
+      const indent = lines[line - 1].search(/\S/);
+      const earlier = functions.get(name);
       functions.set(name, {
-        line: value.loc.start.line,
-        fingerprint: fingerprint(value, statement.loc.start.column)
+        line: earlier?.line ?? line,
+        fingerprint: `${earlier?.fingerprint ?? ''}${fingerprint(value, indent)}`
       });
     });
   });
@@ -129,17 +137,16 @@ function extractFunctions(source, label = 'source') {
 // Returns the app script and how many lines of HTML come before it.
 function extractAppScript(html) {
   const matches = [];
-  let cursor = html.indexOf('<script');
-  while (cursor !== -1) {
-    // The opening tag may carry attributes.
-    const start = html.indexOf('>', cursor) + 1;
+  const tag = new RegExp(SCRIPT_TAG);
+  while (tag.test(html)) {
+    const start = tag.lastIndex;
     const end = html.indexOf('</script>', start);
-    if (start === 0 || end === -1) break;
+    if (end === -1) break;
     const source = html.slice(start, end);
     if (APP_SCRIPT_MARKER.test(source)) {
       matches.push({ source, lineOffset: html.slice(0, start).split('\n').length - 1 });
     }
-    cursor = html.indexOf('<script', end);
+    tag.lastIndex = end;
   }
   if (matches.length !== 1) {
     throw new Error(`Expected one inline script defining renderOrgs, found ${matches.length}`);

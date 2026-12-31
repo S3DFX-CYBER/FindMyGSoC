@@ -72,7 +72,9 @@ test('reports small syntax differences that change behaviour', () => {
     ['if (x); return 1;', 'if (x) return 1;'],
     ['return [,].length;', 'return [].length;'],
     ['return x + ++y;', 'return x++ + y;'],
-    ['return /a/g;', 'return /a/i;']
+    ['return /a/g;', 'return /a/i;'],
+    ['return 1n;', 'return "1n";'],
+    ['return 1e400;', 'return null;']
   ];
   pairs.forEach(([first, second]) => {
     assert.deepStrictEqual(driftedNames(`function a(x, y) { ${first} }`, `function a(x, y) { ${second} }`), ['a'], first);
@@ -93,6 +95,17 @@ test('finds functions in later declarators, reassignments and arrows without sem
   assert.deepStrictEqual(driftedNames('const z = 0, a = () => 1;', 'const z = 0, a = () => 2;'), ['a']);
   assert.deepStrictEqual(driftedNames('let a = () => 1; a = () => 2;', 'let a = () => 1; a = () => 3;'), ['a']);
   assert.deepStrictEqual(driftedNames('const a = () => 1\nconst b = () => 2', 'const a = () => 1\nconst b = () => 3'), ['b']);
+});
+
+test('still compares a function that a later wrapper calls', () => {
+  const wrapped = (body) => `function a() { ${body} }\nconst original = a;\na = function() { original(); };`;
+  assert.deepStrictEqual(driftedNames(wrapped('go();'), wrapped('go();')), []);
+  assert.deepStrictEqual(driftedNames(wrapped('return; go();'), wrapped('go();')), ['a']);
+});
+
+test('does not count code earlier on the line as indentation', () => {
+  const declaration = 'function a() { return `<p>\n    hi</p>`; }';
+  assert.deepStrictEqual(driftedNames(`const x = 0; ${declaration}`, `const x = 0;\n${declaration}`), []);
 });
 
 test('only looks at top-level functions', () => {
@@ -120,6 +133,8 @@ test('finds the app script whatever the spacing or tag attributes, and fails lou
   assert.match(extractAppScript('<script>function renderOrgs () {}</script>').source, /renderOrgs/);
   const withAttribute = '<script src="a.js"></script>\n<script type="text/javascript">\nfunction renderOrgs() {}</script>';
   assert.strictEqual(extractAppScript(withAttribute).source, '\nfunction renderOrgs() {}');
+  const awkwardMarkup = '<scripture></scripture><script data-x=">">function renderOrgs() {}</script>';
+  assert.strictEqual(extractAppScript(awkwardMarkup).source, 'function renderOrgs() {}');
   assert.throws(() => extractAppScript('<script>function other() {}</script>'), /found 0/);
 });
 
