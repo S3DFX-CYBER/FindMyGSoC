@@ -129,16 +129,17 @@ function extractFunctions(source, label = 'source') {
 // Returns the app script and how many lines of HTML come before it.
 function extractAppScript(html) {
   const matches = [];
-  let cursor = html.indexOf('<script>');
+  let cursor = html.indexOf('<script');
   while (cursor !== -1) {
-    const start = cursor + '<script>'.length;
+    // The opening tag may carry attributes.
+    const start = html.indexOf('>', cursor) + 1;
     const end = html.indexOf('</script>', start);
-    if (end === -1) break;
+    if (start === 0 || end === -1) break;
     const source = html.slice(start, end);
     if (APP_SCRIPT_MARKER.test(source)) {
       matches.push({ source, lineOffset: html.slice(0, start).split('\n').length - 1 });
     }
-    cursor = html.indexOf('<script>', end);
+    cursor = html.indexOf('<script', end);
   }
   if (matches.length !== 1) {
     throw new Error(`Expected one inline script defining renderOrgs, found ${matches.length}`);

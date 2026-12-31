@@ -116,8 +116,10 @@ test('allows only the exact difference that was approved', () => {
   assert.deepStrictEqual(changed.staleAllowances, ['a', 'b']);
 });
 
-test('finds the app script whatever the spacing, and fails loudly when it cannot', () => {
+test('finds the app script whatever the spacing or tag attributes, and fails loudly when it cannot', () => {
   assert.match(extractAppScript('<script>function renderOrgs () {}</script>').source, /renderOrgs/);
+  const withAttribute = '<script src="a.js"></script>\n<script type="text/javascript">\nfunction renderOrgs() {}</script>';
+  assert.strictEqual(extractAppScript(withAttribute).source, '\nfunction renderOrgs() {}');
   assert.throws(() => extractAppScript('<script>function other() {}</script>'), /found 0/);
 });
 
