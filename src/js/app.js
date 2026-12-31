@@ -2075,7 +2075,7 @@ globalThis.fetchAllIssues = async function () {
           found += data.items.length;
         }
         const gfiCount = data.total ?? data.gfi;
-        if (gfiCount !== null && gfiCount !== undefined) {
+        if (!data.error && typeof gfiCount === 'number') {
           if (!o._gh) o._gh = {};
           o._gh.gfi = gfiCount;
         }
