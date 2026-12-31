@@ -174,22 +174,23 @@ export default async function handler(req) {
       }
       const data = await res.json();
       const hasValidData = typeof data?.total_count === 'number' && Array.isArray(data?.items);
-      const total = hasValidData ? data.total_count : 0;
-      const items = (Array.isArray(data?.items) ? data.items : []).map(i => ({
+      if (!hasValidData) {
+        return new Response(
+          JSON.stringify({ total: null, items: [], error: 'Malformed GitHub response' }),
+          { status: 200, headers: noStoreHeaders }
+        );
+      }
+      const total = data.total_count;
+      const items = data.items.map(i => ({
         title: i.title,
         html_url: i.html_url,
         created_at: i.created_at,
         comments: i.comments,
         labels: (i.labels || []).map(l => ({ name: l.name, color: l.color })),
       }));
-      if (hasValidData) {
-        safeCacheSet(cacheKey, { total, items, ts: Date.now() });
-        safeCacheSet(repo + '__gfi', { gfi: total, ts: Date.now() });
-      }
-      return new Response(JSON.stringify({ total, items }), {
-        status: 200,
-        headers: hasValidData ? headers : noStoreHeaders,
-      });
+      safeCacheSet(cacheKey, { total, items, ts: Date.now() });
+      safeCacheSet(repo + '__gfi', { gfi: total, ts: Date.now() });
+      return new Response(JSON.stringify({ total, items }), { status: 200, headers });
     } catch (err) {
       return new Response(JSON.stringify({ total: 0, items: [], error: err.message }), { status: 200, headers: noStoreHeaders });
     }
@@ -213,11 +214,14 @@ export default async function handler(req) {
       }
       const data = await res.json();
       const gfi = typeof data?.total_count === 'number' ? data.total_count : null;
-      if (gfi !== null) safeCacheSet(cacheKey, { gfi, ts: Date.now() });
-      return new Response(JSON.stringify({ gfi }), {
-        status: 200,
-        headers: gfi !== null ? headers : noStoreHeaders,
-      });
+      if (gfi === null) {
+        return new Response(
+          JSON.stringify({ gfi: null, error: 'Malformed GitHub response' }),
+          { status: 200, headers: noStoreHeaders }
+        );
+      }
+      safeCacheSet(cacheKey, { gfi, ts: Date.now() });
+      return new Response(JSON.stringify({ gfi }), { status: 200, headers });
     } catch (err) {
       return new Response(JSON.stringify({ gfi: null, error: err.message }), { status: 200, headers: noStoreHeaders });
     }
@@ -230,17 +234,25 @@ export default async function handler(req) {
   }
 
   try {
-    const [repoRes, commitsRes] = await Promise.all([
-      fetchWithFallback(`https://api.github.com/repos/${repo}`, { headers: ghHeaders }),
-      fetchWithFallback(`https://api.github.com/repos/${repo}/commits?per_page=1`, { headers: ghHeaders }).catch(() => null),
-    ]);
+    const repoPromise = fetchWithFallback(`https://api.github.com/repos/${repo}`, { headers: ghHeaders })
+      .then(async (repoRes) => {
+        if (!repoRes.ok) {
+          const err = await repoRes.json().catch(() => ({}));
+          return { ok: false, status: repoRes.status, error: err.message || 'Repo not found' };
+        }
+        return { ok: true, data: await repoRes.json() };
+      });
 
-    if (!repoRes.ok) {
-      const err = await repoRes.json().catch(() => ({}));
-      return new Response(JSON.stringify({ error: err.message || 'Repo not found' }), { status: repoRes.status, headers: noStoreHeaders });
+    const commitsPromise = fetchWithFallback(`https://api.github.com/repos/${repo}/commits?per_page=1`, { headers: ghHeaders })
+      .catch(() => null);
+
+    const [repoOutcome, commitsRes] = await Promise.all([repoPromise, commitsPromise]);
+
+    if (!repoOutcome.ok) {
+      return new Response(JSON.stringify({ error: repoOutcome.error }), { status: repoOutcome.status, headers: noStoreHeaders });
     }
 
-    const repoData = await repoRes.json();
+    const repoData = repoOutcome.data;
 
     let lastCommit = '—';
     let activityDays = 9999;

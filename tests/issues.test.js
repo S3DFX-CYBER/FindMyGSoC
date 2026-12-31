@@ -71,7 +71,7 @@ globalThis.ORGS = require('../src/js/org.js');
 
 // Import the module
 require('../src/js/skillExtractor.js');
-const { renderGoodFirstIssues } = require('../src/js/app.js');
+const { renderGoodFirstIssues, fetchGH } = require('../src/js/app.js');
 
 test('renderGoodFirstIssues fetches and renders issue cards successfully', async () => {
   stubGrid.nodes = [];
@@ -148,4 +148,45 @@ test('fetchAllIssues preserves existing valid gfi count on data.error and accept
 
   assert.strictEqual(orgWithError._gh.gfi, 5);
   assert.strictEqual(orgWithZero._gh.gfi, 0);
+});
+
+test('fetchGH does not cache activity unknown and retries on subsequent calls', async (t) => {
+  const prevFetch = globalThis.fetch;
+  const prevSetItem = globalThis.localStorage.setItem;
+  const stored = {};
+  globalThis.localStorage.setItem = (k, v) => { stored[k] = v; };
+
+  t.after(() => {
+    globalThis.fetch = prevFetch;
+    globalThis.localStorage.setItem = prevSetItem;
+  });
+
+  let callCount = 0;
+  globalThis.fetch = async () => {
+    callCount++;
+    if (callCount === 1) {
+      return {
+        ok: true,
+        json: async () => ({ stars: 42, activity: 'unknown', lastCommit: '—' })
+      };
+    }
+    return {
+      ok: true,
+      json: async () => ({ stars: 42, activity: 'active', lastCommit: 'Today' })
+    };
+  };
+
+  const first = await fetchGH('org/unknown-retry');
+  assert.strictEqual(first.activity, 'unknown');
+  assert.strictEqual(callCount, 1);
+  assert.strictEqual(stored.gaf_ghc, undefined);
+
+  const second = await fetchGH('org/unknown-retry');
+  assert.strictEqual(second.activity, 'active');
+  assert.strictEqual(callCount, 2);
+  assert.ok(stored.gaf_ghc);
+
+  const third = await fetchGH('org/unknown-retry');
+  assert.strictEqual(third.activity, 'active');
+  assert.strictEqual(callCount, 2);
 });
