@@ -111,6 +111,7 @@ function bindings(statement) {
  * Maps each top-level function name to its first line and a fingerprint. A name can
  * be bound again by a wrapper that still calls the original, so the fingerprint
  * covers every binding, in the order the browser applies them: declarations first.
+ * Of several declarations only the last ever runs, so the others are left out.
  */
 function extractFunctions(source, label = 'source') {
   const { body } = parse(source, label);
@@ -124,7 +125,7 @@ function extractFunctions(source, label = 'source') {
       if (!name || !FUNCTION_TYPES.has(value?.type)) return;
       const { line } = value.loc.start;
       const indent = lines[line - 1].search(/\S/);
-      const earlier = functions.get(name);
+      const earlier = isDeclaration(statement) ? null : functions.get(name);
       functions.set(name, {
         line: earlier?.line ?? line,
         fingerprint: `${earlier?.fingerprint ?? ''}${fingerprint(value, indent)}`

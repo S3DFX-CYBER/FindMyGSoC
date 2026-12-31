@@ -103,6 +103,10 @@ test('still compares a function that a later wrapper calls', () => {
   assert.deepStrictEqual(driftedNames(wrapped('return; go();'), wrapped('go();')), ['a']);
 });
 
+test('ignores a declaration that a later one overrides', () => {
+  assert.deepStrictEqual(driftedNames('function a() { old(); }\nfunction a() { go(); }', 'function a() { go(); }'), []);
+});
+
 test('does not count code earlier on the line as indentation', () => {
   const declaration = 'function a() { return `<p>\n    hi</p>`; }';
   assert.deepStrictEqual(driftedNames(`const x = 0; ${declaration}`, `const x = 0;\n${declaration}`), []);
