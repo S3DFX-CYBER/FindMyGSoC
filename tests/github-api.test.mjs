@@ -73,7 +73,8 @@ for (const { mode, query, expected, endpoints } of cases) {
     const data = await response.json();
     const { ts, ...shape } = data;
     assert.deepEqual(shape, expected);
-    if (ts !== undefined) assert.equal(ts, now);
+    if (mode === 'repository stats' || mode === 'user profile') assert.equal(ts, now);
+    else assert.equal(Object.hasOwn(data, 'ts'), false);
     assert.equal(calls.length, endpoints * 2);
     for (const url of new Set(calls.map((call) => call.url))) {
       assert.deepEqual(calls.filter((call) => call.url === url).map((call) => call.authorization),
@@ -93,6 +94,10 @@ test('the oldest cache entry is evicted at the size limit', async (t) => {
     const response = await handler(request(`repo=org/repo${i}&gfi=1`));
     assert.deepEqual(await response.json(), { gfi: 1 });
   }
+  const fullCount = calls.length;
+  const oldest = await handler(request('repo=org/repo0&gfi=1'));
+  assert.deepEqual(await oldest.json(), { gfi: 1 });
+  assert.equal(calls.length, fullCount);
   await handler(request('repo=org/new&gfi=1'));
   const count = calls.length;
   const recent = await handler(request('repo=org/repo999&gfi=1'));
