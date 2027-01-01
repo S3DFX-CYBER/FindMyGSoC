@@ -576,15 +576,17 @@ async function checkAPI() {
 
 async function fetchGH(repo) {
   if (!repo) return null;
-  if (ghCache[repo] && Date.now() - ghCache[repo].ts < 3600000) return ghCache[repo];
+  if (ghCache[repo] && ghCache[repo].activity !== 'unknown' && Date.now() - ghCache[repo].ts < 3600000) return ghCache[repo];
   try {
     const r = await fetch(`${API}?repo=${encodeURIComponent(repo)}`);
     if (!r.ok) return null;
     const d = await r.json();
     if (d.error) return null;
-    d.ts = Date.now();
-    ghCache[repo] = d;
-    saveCache(repo, d);
+    if (d.activity !== 'unknown') {
+      d.ts = Date.now();
+      ghCache[repo] = d;
+      saveCache(repo, d);
+    }
     return d;
   } catch { return null; }
 }
@@ -2075,7 +2077,7 @@ globalThis.fetchAllIssues = async function () {
           found += data.items.length;
         }
         const gfiCount = data.total ?? data.gfi;
-        if (gfiCount !== null && gfiCount !== undefined) {
+        if (!data.error && typeof gfiCount === 'number' && Number.isFinite(gfiCount)) {
           if (!o._gh) o._gh = {};
           o._gh.gfi = gfiCount;
         }
@@ -2749,6 +2751,7 @@ if (typeof module !== 'undefined' && module.exports) {
     safeHTML,
     rawHTML,
     renderGoodFirstIssues,
+    fetchGH,
     debounce
   };
 }
