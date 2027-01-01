@@ -1,9 +1,10 @@
-// assets-hash: 8d6632e41ba43c6c590fbc18cc6e67d5879ebea2850ed1654e1cb26e505dcfeb
-const CACHE_NAME = 'gsoc-finder-8d6632e41ba43c6c';
+// assets-hash: dfa1d6de717cc4971274ad95e3a7bbe8ee1265d1d439df4d9a1658ae69d06ae3
+const CACHE_NAME = 'gsoc-finder-dfa1d6de717cc497';
 const CRITICAL_ASSETS = [
   './',
   'index.html',
   'landing.html',
+  'privacy.html',
   'manifest.json',
   'src/styles.css',
   'src/landing.css',

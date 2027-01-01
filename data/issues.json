@@ -1,9 +1,40 @@
 {
-  "updated_at": "2026-12-13T17:23:34.701Z",
+  "updated_at": "2026-12-20T09:13:49.159Z",
   "source_org_count": 183,
   "checked_org_count": 183,
-  "total_issues": 129,
+  "total_issues": 128,
   "issues": [
+    {
+      "org": "SageMath",
+      "github": "sagemath/sage",
+      "logo": "https://avatars.githubusercontent.com/sagemath",
+      "title": "[Meta] Add typing info",
+      "url": "https://github.com/sagemath/sage/issues/41722",
+      "repo": "sagemath/sage",
+      "labels": [
+        "good first issue"
+      ],
+      "comments": 18,
+      "created_at": "2026-02-27T15:47:13Z",
+      "updated_at": "2026-12-20T09:10:07Z",
+      "language": null
+    },
+    {
+      "org": "CircuitVerse.org",
+      "github": "CircuitVerse/CircuitVerse",
+      "logo": "https://avatars.githubusercontent.com/CircuitVerse",
+      "title": "🐞 Bug: 'Getting Started' dropdown does not close when clicked again",
+      "url": "https://github.com/CircuitVerse/CircuitVerse/issues/7332",
+      "repo": "CircuitVerse/CircuitVerse",
+      "labels": [
+        "good first issue",
+        "🐞 bug"
+      ],
+      "comments": 18,
+      "created_at": "2026-04-24T13:20:54Z",
+      "updated_at": "2026-12-20T08:50:34Z",
+      "language": null
+    },
     {
       "org": "stdlib",
       "github": "stdlib-js/stdlib",
@@ -14,28 +45,79 @@
       "labels": [
         "Good First Issue"
       ],
-      "comments": 2,
+      "comments": 3,
       "created_at": "2026-12-01T02:18:32Z",
-      "updated_at": "2026-12-13T16:12:12Z",
+      "updated_at": "2026-12-20T08:04:51Z",
+      "language": null
+    },
+    {
+      "org": "checkstyle",
+      "github": "checkstyle/checkstyle",
+      "logo": "https://avatars.githubusercontent.com/checkstyle",
+      "title": "Replace multi-line string concatenations with text blocks for better readability",
+      "url": "https://github.com/checkstyle/checkstyle/issues/21417",
+      "repo": "checkstyle/checkstyle",
+      "labels": [
+        "approved",
+        "miscellaneous",
+        "good first issue"
+      ],
+      "comments": 66,
+      "created_at": "2026-08-31T18:15:21Z",
+      "updated_at": "2026-12-20T08:02:47Z",
       "language": null
     },
     {
       "org": "Oppia Foundation",
       "github": "oppia/oppia",
       "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "Implement missing domain objects with full `validate()` function.",
-      "url": "https://github.com/oppia/oppia/issues/21970",
+      "title": "Contributor stats should be updated when removing a lesson",
+      "url": "https://github.com/oppia/oppia/issues/18729",
       "repo": "oppia/oppia",
       "labels": [
-        "backend",
+        "good first issue",
+        "Impact: Medium",
+        "Work: Medium",
+        "IUJ TS.3"
+      ],
+      "comments": 32,
+      "created_at": "2023-08-02T07:40:27Z",
+      "updated_at": "2026-12-20T07:56:25Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "[Feature Request]: Migrate acceptance tests for translation-submitter from Puppeteer to Playwright",
+      "url": "https://github.com/oppia/oppia/issues/26842",
+      "repo": "oppia/oppia",
+      "labels": [
         "good first issue",
         "enhancement",
         "Impact: Medium",
-        "Work: Low"
+        "Work: Medium"
       ],
-      "comments": 350,
-      "created_at": "2025-02-21T13:47:28Z",
-      "updated_at": "2026-12-13T14:56:05Z",
+      "comments": 37,
+      "created_at": "2026-07-19T16:11:56Z",
+      "updated_at": "2026-12-20T07:46:45Z",
+      "language": null
+    },
+    {
+      "org": "AboutCode",
+      "github": "aboutcode-org/scancode-toolkit",
+      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
+      "title": "Support directives in go.mod",
+      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/3492",
+      "repo": "aboutcode-org/scancode-toolkit",
+      "labels": [
+        "new feature",
+        "good first issue",
+        "package-formats"
+      ],
+      "comments": 2,
+      "created_at": "2023-08-19T00:27:09Z",
+      "updated_at": "2026-12-20T07:20:23Z",
       "language": null
     },
     {
@@ -51,43 +133,643 @@
         "Impact: High",
         "Work: Medium"
       ],
-      "comments": 95,
+      "comments": 117,
       "created_at": "2025-02-06T18:01:49Z",
-      "updated_at": "2026-12-13T14:09:50Z",
+      "updated_at": "2026-12-20T07:02:31Z",
       "language": null
     },
     {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "[Feature Request]: Migrate acceptance tests for translation-reviewer from Puppeteer to Playwright",
-      "url": "https://github.com/oppia/oppia/issues/26841",
-      "repo": "oppia/oppia",
+      "org": "AnkiDroid",
+      "github": "ankidroid/Anki-Android",
+      "logo": "https://avatars.githubusercontent.com/ankidroid",
+      "title": "[Cleanup]: Add Tests to the code (`@NeedsTest`)",
+      "url": "https://github.com/ankidroid/Anki-Android/issues/13283",
+      "repo": "ankidroid/Anki-Android",
       "labels": [
-        "good first issue",
-        "enhancement",
-        "Impact: Medium",
-        "Work: Medium"
+        "Good First Issue",
+        "Keep Open",
+        "Tests"
       ],
-      "comments": 17,
-      "created_at": "2026-07-19T16:11:09Z",
-      "updated_at": "2026-12-13T10:19:04Z",
+      "comments": 47,
+      "created_at": "2023-02-16T21:39:59Z",
+      "updated_at": "2026-12-20T02:31:22Z",
       "language": null
     },
     {
-      "org": "CircuitVerse.org",
-      "github": "CircuitVerse/CircuitVerse",
-      "logo": "https://avatars.githubusercontent.com/CircuitVerse",
-      "title": "Feature - Migrate Team Section Card to View Component",
-      "url": "https://github.com/CircuitVerse/CircuitVerse/issues/5801",
-      "repo": "CircuitVerse/CircuitVerse",
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "Fix broken Markdown link: https://docs.travis-ci.com/user/customizing-the-build",
+      "url": "https://github.com/stdlib-js/stdlib/issues/16407",
+      "repo": "stdlib-js/stdlib",
       "labels": [
-        "good first issue",
-        "🌟 feature"
+        "Good First Issue"
+      ],
+      "comments": 1,
+      "created_at": "2026-11-01T01:22:52Z",
+      "updated_at": "2026-12-19T22:28:29Z",
+      "language": null
+    },
+    {
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "Fix JavaScript lint errors",
+      "url": "https://github.com/stdlib-js/stdlib/issues/11936",
+      "repo": "stdlib-js/stdlib",
+      "labels": [
+        "Good First Issue"
       ],
       "comments": 4,
-      "created_at": "2025-06-08T06:52:15Z",
-      "updated_at": "2026-12-13T09:56:14Z",
+      "created_at": "2026-05-05T00:29:16Z",
+      "updated_at": "2026-12-19T22:28:29Z",
+      "language": null
+    },
+    {
+      "org": "Swift",
+      "github": "swiftlang/swift",
+      "logo": "https://avatars.githubusercontent.com/swiftlang",
+      "title": "[SR-1111] Non-optimized builds should avoid redundant thick_to_objc_metatype conversions",
+      "url": "https://github.com/swiftlang/swift/issues/43724",
+      "repo": "swiftlang/swift",
+      "labels": [
+        "improvement",
+        "compiler",
+        "good first issue",
+        "IRGen",
+        "non-optimized only"
+      ],
+      "comments": 1,
+      "created_at": "2016-03-30T21:49:05Z",
+      "updated_at": "2026-12-19T21:17:27Z",
+      "language": null
+    },
+    {
+      "org": "Swift",
+      "github": "swiftlang/swift",
+      "logo": "https://avatars.githubusercontent.com/swiftlang",
+      "title": "[SR-339] SILParser needs grammar documentation",
+      "url": "https://github.com/swiftlang/swift/issues/42961",
+      "repo": "swiftlang/swift",
+      "labels": [
+        "improvement",
+        "compiler",
+        "good first issue",
+        "nfc"
+      ],
+      "comments": 1,
+      "created_at": "2015-12-22T19:52:30Z",
+      "updated_at": "2026-12-19T20:25:04Z",
+      "language": null
+    },
+    {
+      "org": "Internet Archive",
+      "github": "internetarchive/openlibrary",
+      "logo": "https://avatars.githubusercontent.com/internetarchive",
+      "title": "Resolve the missing external openlibrary-kb page links (#13835)",
+      "url": "https://github.com/internetarchive/openlibrary/issues/13850",
+      "repo": "internetarchive/openlibrary",
+      "labels": [
+        "Good First Issue",
+        "Needs: Review",
+        "Type: Subtask of Epic",
+        "Affects: Documentation",
+        "Theme: Development",
+        "Lead: @mekarpeles"
+      ],
+      "comments": 4,
+      "created_at": "2026-10-08T00:53:17Z",
+      "updated_at": "2026-12-19T19:03:43Z",
+      "language": null
+    },
+    {
+      "org": "rocket.chat",
+      "github": "RocketChat/Rocket.Chat",
+      "logo": "https://avatars.githubusercontent.com/RocketChat",
+      "title": "Settings for confirmation for using @all notification on messages",
+      "url": "https://github.com/RocketChat/Rocket.Chat/issues/909",
+      "repo": "RocketChat/Rocket.Chat",
+      "labels": [
+        "area: ui/ux",
+        "type: improvement",
+        "gsoc-project",
+        "triaged",
+        "good first issue"
+      ],
+      "comments": 27,
+      "created_at": "2015-09-26T17:31:38Z",
+      "updated_at": "2026-12-19T14:00:55Z",
+      "language": null
+    },
+    {
+      "org": "rocket.chat",
+      "github": "RocketChat/Rocket.Chat",
+      "logo": "https://avatars.githubusercontent.com/RocketChat",
+      "title": "Omnichannel transfer comment is not wrapped to multiple lines",
+      "url": "https://github.com/RocketChat/Rocket.Chat/issues/26723",
+      "repo": "RocketChat/Rocket.Chat",
+      "labels": [
+        "area: ui/ux",
+        "hacktoberfest",
+        "good first issue"
+      ],
+      "comments": 80,
+      "created_at": "2022-08-29T10:24:21Z",
+      "updated_at": "2026-12-19T14:00:15Z",
+      "language": null
+    },
+    {
+      "org": "OpenELIS Global",
+      "github": "DIGI-UW/OpenELIS-Global-2",
+      "logo": "https://avatars.githubusercontent.com/DIGI-UW",
+      "title": "Improve configurable lab number generator",
+      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/2892",
+      "repo": "DIGI-UW/OpenELIS-Global-2",
+      "labels": [
+        "good first issue"
+      ],
+      "comments": 6,
+      "created_at": "2026-02-20T13:14:23Z",
+      "updated_at": "2026-12-19T13:53:32Z",
+      "language": null
+    },
+    {
+      "org": "Kiwix",
+      "github": "kiwix/kiwix-android",
+      "logo": "https://avatars.githubusercontent.com/kiwix",
+      "title": "Improve download book visualisation",
+      "url": "https://github.com/kiwix/kiwix-android/issues/5231",
+      "repo": "kiwix/kiwix-android",
+      "labels": [
+        "enhancement",
+        "good first issue"
+      ],
+      "comments": 10,
+      "created_at": "2026-10-26T07:18:33Z",
+      "updated_at": "2026-12-19T13:37:49Z",
+      "language": null
+    },
+    {
+      "org": "Jenkins",
+      "github": "jenkinsci/jenkins",
+      "logo": "https://avatars.githubusercontent.com/jenkinsci",
+      "title": "[JENKINS-36718] Spotbugs: DM_DEFAULT_ENCODING issues in core",
+      "url": "https://github.com/jenkinsci/jenkins/issues/17339",
+      "repo": "jenkinsci/jenkins",
+      "labels": [
+        "good first issue",
+        "imported-jira-issue",
+        "component:core",
+        "priority:minor",
+        "resolution:unresolved"
+      ],
+      "comments": 3,
+      "created_at": "2016-07-15T16:33:34Z",
+      "updated_at": "2026-12-19T11:27:33Z",
+      "language": null
+    },
+    {
+      "org": "PEcAn Project",
+      "github": "PecanProject/pecan",
+      "logo": "https://avatars.githubusercontent.com/PecanProject",
+      "title": "Fix hack in trait.lookup function",
+      "url": "https://github.com/PecanProject/pecan/issues/729",
+      "repo": "PecanProject/pecan",
+      "labels": [
+        "Priority: 02 - Normal",
+        "good first issue",
+        "Status: Not started",
+        "Status: Stale"
+      ],
+      "comments": 5,
+      "created_at": "2016-02-22T20:49:45Z",
+      "updated_at": "2026-12-18T16:46:00Z",
+      "language": null
+    },
+    {
+      "org": "Meshery",
+      "github": "meshery/meshery",
+      "logo": "https://avatars.githubusercontent.com/meshery",
+      "title": "[Template] Create a Design Critique template",
+      "url": "https://github.com/meshery/meshery/issues/12502",
+      "repo": "meshery/meshery",
+      "labels": [
+        "kind/enhancement",
+        "help wanted",
+        "good first issue",
+        "issue/willfix",
+        "component/extensions",
+        "type/visual-design"
+      ],
+      "comments": 23,
+      "created_at": "2024-10-28T14:41:25Z",
+      "updated_at": "2026-12-18T15:11:29Z",
+      "language": null
+    },
+    {
+      "org": "FreeCAD",
+      "github": "FreeCAD/FreeCAD",
+      "logo": "https://avatars.githubusercontent.com/FreeCAD",
+      "title": "Sketcher: just opening a sketch sets \"modified\" status for a project",
+      "url": "https://github.com/FreeCAD/FreeCAD/issues/34015",
+      "repo": "FreeCAD/FreeCAD",
+      "labels": [
+        "Mod: Sketcher",
+        "Good first issue",
+        "Status: Confirmed",
+        "Status: In Fork / Addon available"
+      ],
+      "comments": 0,
+      "created_at": "2026-10-31T12:48:10Z",
+      "updated_at": "2026-12-18T08:24:23Z",
+      "language": null
+    },
+    {
+      "org": "FreeCAD",
+      "github": "FreeCAD/FreeCAD",
+      "logo": "https://avatars.githubusercontent.com/FreeCAD",
+      "title": "Error when creating arc concentric with circle: Redundant constraint is not an autoconstraint. No autoconstraints or additional constraints were added. Please report.",
+      "url": "https://github.com/FreeCAD/FreeCAD/issues/35129",
+      "repo": "FreeCAD/FreeCAD",
+      "labels": [
+        "Topic: User Interface",
+        "Mod: Sketcher",
+        "Good first issue"
+      ],
+      "comments": 4,
+      "created_at": "2026-12-17T12:10:53Z",
+      "updated_at": "2026-12-18T06:50:00Z",
+      "language": null
+    },
+    {
+      "org": "Open Food Facts",
+      "github": "openfoodfacts/openfoodfacts-server",
+      "logo": "https://avatars.githubusercontent.com/openfoodfacts",
+      "title": "There is no way to tell that the country will be auto-added if you upload from es.pro.off.org",
+      "url": "https://github.com/openfoodfacts/openfoodfacts-server/issues/3595",
+      "repo": "openfoodfacts/openfoodfacts-server",
+      "labels": [
+        "⏲️ 5 minute fix",
+        "good first issue",
+        "Fixed ?",
+        "🏭 Producers Platform",
+        "needs more info"
+      ],
+      "comments": 4,
+      "created_at": "2020-06-11T08:49:03Z",
+      "updated_at": "2026-12-18T04:06:25Z",
+      "language": null
+    },
+    {
+      "org": "Open Food Facts",
+      "github": "openfoodfacts/openfoodfacts-server",
+      "logo": "https://avatars.githubusercontent.com/openfoodfacts",
+      "title": "Edit product page freezes for complex products",
+      "url": "https://github.com/openfoodfacts/openfoodfacts-server/issues/6222",
+      "repo": "openfoodfacts/openfoodfacts-server",
+      "labels": [
+        "good first issue",
+        "🚅 Performance",
+        "JavaScript",
+        "⏰ Stale"
+      ],
+      "comments": 4,
+      "created_at": "2021-12-25T15:16:17Z",
+      "updated_at": "2026-12-18T04:04:03Z",
+      "language": null
+    },
+    {
+      "org": "LLVM Compiler Infrastructure",
+      "github": "llvm/llvm-project",
+      "logo": "https://avatars.githubusercontent.com/llvm",
+      "title": "[CIR] Implement missing X86 builtins",
+      "url": "https://github.com/llvm/llvm-project/issues/167765",
+      "repo": "llvm/llvm-project",
+      "labels": [
+        "good first issue",
+        "ClangIR"
+      ],
+      "comments": 120,
+      "created_at": "2025-11-12T21:45:53Z",
+      "updated_at": "2026-12-18T04:02:39Z",
+      "language": null
+    },
+    {
+      "org": "Submitty",
+      "github": "Submitty/Submitty",
+      "logo": "https://avatars.githubusercontent.com/Submitty",
+      "title": "TA grading PDF & image zoom < 100%",
+      "url": "https://github.com/Submitty/Submitty/issues/13668",
+      "repo": "Submitty/Submitty",
+      "labels": [
+        "bug",
+        "TA Grading / TA UI",
+        "good first issue",
+        "Image/PDF Annotation",
+        "URGENT / PRIORITY"
+      ],
+      "comments": 2,
+      "created_at": "2026-11-21T00:15:42Z",
+      "updated_at": "2026-12-18T01:03:59Z",
+      "language": null
+    },
+    {
+      "org": "Submitty",
+      "github": "Submitty/Submitty",
+      "logo": "https://avatars.githubusercontent.com/Submitty",
+      "title": "Cannot update reason for extension without delete & readd",
+      "url": "https://github.com/Submitty/Submitty/issues/13367",
+      "repo": "Submitty/Submitty",
+      "labels": [
+        "bug",
+        "enhancement / feature request",
+        "good first issue",
+        "late days / extensions",
+        "Instructor UI"
+      ],
+      "comments": 0,
+      "created_at": "2026-09-17T19:12:43Z",
+      "updated_at": "2026-12-18T00:45:07Z",
+      "language": null
+    },
+    {
+      "org": "Konflux",
+      "github": "konflux-ci/konflux-ci",
+      "logo": "https://avatars.githubusercontent.com/konflux-ci",
+      "title": "ci: bind steps.release.outputs.tag to env in community-operator-pr workflow",
+      "url": "https://github.com/konflux-ci/konflux-ci/issues/10615",
+      "repo": "konflux-ci/konflux-ci",
+      "labels": [
+        "good first issue",
+        "ci",
+        "Possible security concern",
+        "triaged"
+      ],
+      "comments": 3,
+      "created_at": "2026-12-17T15:22:14Z",
+      "updated_at": "2026-12-17T21:51:53Z",
+      "language": null
+    },
+    {
+      "org": "Konflux",
+      "github": "konflux-ci/konflux-ci",
+      "logo": "https://avatars.githubusercontent.com/konflux-ci",
+      "title": "ci: bind steps.list.outputs.tag to env in community-operator-pr-ready workflow",
+      "url": "https://github.com/konflux-ci/konflux-ci/issues/10616",
+      "repo": "konflux-ci/konflux-ci",
+      "labels": [
+        "good first issue",
+        "ci",
+        "Possible security concern",
+        "triaged"
+      ],
+      "comments": 3,
+      "created_at": "2026-12-17T15:22:17Z",
+      "updated_at": "2026-12-17T21:10:16Z",
+      "language": null
+    },
+    {
+      "org": "preCICE",
+      "github": "precice/precice",
+      "logo": "https://avatars.githubusercontent.com/precice",
+      "title": "Check API symbols",
+      "url": "https://github.com/precice/precice/issues/1540",
+      "repo": "precice/precice",
+      "labels": [
+        "thesis",
+        "maintainability",
+        "good first issue"
+      ],
+      "comments": 6,
+      "created_at": "2023-01-16T10:56:40Z",
+      "updated_at": "2026-12-17T20:21:21Z",
+      "language": null
+    },
+    {
+      "org": "The Julia Language",
+      "github": "JuliaLang/julia",
+      "logo": "https://avatars.githubusercontent.com/JuliaLang",
+      "title": "Granular `@fastmath` flags",
+      "url": "https://github.com/JuliaLang/julia/issues/49890",
+      "repo": "JuliaLang/julia",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "feature"
+      ],
+      "comments": 4,
+      "created_at": "2023-05-19T14:45:47Z",
+      "updated_at": "2026-12-17T18:58:17Z",
+      "language": null
+    },
+    {
+      "org": "LLVM Compiler Infrastructure",
+      "github": "llvm/llvm-project",
+      "logo": "https://avatars.githubusercontent.com/llvm",
+      "title": "[MLIR] Missed Optimization: CSE keeps duplicate `arm_sve.intr.zip.x2`",
+      "url": "https://github.com/llvm/llvm-project/issues/253212",
+      "repo": "llvm/llvm-project",
+      "labels": [
+        "good first issue",
+        "mlir",
+        "missed-optimization"
+      ],
+      "comments": 7,
+      "created_at": "2026-12-16T12:05:59Z",
+      "updated_at": "2026-12-17T18:04:22Z",
+      "language": null
+    },
+    {
+      "org": "Rizin",
+      "github": "rizinorg/rizin",
+      "logo": "https://avatars.githubusercontent.com/rizinorg",
+      "title": "Add missing header (`iH`) information to some bin formats",
+      "url": "https://github.com/rizinorg/rizin/issues/5728",
+      "repo": "rizinorg/rizin",
+      "labels": [
+        "enhancement",
+        "good first issue",
+        "RzBin",
+        "test-required"
+      ],
+      "comments": 7,
+      "created_at": "2026-01-04T12:15:54Z",
+      "updated_at": "2026-12-17T18:00:37Z",
+      "language": null
+    },
+    {
+      "org": "OpenELIS Global",
+      "github": "DIGI-UW/OpenELIS-Global-2",
+      "logo": "https://avatars.githubusercontent.com/DIGI-UW",
+      "title": "NCE corrective action: adding a second discussion date drops the first",
+      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/5350",
+      "repo": "DIGI-UW/OpenELIS-Global-2",
+      "labels": [
+        "good first issue"
+      ],
+      "comments": 1,
+      "created_at": "2026-12-02T16:11:56Z",
+      "updated_at": "2026-12-17T15:50:14Z",
+      "language": null
+    },
+    {
+      "org": "Konflux",
+      "github": "konflux-ci/konflux-ci",
+      "logo": "https://avatars.githubusercontent.com/konflux-ci",
+      "title": "ci: audit all workflows with zizmor once findings are cleared",
+      "url": "https://github.com/konflux-ci/konflux-ci/issues/10619",
+      "repo": "konflux-ci/konflux-ci",
+      "labels": [
+        "good first issue",
+        "ci",
+        "blocked"
+      ],
+      "comments": 4,
+      "created_at": "2026-12-17T15:27:11Z",
+      "updated_at": "2026-12-17T15:33:16Z",
+      "language": null
+    },
+    {
+      "org": "Submitty",
+      "github": "Submitty/Submitty",
+      "logo": "https://avatars.githubusercontent.com/Submitty",
+      "title": "Revamp allowed and handling of replacement variables for seating emails",
+      "url": "https://github.com/Submitty/Submitty/issues/4570",
+      "repo": "Submitty/Submitty",
+      "labels": [
+        "good first issue",
+        "Instructor UI"
+      ],
+      "comments": 4,
+      "created_at": "2019-10-01T01:04:43Z",
+      "updated_at": "2026-12-17T15:27:20Z",
+      "language": null
+    },
+    {
+      "org": "AboutCode",
+      "github": "aboutcode-org/scancode-toolkit",
+      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
+      "title": "Improve license detection of declared RPM licenses",
+      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/2412",
+      "repo": "aboutcode-org/scancode-toolkit",
+      "labels": [
+        "bug",
+        "license scan",
+        "good first issue"
+      ],
+      "comments": 14,
+      "created_at": "2021-02-23T19:46:25Z",
+      "updated_at": "2026-12-17T15:26:05Z",
+      "language": null
+    },
+    {
+      "org": "Meshery",
+      "github": "meshery/meshery",
+      "logo": "https://avatars.githubusercontent.com/meshery",
+      "title": "[Template] Create an UML Diagram template",
+      "url": "https://github.com/meshery/meshery/issues/12451",
+      "repo": "meshery/meshery",
+      "labels": [
+        "kind/enhancement",
+        "help wanted",
+        "good first issue",
+        "issue/willfix",
+        "component/extensions",
+        "type/visual-design"
+      ],
+      "comments": 18,
+      "created_at": "2024-10-22T14:30:55Z",
+      "updated_at": "2026-12-17T11:58:31Z",
+      "language": null
+    },
+    {
+      "org": "FreeCAD",
+      "github": "FreeCAD/FreeCAD",
+      "logo": "https://avatars.githubusercontent.com/FreeCAD",
+      "title": "UI/UX: Preferences dialog needs some polishing",
+      "url": "https://github.com/FreeCAD/FreeCAD/issues/28272",
+      "repo": "FreeCAD/FreeCAD",
+      "labels": [
+        "Mod: Core",
+        "Topic: User Interface",
+        "Type: Feature",
+        "Good first issue",
+        "Topic: Preferences",
+        "Requires: UI/UX review"
+      ],
+      "comments": 5,
+      "created_at": "2026-03-11T20:29:31Z",
+      "updated_at": "2026-12-17T11:39:20Z",
+      "language": null
+    },
+    {
+      "org": "OpenELIS Global",
+      "github": "DIGI-UW/OpenELIS-Global-2",
+      "logo": "https://avatars.githubusercontent.com/DIGI-UW",
+      "title": "Investigate why FHIR Link Update Fails During Patient Merge  with Primary Patient Resource Not Found",
+      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/2605",
+      "repo": "DIGI-UW/OpenELIS-Global-2",
+      "labels": [
+        "good first issue"
+      ],
+      "comments": 6,
+      "created_at": "2026-01-23T07:32:04Z",
+      "updated_at": "2026-12-17T09:22:12Z",
+      "language": null
+    },
+    {
+      "org": "Meshery",
+      "github": "meshery/meshery",
+      "logo": "https://avatars.githubusercontent.com/meshery",
+      "title": "[Template] Create a Brainstorming template",
+      "url": "https://github.com/meshery/meshery/issues/12503",
+      "repo": "meshery/meshery",
+      "labels": [
+        "kind/enhancement",
+        "help wanted",
+        "good first issue",
+        "issue/willfix",
+        "component/extensions",
+        "type/visual-design"
+      ],
+      "comments": 22,
+      "created_at": "2024-10-28T14:47:23Z",
+      "updated_at": "2026-12-17T08:11:56Z",
+      "language": null
+    },
+    {
+      "org": "OpenAstronomy",
+      "github": "sunpy/sunpy",
+      "logo": "https://avatars.githubusercontent.com/sunpy",
+      "title": "Move coordinate-only functions from `map` utils to `coordinates` utils",
+      "url": "https://github.com/sunpy/sunpy/issues/8445",
+      "repo": "sunpy/sunpy",
+      "labels": [
+        "map",
+        "coordinates",
+        "Priority Low",
+        "Effort Low",
+        "Good First Issue"
+      ],
+      "comments": 9,
+      "created_at": "2025-12-03T13:47:05Z",
+      "updated_at": "2026-12-17T06:33:37Z",
+      "language": null
+    },
+    {
+      "org": "AnkiDroid",
+      "github": "ankidroid/Anki-Android",
+      "logo": "https://avatars.githubusercontent.com/ankidroid",
+      "title": "Cleanup edge to edge deprecations",
+      "url": "https://github.com/ankidroid/Anki-Android/issues/21780",
+      "repo": "ankidroid/Anki-Android",
+      "labels": [
+        "Good First Issue",
+        "Deprecation"
+      ],
+      "comments": 10,
+      "created_at": "2026-09-07T22:00:19Z",
+      "updated_at": "2026-12-17T04:39:44Z",
       "language": null
     },
     {
@@ -105,56 +787,178 @@
         "resolution:unresolved",
         "jira-type:task"
       ],
-      "comments": 17,
+      "comments": 18,
       "created_at": "2016-07-15T16:39:37Z",
-      "updated_at": "2026-12-13T09:40:14Z",
+      "updated_at": "2026-12-17T03:39:13Z",
+      "language": null
+    },
+    {
+      "org": "Gemini CLI",
+      "github": "google-gemini/gemini-cli",
+      "logo": "https://avatars.githubusercontent.com/google-gemini",
+      "title": "can i add image generation model configs for nano banana ?",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/28445",
+      "repo": "google-gemini/gemini-cli",
+      "labels": [
+        "priority/p2",
+        "area/extensions",
+        "status/bot-triaged",
+        "kind/enhancement",
+        "good first issue",
+        "effort/small"
+      ],
+      "comments": 14,
+      "created_at": "2026-07-19T12:44:26Z",
+      "updated_at": "2026-12-16T14:52:59Z",
+      "language": null
+    },
+    {
+      "org": "Rizin",
+      "github": "rizinorg/rizin",
+      "logo": "https://avatars.githubusercontent.com/rizinorg",
+      "title": "Rizin commands syntax highlighting in prompt",
+      "url": "https://github.com/rizinorg/rizin/issues/3523",
+      "repo": "rizinorg/rizin",
+      "labels": [
+        "good first issue",
+        "test-required",
+        "shell"
+      ],
+      "comments": 4,
+      "created_at": "2023-05-23T06:46:27Z",
+      "updated_at": "2026-12-16T14:24:17Z",
+      "language": null
+    },
+    {
+      "org": "Graphite",
+      "github": "GraphiteEditor/Graphite",
+      "logo": "https://avatars.githubusercontent.com/GraphiteEditor",
+      "title": "Set exported SVG tag ID to its source layer name",
+      "url": "https://github.com/GraphiteEditor/Graphite/issues/2879",
+      "repo": "GraphiteEditor/Graphite",
+      "labels": [
+        "Good First Issue"
+      ],
+      "comments": 10,
+      "created_at": "2025-07-14T07:57:40Z",
+      "updated_at": "2026-12-16T13:58:38Z",
+      "language": null
+    },
+    {
+      "org": "LLVM Compiler Infrastructure",
+      "github": "llvm/llvm-project",
+      "logo": "https://avatars.githubusercontent.com/llvm",
+      "title": "Clang 22 and 23: std::same_as  ignores access specifiers",
+      "url": "https://github.com/llvm/llvm-project/issues/201911",
+      "repo": "llvm/llvm-project",
+      "labels": [
+        "good first issue",
+        "clang:frontend",
+        "concepts",
+        "diverges-from:gcc",
+        "need-regression-test"
+      ],
+      "comments": 23,
+      "created_at": "2026-06-05T19:02:40Z",
+      "updated_at": "2026-12-16T13:48:19Z",
       "language": null
     },
     {
       "org": "CircuitVerse.org",
       "github": "CircuitVerse/CircuitVerse",
       "logo": "https://avatars.githubusercontent.com/CircuitVerse",
-      "title": "Migrate Pagination To View Component",
-      "url": "https://github.com/CircuitVerse/CircuitVerse/issues/5827",
+      "title": "UI Improvement of Edit Details Page",
+      "url": "https://github.com/CircuitVerse/CircuitVerse/issues/4470",
       "repo": "CircuitVerse/CircuitVerse",
       "labels": [
-        "good first issue"
+        "good first issue",
+        "ui",
+        "ux"
       ],
-      "comments": 3,
-      "created_at": "2025-06-20T05:56:29Z",
-      "updated_at": "2026-12-13T09:19:15Z",
+      "comments": 28,
+      "created_at": "2023-12-31T08:16:53Z",
+      "updated_at": "2026-12-16T12:18:44Z",
       "language": null
     },
     {
-      "org": "Kiwix",
-      "github": "kiwix/kiwix-android",
-      "logo": "https://avatars.githubusercontent.com/kiwix",
-      "title": "Improve download book visualisation",
-      "url": "https://github.com/kiwix/kiwix-android/issues/5231",
-      "repo": "kiwix/kiwix-android",
+      "org": "AFLplusplus",
+      "github": "AFLplusplus/AFLplusplus",
+      "logo": "https://avatars.githubusercontent.com/AFLplusplus",
+      "title": "Unify environment variable handling ",
+      "url": "https://github.com/AFLplusplus/AFLplusplus/issues/1564",
+      "repo": "AFLplusplus/AFLplusplus",
       "labels": [
-        "enhancement",
+        "help wanted",
         "good first issue"
       ],
-      "comments": 8,
-      "created_at": "2026-10-26T07:18:33Z",
-      "updated_at": "2026-12-13T09:09:18Z",
+      "comments": 12,
+      "created_at": "2022-10-21T11:28:23Z",
+      "updated_at": "2026-12-16T05:30:57Z",
       "language": null
     },
     {
-      "org": "Kiwix",
-      "github": "kiwix/kiwix-android",
-      "logo": "https://avatars.githubusercontent.com/kiwix",
-      "title": "Settings: \"Download content only via WiFi\" repeats its title as the summary",
-      "url": "https://github.com/kiwix/kiwix-android/issues/5305",
-      "repo": "kiwix/kiwix-android",
+      "org": "AboutCode",
+      "github": "aboutcode-org/scancode-toolkit",
+      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
+      "title": "Author not detected in C++ file",
+      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/4229",
+      "repo": "aboutcode-org/scancode-toolkit",
       "labels": [
-        "enhancement",
+        "bug",
+        "copyright scan",
+        "easy",
         "good first issue"
       ],
-      "comments": 8,
-      "created_at": "2026-11-19T11:29:42Z",
-      "updated_at": "2026-12-13T08:51:41Z",
+      "comments": 7,
+      "created_at": "2025-04-08T10:04:30Z",
+      "updated_at": "2026-12-16T04:39:37Z",
+      "language": null
+    },
+    {
+      "org": "Graphite",
+      "github": "GraphiteEditor/Graphite",
+      "logo": "https://avatars.githubusercontent.com/GraphiteEditor",
+      "title": "Local-axis grab (G key) dashed line should show only the X or Y component, tilted",
+      "url": "https://github.com/GraphiteEditor/Graphite/issues/3341",
+      "repo": "GraphiteEditor/Graphite",
+      "labels": [
+        "Good First Issue"
+      ],
+      "comments": 2,
+      "created_at": "2025-11-04T03:41:45Z",
+      "updated_at": "2026-12-15T14:40:09Z",
+      "language": null
+    },
+    {
+      "org": "Open Food Facts",
+      "github": "openfoodfacts/openfoodfacts-server",
+      "logo": "https://avatars.githubusercontent.com/openfoodfacts",
+      "title": "Add a badge on an account to mention it's a producer account",
+      "url": "https://github.com/openfoodfacts/openfoodfacts-server/issues/9603",
+      "repo": "openfoodfacts/openfoodfacts-server",
+      "labels": [
+        "good first issue",
+        "🏭 Producers Platform"
+      ],
+      "comments": 12,
+      "created_at": "2023-12-28T12:28:46Z",
+      "updated_at": "2026-12-14T08:54:43Z",
+      "language": null
+    },
+    {
+      "org": "CircuitVerse.org",
+      "github": "CircuitVerse/CircuitVerse",
+      "logo": "https://avatars.githubusercontent.com/CircuitVerse",
+      "title": "Feature - Migrate Team Section Card to View Component",
+      "url": "https://github.com/CircuitVerse/CircuitVerse/issues/5801",
+      "repo": "CircuitVerse/CircuitVerse",
+      "labels": [
+        "good first issue",
+        "🌟 feature"
+      ],
+      "comments": 4,
+      "created_at": "2025-06-08T06:52:15Z",
+      "updated_at": "2026-12-13T09:56:14Z",
       "language": null
     },
     {
@@ -192,65 +996,6 @@
       "language": null
     },
     {
-      "org": "FreeCAD",
-      "github": "FreeCAD/FreeCAD",
-      "logo": "https://avatars.githubusercontent.com/FreeCAD",
-      "title": "BIM_Setup dialogue has different set of licenses than Preferences dialogue",
-      "url": "https://github.com/FreeCAD/FreeCAD/issues/22995",
-      "repo": "FreeCAD/FreeCAD",
-      "labels": [
-        "Mod: BIM",
-        "Type: Feature",
-        "Good first issue",
-        "Topic: Preferences",
-        "Status: In Fork / Addon available",
-        "Hackathon"
-      ],
-      "comments": 5,
-      "created_at": "2025-08-09T13:21:19Z",
-      "updated_at": "2026-12-12T21:31:40Z",
-      "language": null
-    },
-    {
-      "org": "LLVM Compiler Infrastructure",
-      "github": "llvm/llvm-project",
-      "logo": "https://avatars.githubusercontent.com/llvm",
-      "title": "Clang 22 and 23: std::same_as  ignores access specifiers",
-      "url": "https://github.com/llvm/llvm-project/issues/201911",
-      "repo": "llvm/llvm-project",
-      "labels": [
-        "good first issue",
-        "clang:frontend",
-        "concepts",
-        "diverges-from:gcc",
-        "need-regression-test"
-      ],
-      "comments": 21,
-      "created_at": "2026-06-05T19:02:40Z",
-      "updated_at": "2026-12-12T11:25:22Z",
-      "language": null
-    },
-    {
-      "org": "Meshery",
-      "github": "meshery/meshery",
-      "logo": "https://avatars.githubusercontent.com/meshery",
-      "title": "[Template] Create an UML Diagram template",
-      "url": "https://github.com/meshery/meshery/issues/12451",
-      "repo": "meshery/meshery",
-      "labels": [
-        "kind/enhancement",
-        "help wanted",
-        "good first issue",
-        "issue/willfix",
-        "component/extensions",
-        "type/visual-design"
-      ],
-      "comments": 16,
-      "created_at": "2024-10-22T14:30:55Z",
-      "updated_at": "2026-12-12T11:00:01Z",
-      "language": null
-    },
-    {
       "org": "OpenMS Inc",
       "github": "OpenMS/OpenMS",
       "logo": "https://avatars.githubusercontent.com/OpenMS",
@@ -268,118 +1013,6 @@
       "language": null
     },
     {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "Fix JavaScript lint errors",
-      "url": "https://github.com/stdlib-js/stdlib/issues/17167",
-      "repo": "stdlib-js/stdlib",
-      "labels": [
-        "Good First Issue"
-      ],
-      "comments": 2,
-      "created_at": "2026-12-05T00:09:34Z",
-      "updated_at": "2026-12-12T10:06:59Z",
-      "language": null
-    },
-    {
-      "org": "Internet Archive",
-      "github": "internetarchive/openlibrary",
-      "logo": "https://avatars.githubusercontent.com/internetarchive",
-      "title": "Long title on community edits page causes styling weirdness",
-      "url": "https://github.com/internetarchive/openlibrary/issues/14323",
-      "repo": "internetarchive/openlibrary",
-      "labels": [
-        "Good First Issue",
-        "Affects: UI",
-        "Priority: 4",
-        "Needs: Response",
-        "Lead: @lokesh",
-        "Module: CSS",
-        "Needs: Review Assignee"
-      ],
-      "comments": 6,
-      "created_at": "2026-11-09T09:05:02Z",
-      "updated_at": "2026-12-12T08:37:05Z",
-      "language": null
-    },
-    {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "[RFC]: Improve zero-dimensional ndarray creation in tests and examples",
-      "url": "https://github.com/stdlib-js/stdlib/issues/16654",
-      "repo": "stdlib-js/stdlib",
-      "labels": [
-        "RFC",
-        "Documentation",
-        "difficulty: 1",
-        "Accepted",
-        "Good First Issue",
-        "Tracking Issue",
-        "JavaScript",
-        "Modernization"
-      ],
-      "comments": 4,
-      "created_at": "2026-11-16T08:07:10Z",
-      "updated_at": "2026-12-12T08:20:11Z",
-      "language": null
-    },
-    {
-      "org": "FreeCAD",
-      "github": "FreeCAD/FreeCAD",
-      "logo": "https://avatars.githubusercontent.com/FreeCAD",
-      "title": "macOS: Finder Open With / double-click only opens .FCStd, not other supported types",
-      "url": "https://github.com/FreeCAD/FreeCAD/issues/34675",
-      "repo": "FreeCAD/FreeCAD",
-      "labels": [
-        "Mod: Core",
-        "Good first issue",
-        "OS: macOS"
-      ],
-      "comments": 1,
-      "created_at": "2026-11-28T14:35:59Z",
-      "updated_at": "2026-12-12T07:36:59Z",
-      "language": null
-    },
-    {
-      "org": "Open Food Facts",
-      "github": "openfoodfacts/openfoodfacts-server",
-      "logo": "https://avatars.githubusercontent.com/openfoodfacts",
-      "title": "NEW DESIGN - We should try to display cards when JavaScript is disabled",
-      "url": "https://github.com/openfoodfacts/openfoodfacts-server/issues/7503",
-      "repo": "openfoodfacts/openfoodfacts-server",
-      "labels": [
-        "good first issue",
-        "JavaScript",
-        "CSS",
-        "⏰ Stale",
-        "product lists",
-        "🎨 New design"
-      ],
-      "comments": 4,
-      "created_at": "2022-10-11T15:36:59Z",
-      "updated_at": "2026-12-11T17:25:02Z",
-      "language": null
-    },
-    {
-      "org": "LLVM Compiler Infrastructure",
-      "github": "llvm/llvm-project",
-      "logo": "https://avatars.githubusercontent.com/llvm",
-      "title": "[AMDGPU][GlobalISel] inreg arguments passed in VGPRs keep a readfirstlane even when only used by VALU",
-      "url": "https://github.com/llvm/llvm-project/issues/236524",
-      "repo": "llvm/llvm-project",
-      "labels": [
-        "good first issue",
-        "backend:AMDGPU",
-        "llvm:globalisel"
-      ],
-      "comments": 4,
-      "created_at": "2026-10-28T17:50:14Z",
-      "updated_at": "2026-12-11T16:52:53Z",
-      "language": null
-    },
-    {
       "org": "rocket.chat",
       "github": "RocketChat/Rocket.Chat",
       "logo": "https://avatars.githubusercontent.com/RocketChat",
@@ -394,110 +1027,6 @@
       "comments": 18,
       "created_at": "2016-04-11T19:02:08Z",
       "updated_at": "2026-12-11T16:50:17Z",
-      "language": null
-    },
-    {
-      "org": "FreeCAD",
-      "github": "FreeCAD/FreeCAD",
-      "logo": "https://avatars.githubusercontent.com/FreeCAD",
-      "title": "Sketcher: newly created external geometry left behind after cancelling most dim tools",
-      "url": "https://github.com/FreeCAD/FreeCAD/issues/34415",
-      "repo": "FreeCAD/FreeCAD",
-      "labels": [
-        "Mod: Sketcher",
-        "Good first issue"
-      ],
-      "comments": 1,
-      "created_at": "2026-11-14T15:50:35Z",
-      "updated_at": "2026-12-11T06:06:56Z",
-      "language": null
-    },
-    {
-      "org": "Submitty",
-      "github": "Submitty/Submitty",
-      "logo": "https://avatars.githubusercontent.com/Submitty",
-      "title": "Short Answer cells missing from Edit Notebook configuration",
-      "url": "https://github.com/Submitty/Submitty/issues/13234",
-      "repo": "Submitty/Submitty",
-      "labels": [
-        "bug",
-        "good first issue",
-        "Instructor UI",
-        "Notebook / Notebook Builder"
-      ],
-      "comments": 2,
-      "created_at": "2026-09-04T21:48:26Z",
-      "updated_at": "2026-12-11T02:12:34Z",
-      "language": null
-    },
-    {
-      "org": "Submitty",
-      "github": "Submitty/Submitty",
-      "logo": "https://avatars.githubusercontent.com/Submitty",
-      "title": "Write PHPUnit tests for `site/app/libraries/NotebookUtils.php`",
-      "url": "https://github.com/Submitty/Submitty/issues/13312",
-      "repo": "Submitty/Submitty",
-      "labels": [
-        "Testing / Continuous Integration (CI)",
-        "good first issue"
-      ],
-      "comments": 2,
-      "created_at": "2026-09-09T03:38:05Z",
-      "updated_at": "2026-12-11T02:07:57Z",
-      "language": null
-    },
-    {
-      "org": "Submitty",
-      "github": "Submitty/Submitty",
-      "logo": "https://avatars.githubusercontent.com/Submitty",
-      "title": "Add countdown timer on polls to instructor page",
-      "url": "https://github.com/Submitty/Submitty/issues/13544",
-      "repo": "Submitty/Submitty",
-      "labels": [
-        "enhancement / feature request",
-        "good first issue",
-        "Lecture Poll / Submini"
-      ],
-      "comments": 2,
-      "created_at": "2026-10-23T16:59:21Z",
-      "updated_at": "2026-12-11T02:07:00Z",
-      "language": null
-    },
-    {
-      "org": "Meshery",
-      "github": "meshery/meshery",
-      "logo": "https://avatars.githubusercontent.com/meshery",
-      "title": "[mesheryctl] Install: Support new Meshery Adapter for Nighthawk",
-      "url": "https://github.com/meshery/meshery/issues/10371",
-      "repo": "meshery/meshery",
-      "labels": [
-        "kind/enhancement",
-        "help wanted",
-        "good first issue",
-        "issue/design required",
-        "component/mesheryctl",
-        "language/go",
-        "issue/willfix",
-        "component/adapters"
-      ],
-      "comments": 31,
-      "created_at": "2024-02-21T18:41:16Z",
-      "updated_at": "2026-12-10T20:58:55Z",
-      "language": null
-    },
-    {
-      "org": "OpenELIS Global",
-      "github": "DIGI-UW/OpenELIS-Global-2",
-      "logo": "https://avatars.githubusercontent.com/DIGI-UW",
-      "title": "AnalyzerQueryServiceIntegrationTest relies on non-existent fixture data (IDs 999901–999903)",
-      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/3169",
-      "repo": "DIGI-UW/OpenELIS-Global-2",
-      "labels": [
-        "good first issue"
-      ],
-      "comments": 3,
-      "created_at": "2026-03-25T06:26:42Z",
-      "updated_at": "2026-12-10T20:15:18Z",
       "language": null
     },
     {
@@ -532,24 +1061,6 @@
       "language": null
     },
     {
-      "org": "LLVM Compiler Infrastructure",
-      "github": "llvm/llvm-project",
-      "logo": "https://avatars.githubusercontent.com/llvm",
-      "title": "Bugs in IsAtLeastAsConstrained when normalizing NTTPs",
-      "url": "https://github.com/llvm/llvm-project/issues/238773",
-      "repo": "llvm/llvm-project",
-      "labels": [
-        "good first issue",
-        "clang:frontend",
-        "concepts",
-        "need-regression-test"
-      ],
-      "comments": 5,
-      "created_at": "2026-11-04T12:31:53Z",
-      "updated_at": "2026-12-10T08:46:57Z",
-      "language": null
-    },
-    {
       "org": "Open Science Initiative for Perfusion Imaging",
       "github": "OSIPI/osipy",
       "logo": "https://avatars.githubusercontent.com/OSIPI",
@@ -565,24 +1076,6 @@
       "comments": 3,
       "created_at": "2026-03-17T19:11:35Z",
       "updated_at": "2026-12-10T07:39:39Z",
-      "language": null
-    },
-    {
-      "org": "Open Science Initiative for Perfusion Imaging",
-      "github": "OSIPI/osipy",
-      "logo": "https://avatars.githubusercontent.com/OSIPI",
-      "title": "Remove unused caching module (osipy/common/caching.py)",
-      "url": "https://github.com/OSIPI/osipy/issues/177",
-      "repo": "OSIPI/osipy",
-      "labels": [
-        "good first issue",
-        "refactor",
-        "area: core",
-        "status: ready"
-      ],
-      "comments": 0,
-      "created_at": "2026-08-30T18:40:26Z",
-      "updated_at": "2026-12-10T07:39:19Z",
       "language": null
     },
     {
@@ -602,44 +1095,6 @@
       "language": null
     },
     {
-      "org": "Gemini CLI",
-      "github": "google-gemini/gemini-cli",
-      "logo": "https://avatars.githubusercontent.com/google-gemini",
-      "title": "can i add image generation model configs for nano banana ?",
-      "url": "https://github.com/google-gemini/gemini-cli/issues/28445",
-      "repo": "google-gemini/gemini-cli",
-      "labels": [
-        "priority/p2",
-        "area/extensions",
-        "status/bot-triaged",
-        "kind/enhancement",
-        "good first issue",
-        "effort/small"
-      ],
-      "comments": 11,
-      "created_at": "2026-07-19T12:44:26Z",
-      "updated_at": "2026-12-10T01:41:40Z",
-      "language": null
-    },
-    {
-      "org": "Meshery",
-      "github": "meshery/meshery",
-      "logo": "https://avatars.githubusercontent.com/meshery",
-      "title": "[Catalog] Publish Configuring Prometheus",
-      "url": "https://github.com/meshery/meshery/issues/9626",
-      "repo": "meshery/meshery",
-      "labels": [
-        "kind/enhancement",
-        "help wanted",
-        "good first issue",
-        "issue/willfix"
-      ],
-      "comments": 26,
-      "created_at": "2023-12-12T19:34:40Z",
-      "updated_at": "2026-12-09T15:53:18Z",
-      "language": null
-    },
-    {
       "org": "The OpenROAD Initiative",
       "github": "The-OpenROAD-Project/OpenROAD",
       "logo": "https://avatars.githubusercontent.com/The-OpenROAD-Project",
@@ -653,74 +1108,6 @@
       "comments": 40,
       "created_at": "2024-03-29T23:08:40Z",
       "updated_at": "2026-12-09T08:22:43Z",
-      "language": null
-    },
-    {
-      "org": "AboutCode",
-      "github": "aboutcode-org/scancode-toolkit",
-      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
-      "title": "`is_manifest` flag is not accurately determined",
-      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/4225",
-      "repo": "aboutcode-org/scancode-toolkit",
-      "labels": [
-        "bug",
-        "good first issue",
-        "package-formats"
-      ],
-      "comments": 3,
-      "created_at": "2025-04-04T20:04:05Z",
-      "updated_at": "2026-12-08T19:52:36Z",
-      "language": null
-    },
-    {
-      "org": "AboutCode",
-      "github": "aboutcode-org/scancode-toolkit",
-      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
-      "title": "Consider adding new documentation_url to Package model",
-      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/4092",
-      "repo": "aboutcode-org/scancode-toolkit",
-      "labels": [
-        "package scan",
-        "new and improved data",
-        "good first issue"
-      ],
-      "comments": 3,
-      "created_at": "2025-01-14T11:12:55Z",
-      "updated_at": "2026-12-08T19:39:59Z",
-      "language": null
-    },
-    {
-      "org": "AboutCode",
-      "github": "aboutcode-org/scancode-toolkit",
-      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
-      "title": "Treat Dockerfile and Containerfile as \"non-assembled\" package data, collect OCi labels",
-      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/3561",
-      "repo": "aboutcode-org/scancode-toolkit",
-      "labels": [
-        "package scan",
-        "good first issue",
-        "package-formats"
-      ],
-      "comments": 1,
-      "created_at": "2023-10-31T07:33:16Z",
-      "updated_at": "2026-12-08T19:27:59Z",
-      "language": null
-    },
-    {
-      "org": "AnkiDroid",
-      "github": "ankidroid/Anki-Android",
-      "logo": "https://avatars.githubusercontent.com/ankidroid",
-      "title": "[Cleanup]: Add Tests to the code (`@NeedsTest`)",
-      "url": "https://github.com/ankidroid/Anki-Android/issues/13283",
-      "repo": "ankidroid/Anki-Android",
-      "labels": [
-        "Good First Issue",
-        "Keep Open",
-        "Tests"
-      ],
-      "comments": 44,
-      "created_at": "2023-02-16T21:39:59Z",
-      "updated_at": "2026-12-07T08:37:12Z",
       "language": null
     },
     {
@@ -754,89 +1141,6 @@
       "comments": 7,
       "created_at": "2015-05-28T09:00:55Z",
       "updated_at": "2026-12-07T07:00:03Z",
-      "language": null
-    },
-    {
-      "org": "Rizin",
-      "github": "rizinorg/rizin",
-      "logo": "https://avatars.githubusercontent.com/rizinorg",
-      "title": "Ctrl-U - Flush from cursor to beginning of prompt - Opposite of Ctrl-K",
-      "url": "https://github.com/rizinorg/rizin/issues/581",
-      "repo": "rizinorg/rizin",
-      "labels": [
-        "good first issue",
-        "shell",
-        "dietline"
-      ],
-      "comments": 3,
-      "created_at": "2021-02-10T18:38:34Z",
-      "updated_at": "2026-12-06T20:30:25Z",
-      "language": null
-    },
-    {
-      "org": "Rizin",
-      "github": "rizinorg/rizin",
-      "logo": "https://avatars.githubusercontent.com/rizinorg",
-      "title": "Add commands examples in the help output",
-      "url": "https://github.com/rizinorg/rizin/issues/3372",
-      "repo": "rizinorg/rizin",
-      "labels": [
-        "documentation",
-        "good first issue",
-        "shell"
-      ],
-      "comments": 11,
-      "created_at": "2023-02-17T09:41:56Z",
-      "updated_at": "2026-12-06T14:38:57Z",
-      "language": null
-    },
-    {
-      "org": "Open Food Facts",
-      "github": "openfoodfacts/openfoodfacts-server",
-      "logo": "https://avatars.githubusercontent.com/openfoodfacts",
-      "title": "Add a badge on an account to mention it's a producer account",
-      "url": "https://github.com/openfoodfacts/openfoodfacts-server/issues/9603",
-      "repo": "openfoodfacts/openfoodfacts-server",
-      "labels": [
-        "good first issue",
-        "🏭 Producers Platform"
-      ],
-      "comments": 12,
-      "created_at": "2023-12-28T12:28:46Z",
-      "updated_at": "2026-12-05T20:49:03Z",
-      "language": null
-    },
-    {
-      "org": "Open Food Facts",
-      "github": "openfoodfacts/openfoodfacts-server",
-      "logo": "https://avatars.githubusercontent.com/openfoodfacts",
-      "title": "Move all images to the deleted folder when product is deleted without deleting individual images first",
-      "url": "https://github.com/openfoodfacts/openfoodfacts-server/issues/9794",
-      "repo": "openfoodfacts/openfoodfacts-server",
-      "labels": [
-        "good first issue",
-        "👮 Moderation"
-      ],
-      "comments": 13,
-      "created_at": "2024-02-13T11:13:14Z",
-      "updated_at": "2026-12-05T18:32:12Z",
-      "language": null
-    },
-    {
-      "org": "The Julia Language",
-      "github": "JuliaLang/julia",
-      "logo": "https://avatars.githubusercontent.com/JuliaLang",
-      "title": "Granular `@fastmath` flags",
-      "url": "https://github.com/JuliaLang/julia/issues/49890",
-      "repo": "JuliaLang/julia",
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "feature"
-      ],
-      "comments": 3,
-      "created_at": "2023-05-19T14:45:47Z",
-      "updated_at": "2026-12-05T06:16:35Z",
       "language": null
     },
     {
@@ -876,42 +1180,6 @@
       "language": null
     },
     {
-      "org": "rocket.chat",
-      "github": "RocketChat/Rocket.Chat",
-      "logo": "https://avatars.githubusercontent.com/RocketChat",
-      "title": "Settings for confirmation for using @all notification on messages",
-      "url": "https://github.com/RocketChat/Rocket.Chat/issues/909",
-      "repo": "RocketChat/Rocket.Chat",
-      "labels": [
-        "area: ui/ux",
-        "type: improvement",
-        "gsoc-project",
-        "triaged",
-        "good first issue"
-      ],
-      "comments": 26,
-      "created_at": "2015-09-26T17:31:38Z",
-      "updated_at": "2026-12-03T16:54:22Z",
-      "language": null
-    },
-    {
-      "org": "rocket.chat",
-      "github": "RocketChat/Rocket.Chat",
-      "logo": "https://avatars.githubusercontent.com/RocketChat",
-      "title": "Search not working on post attachments",
-      "url": "https://github.com/RocketChat/Rocket.Chat/issues/2938",
-      "repo": "RocketChat/Rocket.Chat",
-      "labels": [
-        "type: improvement",
-        "triaged",
-        "good first issue"
-      ],
-      "comments": 19,
-      "created_at": "2016-04-18T20:41:25Z",
-      "updated_at": "2026-12-03T16:52:11Z",
-      "language": null
-    },
-    {
       "org": "cBioPortal for Cancer Genomics",
       "github": "cBioPortal/cbioportal",
       "logo": "https://avatars.githubusercontent.com/cBioPortal",
@@ -924,72 +1192,6 @@
       "comments": 10,
       "created_at": "2025-12-24T13:32:49Z",
       "updated_at": "2026-12-03T03:23:08Z",
-      "language": null
-    },
-    {
-      "org": "OpenAstronomy",
-      "github": "sunpy/sunpy",
-      "logo": "https://avatars.githubusercontent.com/sunpy",
-      "title": "Move coordinate-only functions from `map` utils to `coordinates` utils",
-      "url": "https://github.com/sunpy/sunpy/issues/8445",
-      "repo": "sunpy/sunpy",
-      "labels": [
-        "map",
-        "coordinates",
-        "Priority Low",
-        "Effort Low",
-        "Good First Issue"
-      ],
-      "comments": 8,
-      "created_at": "2025-12-03T13:47:05Z",
-      "updated_at": "2026-12-03T01:56:47Z",
-      "language": null
-    },
-    {
-      "org": "OpenELIS Global",
-      "github": "DIGI-UW/OpenELIS-Global-2",
-      "logo": "https://avatars.githubusercontent.com/DIGI-UW",
-      "title": "Import storage locations",
-      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/3243",
-      "repo": "DIGI-UW/OpenELIS-Global-2",
-      "labels": [
-        "good first issue"
-      ],
-      "comments": 6,
-      "created_at": "2026-03-30T14:26:13Z",
-      "updated_at": "2026-12-02T19:40:45Z",
-      "language": null
-    },
-    {
-      "org": "AnkiDroid",
-      "github": "ankidroid/Anki-Android",
-      "logo": "https://avatars.githubusercontent.com/ankidroid",
-      "title": "Cleanup edge to edge deprecations",
-      "url": "https://github.com/ankidroid/Anki-Android/issues/21780",
-      "repo": "ankidroid/Anki-Android",
-      "labels": [
-        "Good First Issue",
-        "Deprecation"
-      ],
-      "comments": 8,
-      "created_at": "2026-09-07T22:00:19Z",
-      "updated_at": "2026-12-02T12:02:03Z",
-      "language": null
-    },
-    {
-      "org": "AFLplusplus",
-      "github": "AFLplusplus/AFLplusplus",
-      "logo": "https://avatars.githubusercontent.com/AFLplusplus",
-      "title": "Unify environment variable handling ",
-      "url": "https://github.com/AFLplusplus/AFLplusplus/issues/1564",
-      "repo": "AFLplusplus/AFLplusplus",
-      "labels": [
-        "help wanted",
-        "good first issue"
-      ],
-      "comments": 11,
-      "created_at": "2022-10-21T11:28:23Z",
-      "updated_at": "2026-12-01T18:34:00Z",
       "language": null
     },
     {
@@ -1101,25 +1303,6 @@
       "language": null
     },
     {
-      "org": "Swift",
-      "github": "swiftlang/swift",
-      "logo": "https://avatars.githubusercontent.com/swiftlang",
-      "title": "[SR-8797] Misleading compiler errors",
-      "url": "https://github.com/swiftlang/swift/issues/51305",
-      "repo": "swiftlang/swift",
-      "labels": [
-        "bug",
-        "compiler",
-        "good first issue",
-        "diagnostics quality",
-        "type checker"
-      ],
-      "comments": 8,
-      "created_at": "2018-09-19T08:01:44Z",
-      "updated_at": "2026-11-25T14:02:02Z",
-      "language": null
-    },
-    {
       "org": "preCICE",
       "github": "precice/precice",
       "logo": "https://avatars.githubusercontent.com/precice",
@@ -1152,22 +1335,6 @@
       "language": null
     },
     {
-      "org": "Graphite",
-      "github": "GraphiteEditor/Graphite",
-      "logo": "https://avatars.githubusercontent.com/GraphiteEditor",
-      "title": "Crash in debug mode: dragging a brush layer into a boolean operation layer",
-      "url": "https://github.com/GraphiteEditor/Graphite/issues/3155",
-      "repo": "GraphiteEditor/Graphite",
-      "labels": [
-        "Good First Issue",
-        "Crash"
-      ],
-      "comments": 1,
-      "created_at": "2025-09-09T04:30:18Z",
-      "updated_at": "2026-11-25T09:39:34Z",
-      "language": null
-    },
-    {
       "org": "OpenMS Inc",
       "github": "OpenMS/OpenMS",
       "logo": "https://avatars.githubusercontent.com/OpenMS",
@@ -1185,23 +1352,6 @@
       "comments": 3,
       "created_at": "2026-11-11T08:55:07Z",
       "updated_at": "2026-11-24T11:25:59Z",
-      "language": null
-    },
-    {
-      "org": "preCICE",
-      "github": "precice/precice",
-      "logo": "https://avatars.githubusercontent.com/precice",
-      "title": "Check API symbols",
-      "url": "https://github.com/precice/precice/issues/1540",
-      "repo": "precice/precice",
-      "labels": [
-        "thesis",
-        "maintainability",
-        "good first issue"
-      ],
-      "comments": 5,
-      "created_at": "2023-01-16T10:56:40Z",
-      "updated_at": "2026-11-24T09:52:10Z",
       "language": null
     },
     {
@@ -1234,42 +1384,6 @@
       "comments": 7,
       "created_at": "2026-08-06T11:39:39Z",
       "updated_at": "2026-11-23T18:38:09Z",
-      "language": null
-    },
-    {
-      "org": "SageMath",
-      "github": "sagemath/sage",
-      "logo": "https://avatars.githubusercontent.com/sagemath",
-      "title": "[Meta] Add typing info",
-      "url": "https://github.com/sagemath/sage/issues/41722",
-      "repo": "sagemath/sage",
-      "labels": [
-        "good first issue"
-      ],
-      "comments": 13,
-      "created_at": "2026-02-27T15:47:13Z",
-      "updated_at": "2026-11-23T12:45:15Z",
-      "language": null
-    },
-    {
-      "org": "Internet Archive",
-      "github": "internetarchive/openlibrary",
-      "logo": "https://avatars.githubusercontent.com/internetarchive",
-      "title": "Resolve the missing external openlibrary-kb page links (#13835)",
-      "url": "https://github.com/internetarchive/openlibrary/issues/13850",
-      "repo": "internetarchive/openlibrary",
-      "labels": [
-        "Good First Issue",
-        "Needs: Review",
-        "Type: Subtask of Epic",
-        "Affects: Documentation",
-        "Theme: Development",
-        "Lead: @mekarpeles",
-        "Needs: Response"
-      ],
-      "comments": 4,
-      "created_at": "2026-10-08T00:53:17Z",
-      "updated_at": "2026-11-23T08:34:59Z",
       "language": null
     },
     {
@@ -1360,23 +1474,40 @@
       "org": "Internet Archive",
       "github": "internetarchive/openlibrary",
       "logo": "https://avatars.githubusercontent.com/internetarchive",
-      "title": "Serve Infogami redirect documents (/type/redirect) from FastAPI",
-      "url": "https://github.com/internetarchive/openlibrary/issues/14385",
+      "title": "Auto-select language if the typed input exactly matches a valid option",
+      "url": "https://github.com/internetarchive/openlibrary/issues/10701",
       "repo": "internetarchive/openlibrary",
       "labels": [
         "Priority: 3",
         "Good First Issue",
-        "Needs: Review",
-        "Affects: Server",
-        "Module: Infogami",
-        "Lead: @RayBB",
+        "Theme: Editing",
+        "Needs: Breakdown",
         "Needs: Response",
-        "Theme: Redirects",
-        "Module: FastAPI"
+        "Lead: @lokesh"
       ],
       "comments": 3,
-      "created_at": "2026-11-11T03:29:05Z",
-      "updated_at": "2026-11-18T19:56:32Z",
+      "created_at": "2025-04-21T09:56:09Z",
+      "updated_at": "2026-11-18T08:33:40Z",
+      "language": null
+    },
+    {
+      "org": "Internet Archive",
+      "github": "internetarchive/openlibrary",
+      "logo": "https://avatars.githubusercontent.com/internetarchive",
+      "title": "Restore the deleted tag-system pages into docs/tags/ (#13835)",
+      "url": "https://github.com/internetarchive/openlibrary/issues/13847",
+      "repo": "internetarchive/openlibrary",
+      "labels": [
+        "Good First Issue",
+        "Type: Subtask of Epic",
+        "Affects: Documentation",
+        "Theme: Development",
+        "Needs: Help",
+        "Lead: @mekarpeles"
+      ],
+      "comments": 4,
+      "created_at": "2026-10-08T00:53:11Z",
+      "updated_at": "2026-11-18T01:32:27Z",
       "language": null
     },
     {
@@ -1436,23 +1567,6 @@
       "language": null
     },
     {
-      "org": "Graphite",
-      "github": "GraphiteEditor/Graphite",
-      "logo": "https://avatars.githubusercontent.com/GraphiteEditor",
-      "title": "Tracking Issue: New nodes",
-      "url": "https://github.com/GraphiteEditor/Graphite/issues/912",
-      "repo": "GraphiteEditor/Graphite",
-      "labels": [
-        "Help Wanted",
-        "Good First Issue",
-        "Graphene"
-      ],
-      "comments": 3,
-      "created_at": "2022-12-25T21:43:07Z",
-      "updated_at": "2026-11-07T11:04:40Z",
-      "language": null
-    },
-    {
       "org": "Neuroinformatics Unit",
       "github": "neuroinformatics-unit/movement",
       "logo": "https://avatars.githubusercontent.com/neuroinformatics-unit",
@@ -1481,22 +1595,6 @@
       "comments": 2,
       "created_at": "2023-05-17T23:05:53Z",
       "updated_at": "2026-11-06T11:24:53Z",
-      "language": null
-    },
-    {
-      "org": "CircuitVerse.org",
-      "github": "CircuitVerse/CircuitVerse",
-      "logo": "https://avatars.githubusercontent.com/CircuitVerse",
-      "title": "🐞 Bug: 'Getting Started' dropdown does not close when clicked again",
-      "url": "https://github.com/CircuitVerse/CircuitVerse/issues/7332",
-      "repo": "CircuitVerse/CircuitVerse",
-      "labels": [
-        "good first issue",
-        "🐞 bug"
-      ],
-      "comments": 15,
-      "created_at": "2026-04-24T13:20:54Z",
-      "updated_at": "2026-11-06T03:28:06Z",
       "language": null
     },
     {
@@ -1550,24 +1648,6 @@
       "comments": 5,
       "created_at": "2022-06-21T10:59:20Z",
       "updated_at": "2026-11-01T06:22:07Z",
-      "language": null
-    },
-    {
-      "org": "Swift",
-      "github": "swiftlang/swift",
-      "logo": "https://avatars.githubusercontent.com/swiftlang",
-      "title": "[SR-7230] Improve error message for statement that begins with open brace",
-      "url": "https://github.com/swiftlang/swift/issues/49778",
-      "repo": "swiftlang/swift",
-      "labels": [
-        "bug",
-        "compiler",
-        "good first issue",
-        "diagnostics quality"
-      ],
-      "comments": 2,
-      "created_at": "2018-03-19T15:46:57Z",
-      "updated_at": "2026-10-30T06:53:07Z",
       "language": null
     },
     {
@@ -1707,24 +1787,6 @@
       "language": null
     },
     {
-      "org": "Konflux",
-      "github": "konflux-ci/konflux-ci",
-      "logo": "https://avatars.githubusercontent.com/konflux-ci",
-      "title": "Track follow-up: Add generic GetByGVK method on ObjectStore in pkg/manifests",
-      "url": "https://github.com/konflux-ci/konflux-ci/issues/8211",
-      "repo": "konflux-ci/konflux-ci",
-      "labels": [
-        "enhancement",
-        "good first issue",
-        "triaged",
-        "feature"
-      ],
-      "comments": 5,
-      "created_at": "2026-07-15T11:54:42Z",
-      "updated_at": "2026-09-30T03:41:54Z",
-      "language": null
-    },
-    {
       "org": "SymPy",
       "github": "sympy/sympy",
       "logo": "https://avatars.githubusercontent.com/sympy",
@@ -1737,26 +1799,6 @@
       "comments": 1,
       "created_at": "2022-02-24T14:50:49Z",
       "updated_at": "2026-09-26T20:56:06Z",
-      "language": null
-    },
-    {
-      "org": "Jenkins",
-      "github": "jenkinsci/jenkins",
-      "logo": "https://avatars.githubusercontent.com/jenkinsci",
-      "title": "[JENKINS-33239] Environment variable resolves variables recursively",
-      "url": "https://github.com/jenkinsci/jenkins/issues/21801",
-      "repo": "jenkinsci/jenkins",
-      "labels": [
-        "regression",
-        "good first issue",
-        "imported-jira-issue",
-        "component:core",
-        "resolution:unresolved",
-        "priority:major"
-      ],
-      "comments": 5,
-      "created_at": "2016-03-01T13:34:25Z",
-      "updated_at": "2026-09-23T15:48:08Z",
       "language": null
     },
     {
@@ -1810,21 +1852,6 @@
       "language": null
     },
     {
-      "org": "OpenELIS Global",
-      "github": "DIGI-UW/OpenELIS-Global-2",
-      "logo": "https://avatars.githubusercontent.com/DIGI-UW",
-      "title": "PostgreSQL Type Mismatch Error in CronSchedulerServiceTest",
-      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/2628",
-      "repo": "DIGI-UW/OpenELIS-Global-2",
-      "labels": [
-        "good first issue"
-      ],
-      "comments": 5,
-      "created_at": "2026-01-27T13:23:53Z",
-      "updated_at": "2026-08-26T23:28:48Z",
-      "language": null
-    },
-    {
       "org": "Joomla!",
       "github": "joomla/joomla-cms",
       "logo": "https://avatars.githubusercontent.com/joomla",
@@ -1861,23 +1888,6 @@
       "org": "Pharo Consortium",
       "github": "pharo-project/pharo",
       "logo": "https://avatars.githubusercontent.com/pharo-project",
-      "title": "String >> asHTMLString deserves some executable comments.",
-      "url": "https://github.com/pharo-project/pharo/issues/18327",
-      "repo": "pharo-project/pharo",
-      "labels": [
-        "Type: Cleanup",
-        "Good first issue",
-        "summer school"
-      ],
-      "comments": 4,
-      "created_at": "2025-06-28T17:25:22Z",
-      "updated_at": "2026-07-06T06:16:37Z",
-      "language": null
-    },
-    {
-      "org": "Pharo Consortium",
-      "github": "pharo-project/pharo",
-      "logo": "https://avatars.githubusercontent.com/pharo-project",
       "title": "String>>asTime should be deprecated",
       "url": "https://github.com/pharo-project/pharo/issues/19455",
       "repo": "pharo-project/pharo",
@@ -1888,24 +1898,6 @@
       "comments": 1,
       "created_at": "2026-03-23T09:34:03Z",
       "updated_at": "2026-07-05T08:30:55Z",
-      "language": null
-    },
-    {
-      "org": "Konflux",
-      "github": "konflux-ci/konflux-ci",
-      "logo": "https://avatars.githubusercontent.com/konflux-ci",
-      "title": "Migrate off github.com/xanzy/go-gitlab",
-      "url": "https://github.com/konflux-ci/konflux-ci/issues/7506",
-      "repo": "konflux-ci/konflux-ci",
-      "labels": [
-        "good first issue",
-        "test",
-        "triaged",
-        "type/chore"
-      ],
-      "comments": 7,
-      "created_at": "2026-06-24T06:23:47Z",
-      "updated_at": "2026-06-25T08:35:17Z",
       "language": null
     },
     {
@@ -2059,6 +2051,23 @@
       "language": null
     },
     {
+      "org": "Pharo Consortium",
+      "github": "pharo-project/pharo",
+      "logo": "https://avatars.githubusercontent.com/pharo-project",
+      "title": "`Set` should not understand  the `,` message",
+      "url": "https://github.com/pharo-project/pharo/issues/19405",
+      "repo": "pharo-project/pharo",
+      "labels": [
+        "Type: Bug",
+        "sprint",
+        "Good first issue"
+      ],
+      "comments": 9,
+      "created_at": "2026-03-10T16:10:24Z",
+      "updated_at": "2026-03-25T11:59:49Z",
+      "language": null
+    },
+    {
       "org": "Tiled",
       "github": "mapeditor/tiled",
       "logo": "https://avatars.githubusercontent.com/mapeditor",
@@ -2156,24 +2165,6 @@
       "language": null
     },
     {
-      "org": "PEcAn Project",
-      "github": "PecanProject/pecan",
-      "logo": "https://avatars.githubusercontent.com/PecanProject",
-      "title": "Fix hack in trait.lookup function",
-      "url": "https://github.com/PecanProject/pecan/issues/729",
-      "repo": "PecanProject/pecan",
-      "labels": [
-        "Priority: 02 - Normal",
-        "good first issue",
-        "Status: Not started",
-        "Status: Stale"
-      ],
-      "comments": 4,
-      "created_at": "2016-02-22T20:49:45Z",
-      "updated_at": "2026-01-22T18:26:46Z",
-      "language": null
-    },
-    {
       "org": "LibreHealth",
       "github": "LibreHealthIO/lh-ehr",
       "logo": "https://avatars.githubusercontent.com/LibreHealthIO",
@@ -2205,23 +2196,6 @@
       "comments": 20,
       "created_at": "2020-04-16T07:07:18Z",
       "updated_at": "2025-12-20T09:14:52Z",
-      "language": null
-    },
-    {
-      "org": "DBpedia",
-      "github": "dbpedia/databus",
-      "logo": "https://avatars.githubusercontent.com/dbpedia",
-      "title": "Customize initial 401 Unauthorized page (in a private setup)",
-      "url": "https://github.com/dbpedia/databus/issues/149",
-      "repo": "dbpedia/databus",
-      "labels": [
-        "good first issue",
-        "feature",
-        "stretch task"
-      ],
-      "comments": 9,
-      "created_at": "2023-12-11T10:07:22Z",
-      "updated_at": "2025-12-15T16:22:55Z",
       "language": null
     }
   ]

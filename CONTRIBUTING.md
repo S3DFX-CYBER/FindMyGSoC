@@ -42,6 +42,38 @@ cd FindMyGSoC
 npx serve . -l 3000        # then open http://localhost:3000
 ```
 
+### Windows (PowerShell)
+
+Run the clone commands above in PowerShell. Use the `.cmd` shim to avoid an
+`npx.ps1` execution-policy error:
+
+```powershell
+npx.cmd serve . -l 3000
+```
+
+Alternatively, allow locally created PowerShell scripts for your account, then
+run the original command:
+
+```powershell
+Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+npx serve . -l 3000
+```
+
+If Python is installed, you can use it instead of `npx serve`:
+
+```powershell
+python -m http.server 3000
+```
+
+Both commands serve the site at <http://localhost:3000>. They do not run the
+edge functions in `api/`. To test those functions locally, install the Vercel
+CLI and use its development server:
+
+```powershell
+npm.cmd i -g vercel
+vercel.cmd dev --local
+```
+
 For the tooling (lint, tests, data validation):
 
 ```bash
