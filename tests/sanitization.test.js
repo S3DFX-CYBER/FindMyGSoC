@@ -24,7 +24,7 @@ globalThis.document = {
 };
 
 // Import the module
-const { escapeHtml, sanitizeHrefUrl, validateIdeasUrl, safeHTML } = require('../src/js/app.js');
+const { escapeHtml, sanitizeHrefUrl, validateIdeasUrl, safeHTML, githubUrlFromValue } = require('../src/js/app.js');
 
 test('escapeHtml sanitizes unsafe HTML strings', () => {
   assert.strictEqual(escapeHtml('<script>alert("XSS")</script>'), '&lt;script&gt;alert(&quot;XSS&quot;)&lt;/script&gt;');
@@ -55,6 +55,17 @@ test('safeHTML escapes scalar and array interpolations', () => {
   assert.ok(!String(rendered).includes('onclick="alert(1)"'));
   assert.ok(String(rendered).includes('&lt;img src=x onerror=alert(1)&gt;'));
   assert.ok(String(rendered).includes('<span>safe text</span>'));
+});
+
+test('safeHTML renders null and undefined as nothing but keeps other falsy values', () => {
+  assert.strictEqual(String(safeHTML`[${null}][${undefined}][${0}][${false}]`), '[][][0][false]');
+});
+
+test('githubUrlFromValue returns null when there is no GitHub path', () => {
+  assert.strictEqual(githubUrlFromValue('https://github.com/org/repo/'), 'https://github.com/org/repo');
+  assert.strictEqual(githubUrlFromValue('org'), 'https://github.com/org');
+  assert.strictEqual(githubUrlFromValue(''), null);
+  assert.strictEqual(githubUrlFromValue('https://example.com/org'), null);
 });
 
 test('validateIdeasUrl formats and validates ideas page URLs', () => {

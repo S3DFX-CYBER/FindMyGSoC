@@ -215,7 +215,8 @@ const MILESTONES_2026 = [
 ].filter(m => !isNaN(m.date.getTime()));
 
 /** The cycle to show, resolved on every call so a long-open tab cannot go stale. */
-function activeCycle(now = new Date()) {
+function activeCycle() {
+  const now = new Date();
   const upcoming = MILESTONES_2027.some(m => m.date > now);
   return upcoming
     ? { year: 2027, milestones: MILESTONES_2027 }
@@ -428,20 +429,23 @@ function safeHTML(strings, ...values) {
     result += strings[i];
     if (i < values.length) {
       const val = values[i];
+      let rendered;
       if (val && val.__isSafeHTML) {
-        result += val.toString();
+        rendered = val.toString();
       } else if (Array.isArray(val)) {
-        result += val.map(v => (v && v.__isSafeHTML) ? v.toString() : escapeHtml(v)).join('');
+        rendered = val.map(x => (x && x.__isSafeHTML) ? x.toString() : escapeHtml(x)).join('');
       } else {
-        result += escapeHtml(val !== undefined && val !== null ? String(val) : '');
+        // eslint-disable-next-line eqeqeq -- matches index.html; covers null and undefined
+        rendered = escapeHtml(val == null ? '' : String(val));
       }
+      result += rendered;
     }
   }
   return new SafeHTMLString(result);
 }
 
-function rawHTML(value) {
-  return new SafeHTMLString(value || '');
+function rawHTML(v) {
+  return new SafeHTMLString(v || '');
 }
 
 globalThis.safeHTML = safeHTML;
@@ -452,8 +456,8 @@ function sanitizeHrefUrl(url) {
   try {
     const u = new URL(String(url).trim());
     if (u.protocol === 'http:' || u.protocol === 'https:') return u.toString();
-  } catch (err) {
-    console.debug('Invalid URL or disallowed protocol in sanitizeHrefUrl:', url, err);
+  } catch (e) {
+    // invalid URL
   }
   return null;
 }
@@ -2303,7 +2307,7 @@ function githubOwnerFromValue(value) {
 
 function githubUrlFromValue(value) {
   const path = githubPathFromValue(value);
-  return path ? `https://github.com/${path}` : '';
+  return path ? `https://github.com/${path}` : null;
 }
 
 function orgLogoOwner(o) {
