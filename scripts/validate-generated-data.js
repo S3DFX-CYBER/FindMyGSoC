@@ -3,9 +3,10 @@
 
 const fs = require('node:fs');
 const path = require('node:path');
+const ORGS = require('./orgs.js');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
-
+const ORG_NAMES = new Set(ORGS.map((org) => org.name));
 const errors = [];
 
 function addError(filePath, fieldPath, message) {
@@ -150,6 +151,16 @@ function expectContactUrl(filePath, fieldPath, value) {
   return true;
 }
 
+// Data keyed by organisation is looked up by exact name, so a renamed or removed
+// org would otherwise leave an entry that nothing ever reads.
+function validateOrgKeys(filePath, data) {
+  Object.keys(data).forEach((key) => {
+    if (key !== '_meta' && !ORG_NAMES.has(key)) {
+      addError(filePath, key, 'unknown organisation, not a name in scripts/orgs.js');
+    }
+  });
+}
+
 function validateIssue(filePath, issue, index) {
   const basePath = `issues[${index}]`;
   if (!expectPlainObject(filePath, basePath, issue)) return;
@@ -273,7 +284,8 @@ function validateMentorsJson() {
   const filePath = 'data/mentors.json';
   const data = loadJson(filePath);
   if (!data || !expectPlainObject(filePath, '', data)) return;
-
+  validateOrgKeys(filePath, data);
+  
   Object.entries(data).forEach(([orgName, entry]) => {
     validateMentorEntry(filePath, entry, orgName);
   });
@@ -351,6 +363,8 @@ function validateProjectFactsJson() {
     addError(filePath, '', 'expected an object keyed by organisation');
     return;
   }
+  validateOrgKeys(filePath, data);
+
   Object.entries(data).forEach(([org, facts]) => {
     if (org === '_meta') return;
     if (!isPlainObject(facts)) {
@@ -372,6 +386,8 @@ function validateProjectsJson() {
     addError(filePath, '', 'expected an object keyed by organisation');
     return;
   }
+  validateOrgKeys(filePath, data);
+
   Object.entries(data).forEach(([org, projects]) => {
     if (org === '_meta') return;
     if (!Array.isArray(projects)) {
