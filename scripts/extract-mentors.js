@@ -542,7 +542,15 @@ async function main() {
 }
 
 module.exports = {
-  extractMentors
+  extractMentors,
+  extractForOrg,
+  extractAnchorCandidates,
+  stripHtml,
+  normalizeHttpUrl,
+  detectChannelType,
+  isGitHubProfileUrl,
+  isMeaningfulGitHubHandle,
+  isMeaningfulMentorName
 };
 
 if (require.main === module) {
