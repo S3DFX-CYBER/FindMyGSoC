@@ -10,7 +10,7 @@
 #
 # Usage:
 #   bash .github/scripts/create-gssoc-labels.sh
-#   bash .github/scripts/create-gssoc-labels.sh S3DFX-CYBER/GSoC-Org-Finder-
+#   bash .github/scripts/create-gssoc-labels.sh S3DFX-CYBER/FindMyGSoC
 #
 # Requirements:
 # - GitHub CLI (gh)

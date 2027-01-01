@@ -22,7 +22,7 @@
 #   bash .github/scripts/create-pipeline-labels.sh
 #
 #   bash .github/scripts/create-pipeline-labels.sh \
-#     S3DFX-CYBER/GSoC-Org-Finder-
+#     S3DFX-CYBER/FindMyGSoC
 #
 # Requirements:
 # - GitHub CLI (gh)
