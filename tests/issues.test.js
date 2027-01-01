@@ -71,7 +71,7 @@ globalThis.ORGS = require('../src/js/org.js');
 
 // Import the module
 require('../src/js/skillExtractor.js');
-const { renderGoodFirstIssues } = require('../src/js/app.js');
+const { renderGoodFirstIssues, fetchGH } = require('../src/js/app.js');
 
 test('renderGoodFirstIssues fetches and renders issue cards successfully', async () => {
   stubGrid.nodes = [];
@@ -84,4 +84,109 @@ test('renderGoodFirstIssues fetches and renders issue cards successfully', async
   assert.ok(!card.innerHTML.includes('<img src=x'));
   assert.ok(!card.innerHTML.includes('<script>'));
   assert.ok(card.innerHTML.includes('&lt;img src=x onerror=alert(1)&gt;'));
+});
+
+test('fetchAllIssues preserves existing valid gfi count on data.error and accepts 0 without error', async (t) => {
+  const prevFetch = globalThis.fetch;
+  const prevGetElementById = globalThis.document.getElementById;
+
+  const orgsWithGithub = globalThis.ORGS.filter(o => o.github);
+  assert.ok(orgsWithGithub.length >= 2);
+  const orgWithError = orgsWithGithub[0];
+  const orgWithZero = orgsWithGithub[1];
+  const prevGhStates = orgsWithGithub.map(o => o._gh);
+
+  t.after(() => {
+    globalThis.fetch = prevFetch;
+    globalThis.document.getElementById = prevGetElementById;
+    orgsWithGithub.forEach((o, idx) => {
+      if (prevGhStates[idx] === undefined) delete o._gh;
+      else o._gh = prevGhStates[idx];
+    });
+  });
+
+  orgWithError._gh = { gfi: 5 };
+  orgWithZero._gh = { gfi: 3 };
+
+  const dummyEl = () => ({
+    style: {},
+    textContent: '',
+    innerHTML: '',
+    value: '',
+    disabled: false,
+    classList: { toggle: () => {}, add: () => {}, remove: () => {} },
+    appendChild: () => {}
+  });
+  const elements = {
+    fetchIssuesBtn: dummyEl(),
+    fetchIssuesSpin: dummyEl(),
+    fetchIssuesTxt: dummyEl(),
+    issuesContainer: dummyEl()
+  };
+  globalThis.document.getElementById = (id) => elements[id] || dummyEl();
+
+  globalThis.fetch = async (url) => {
+    if (url.includes(encodeURIComponent(orgWithError.github))) {
+      return {
+        ok: true,
+        json: async () => ({ total: 0, items: [], error: 'GitHub 403' })
+      };
+    }
+    if (url.includes(encodeURIComponent(orgWithZero.github))) {
+      return {
+        ok: true,
+        json: async () => ({ total: 0, items: [] })
+      };
+    }
+    return {
+      ok: true,
+      json: async () => ({ total: 2, items: [] })
+    };
+  };
+
+  await globalThis.fetchAllIssues();
+
+  assert.strictEqual(orgWithError._gh.gfi, 5);
+  assert.strictEqual(orgWithZero._gh.gfi, 0);
+});
+
+test('fetchGH does not cache activity unknown and retries on subsequent calls', async (t) => {
+  const prevFetch = globalThis.fetch;
+  const prevSetItem = globalThis.localStorage.setItem;
+  const stored = {};
+  globalThis.localStorage.setItem = (k, v) => { stored[k] = v; };
+
+  t.after(() => {
+    globalThis.fetch = prevFetch;
+    globalThis.localStorage.setItem = prevSetItem;
+  });
+
+  let callCount = 0;
+  globalThis.fetch = async () => {
+    callCount++;
+    if (callCount === 1) {
+      return {
+        ok: true,
+        json: async () => ({ stars: 42, activity: 'unknown', lastCommit: '—' })
+      };
+    }
+    return {
+      ok: true,
+      json: async () => ({ stars: 42, activity: 'active', lastCommit: 'Today' })
+    };
+  };
+
+  const first = await fetchGH('org/unknown-retry');
+  assert.strictEqual(first.activity, 'unknown');
+  assert.strictEqual(callCount, 1);
+  assert.strictEqual(stored.gaf_ghc, undefined);
+
+  const second = await fetchGH('org/unknown-retry');
+  assert.strictEqual(second.activity, 'active');
+  assert.strictEqual(callCount, 2);
+  assert.ok(stored.gaf_ghc);
+
+  const third = await fetchGH('org/unknown-retry');
+  assert.strictEqual(third.activity, 'active');
+  assert.strictEqual(callCount, 2);
 });

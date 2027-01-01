@@ -3,6 +3,7 @@ export const config = { runtime: 'edge' };
 const CACHE = new Map();
 const CACHE_TTL = 60 * 60 * 1000; // 1 hour
 const CACHE_MAX_SIZE = 1000;
+const FETCH_TIMEOUT_MS = 5000;
 
 function safeCacheSet(key, value) {
   if (!CACHE.has(key) && CACHE.size >= CACHE_MAX_SIZE) {
@@ -18,6 +19,10 @@ export default async function handler(req) {
     'Access-Control-Allow-Methods': 'GET, OPTIONS',
     'Access-Control-Allow-Headers': 'Content-Type, Authorization',
     'Content-Type': 'application/json',
+  };
+  const noStoreHeaders = {
+    ...headers,
+    'Cache-Control': 'no-store',
   };
 
   if (req.method === 'OPTIONS') {
@@ -54,18 +59,22 @@ export default async function handler(req) {
   }
 
   // Helper to fallback to unauthenticated request if token is invalid (401).
-  // A shallow clone of options.headers is used for the retry so that the
-  // shared ghHeaders object is never mutated and all other calls in this
-  // invocation continue to send the Authorization header normally.
-  const fetchWithFallback = async (url, options) => {
-    let res = await fetch(url, options);
+  // Each attempt gets a fresh timeout signal so a near-deadline 401 does not
+  // starve the retry, and a shallow clone of options.headers ensures the shared
+  // ghHeaders object is never mutated.
+  const fetchWithFallback = async (url, options = {}) => {
+    const attempt = (opts) => fetch(url, {
+      ...opts,
+      signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
+    });
+    let res = await attempt(options);
     if (res.status === 401 && options.headers?.Authorization) {
-      const retryOptions = {
+      const retryHeaders = { ...options.headers };
+      delete retryHeaders.Authorization;
+      res = await attempt({
         ...options,
-        headers: { ...options.headers },
-      };
-      delete retryOptions.headers.Authorization;
-      res = await fetch(url, retryOptions);
+        headers: retryHeaders,
+      });
     }
     return res;
   };
@@ -83,12 +92,11 @@ export default async function handler(req) {
       let repos = [];
       while (page <= 3) {
         try {
-          const res = await fetchWithFallback(`https://api.github.com/users/${user}/repos?per_page=100&sort=updated&page=${page}`, { 
+          const res = await fetchWithFallback(`https://api.github.com/users/${user}/repos?per_page=100&sort=updated&page=${page}`, {
             headers: ghHeaders,
-            signal: AbortSignal.timeout(5000)
           });
           if (!res.ok) {
-            if (page === 1) return new Response(JSON.stringify({ error: `GitHub ${res.status}` }), { status: 502, headers });
+            if (page === 1) return new Response(JSON.stringify({ error: `GitHub ${res.status}` }), { status: 502, headers: noStoreHeaders });
             break;
           }
           const pageRepos = await res.json();
@@ -144,7 +152,7 @@ export default async function handler(req) {
       return new Response(JSON.stringify(result), { status: 200, headers });
 
     } catch (err) {
-      return new Response(JSON.stringify({ error: err.message }), { status: 500, headers });
+      return new Response(JSON.stringify({ error: err.message }), { status: 500, headers: noStoreHeaders });
     }
   }
 
@@ -162,11 +170,18 @@ export default async function handler(req) {
         { headers: ghHeaders }
       );
       if (!res.ok) {
-        return new Response(JSON.stringify({ total: 0, items: [], error: `GitHub ${res.status}` }), { status: 200, headers });
+        return new Response(JSON.stringify({ total: 0, items: [], error: `GitHub ${res.status}` }), { status: 200, headers: noStoreHeaders });
       }
       const data = await res.json();
-      const total = data.total_count ?? 0;
-      const items = (data.items || []).map(i => ({
+      const hasValidData = typeof data?.total_count === 'number' && Array.isArray(data?.items);
+      if (!hasValidData) {
+        return new Response(
+          JSON.stringify({ total: null, items: [], error: 'Malformed GitHub response' }),
+          { status: 200, headers: noStoreHeaders }
+        );
+      }
+      const total = data.total_count;
+      const items = data.items.map(i => ({
         title: i.title,
         html_url: i.html_url,
         created_at: i.created_at,
@@ -177,7 +192,7 @@ export default async function handler(req) {
       safeCacheSet(repo + '__gfi', { gfi: total, ts: Date.now() });
       return new Response(JSON.stringify({ total, items }), { status: 200, headers });
     } catch (err) {
-      return new Response(JSON.stringify({ total: 0, items: [], error: err.message }), { status: 200, headers });
+      return new Response(JSON.stringify({ total: 0, items: [], error: err.message }), { status: 200, headers: noStoreHeaders });
     }
   }
 
@@ -195,14 +210,20 @@ export default async function handler(req) {
         { headers: ghHeaders }
       );
       if (!res.ok) {
-        return new Response(JSON.stringify({ gfi: null, error: `GitHub ${res.status}` }), { status: 200, headers });
+        return new Response(JSON.stringify({ gfi: null, error: `GitHub ${res.status}` }), { status: 200, headers: noStoreHeaders });
       }
       const data = await res.json();
-      const gfi = data.total_count ?? null;
-      if (gfi !== null) safeCacheSet(cacheKey, { gfi, ts: Date.now() });
+      const gfi = typeof data?.total_count === 'number' ? data.total_count : null;
+      if (gfi === null) {
+        return new Response(
+          JSON.stringify({ gfi: null, error: 'Malformed GitHub response' }),
+          { status: 200, headers: noStoreHeaders }
+        );
+      }
+      safeCacheSet(cacheKey, { gfi, ts: Date.now() });
       return new Response(JSON.stringify({ gfi }), { status: 200, headers });
     } catch (err) {
-      return new Response(JSON.stringify({ gfi: null, error: err.message }), { status: 200, headers });
+      return new Response(JSON.stringify({ gfi: null, error: err.message }), { status: 200, headers: noStoreHeaders });
     }
   }
 
@@ -213,21 +234,30 @@ export default async function handler(req) {
   }
 
   try {
-    const [repoRes, commitsRes] = await Promise.all([
-      fetchWithFallback(`https://api.github.com/repos/${repo}`, { headers: ghHeaders }),
-      fetchWithFallback(`https://api.github.com/repos/${repo}/commits?per_page=1`, { headers: ghHeaders }),
-    ]);
+    const repoPromise = fetchWithFallback(`https://api.github.com/repos/${repo}`, { headers: ghHeaders })
+      .then(async (repoRes) => {
+        if (!repoRes.ok) {
+          const err = await repoRes.json().catch(() => ({}));
+          return { ok: false, status: repoRes.status, error: err.message || 'Repo not found' };
+        }
+        return { ok: true, data: await repoRes.json() };
+      });
 
-    if (!repoRes.ok) {
-      const err = await repoRes.json().catch(() => ({}));
-      return new Response(JSON.stringify({ error: err.message || 'Repo not found' }), { status: repoRes.status, headers });
+    const commitsPromise = fetchWithFallback(`https://api.github.com/repos/${repo}/commits?per_page=1`, { headers: ghHeaders })
+      .catch(() => null);
+
+    const [repoOutcome, commitsRes] = await Promise.all([repoPromise, commitsPromise]);
+
+    if (!repoOutcome.ok) {
+      return new Response(JSON.stringify({ error: repoOutcome.error }), { status: repoOutcome.status, headers: noStoreHeaders });
     }
 
-    const repoData = await repoRes.json();
+    const repoData = repoOutcome.data;
 
     let lastCommit = '—';
     let activityDays = 9999;
-    if (commitsRes.ok) {
+    let commitsUnavailable = !commitsRes || !commitsRes.ok;
+    if (!commitsUnavailable) {
       try {
         const commits = await commitsRes.json();
         if (commits[0]?.commit?.author?.date) {
@@ -240,12 +270,15 @@ export default async function handler(req) {
           else lastCommit = `${Math.floor(activityDays / 365)}y ago`;
         }
       } catch {
-        // Non-JSON body (CDN error page, Cloudflare interstitial, empty response).
-        // Fall through with safe defaults: lastCommit = '—', activityDays = 9999.
+        // Non-JSON body or body read timeout (CDN error page, Cloudflare interstitial, aborted stream).
+        // Fall through with safe defaults: lastCommit = '—', activity = 'unknown'.
+        commitsUnavailable = true;
       }
     }
 
-    const activity = activityDays < 14 ? 'active' : activityDays < 60 ? 'moderate' : 'low';
+    const activity = commitsUnavailable
+      ? 'unknown'
+      : activityDays < 14 ? 'active' : activityDays < 60 ? 'moderate' : 'low';
 
     const result = {
       stars: repoData.stargazers_count,
@@ -259,10 +292,15 @@ export default async function handler(req) {
       ts: Date.now(),
     };
 
-    safeCacheSet(repo, result);
-    return new Response(JSON.stringify(result), { status: 200, headers });
+    if (!commitsUnavailable) {
+      safeCacheSet(repo, result);
+    }
+    return new Response(JSON.stringify(result), {
+      status: 200,
+      headers: commitsUnavailable ? noStoreHeaders : headers,
+    });
 
   } catch (err) {
-    return new Response(JSON.stringify({ error: 'Fetch failed: ' + err.message }), { status: 500, headers });
+    return new Response(JSON.stringify({ error: 'Fetch failed: ' + err.message }), { status: 500, headers: noStoreHeaders });
   }
 }
