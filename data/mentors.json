@@ -3117,10 +3117,10 @@
     }
   ],
   "mentors": [
-    { "name": "lucifer", "github": "lucifer", "githubUrl": "https://github.com/lucifer" },
+    { "name": "lucifer", "github": "amCap1712", "githubUrl": "https://github.com/amCap1712" },
     { "name": "reosarevok", "github": "reosarevok", "githubUrl": "https://github.com/reosarevok" },
     { "name": "yvanzo", "github": "yvanzo", "githubUrl": "https://github.com/yvanzo" },
-    { "name": "bitmap", "github": "bitmap", "githubUrl": "https://github.com/bitmap" }
+    { "name": "bitmap", "github": "mwiencek", "githubUrl": "https://github.com/mwiencek" }
   ],
   "mailingLists": [],
   "tip": "Join #metabrainz on IRC/Matrix/Discord. Post GSoC proposals on the forum. Do not contact mentors privately.",
