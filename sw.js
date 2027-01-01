@@ -1,4 +1,5 @@
-const CACHE_NAME = 'gsoc-finder-20261231021012';
+// assets-hash: dfa1d6de717cc4971274ad95e3a7bbe8ee1265d1d439df4d9a1658ae69d06ae3
+const CACHE_NAME = 'gsoc-finder-dfa1d6de717cc497';
 const CRITICAL_ASSETS = [
   './',
   'index.html',

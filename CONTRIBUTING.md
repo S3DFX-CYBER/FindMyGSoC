@@ -110,6 +110,11 @@ While you work:
 - Match the surrounding code. It is plain HTML, CSS and JavaScript on purpose.
 - Run `npm run lint` and `npm test` before you push. CI runs both.
 
+If you change a file listed in `CRITICAL_ASSETS` in `sw.js`, or edit the
+`CRITICAL_ASSETS` list itself, run `npm run check:sw-cache -- --write`. This
+updates the stored asset hash and bumps `CACHE_NAME`; commit the resulting
+`sw.js` change with your work.
+
 ## Commit and sign off
 
 This repository uses the [Developer Certificate of Origin](https://developercertificate.org/).
