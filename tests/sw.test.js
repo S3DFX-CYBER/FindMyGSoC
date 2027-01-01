@@ -104,6 +104,7 @@ test('Service Worker registers install assets list manifest', async () => {
   assert.ok(globalThis.caches.openedName.startsWith('gsoc-finder-'));
   assert.ok(stubCache.added.includes('index.html'));
   assert.ok(stubCache.added.includes('src/js/app.js'));
+  assert.ok(stubCache.added.includes('privacy.html'));
 });
 
 test('Service Worker activate event deletes old caches', async () => {
