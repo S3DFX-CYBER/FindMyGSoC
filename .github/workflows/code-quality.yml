@@ -20,6 +20,8 @@ jobs:
           node-version: "24"
           cache: "npm"
       - run: npm ci
+      - name: Report app script drift
+        run: npm run check:app-drift
       - name: Lint JavaScript
         run: npm run lint:js
       - name: Lint CSS
