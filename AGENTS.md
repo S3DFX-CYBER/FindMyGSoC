@@ -67,7 +67,7 @@ Run all three, and fix what they report:
 
 ```bash
 npm run lint          # ESLint, Stylelint, HTMLHint
-npm test              # node:test, 38 tests
+npm test              # node:test, 106 tests
 npm run validate:data # the generated datasets
 ```
 
