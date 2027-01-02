@@ -3,6 +3,9 @@
     "version": "1.1.3",
     "description": "GSoC 2026 Organisation Finder",
     "private": true,
+    "engines": {
+        "node": ">=20"
+    },
     "scripts": {
         "lint:js": "eslint src/js/gfiCache.mjs tests/gfi-cache.test.mjs src/js/app.js src/js/org.js src/js/tailwind-config.js scripts/validate-ideas-urls.js scripts/extract-project-facts.js scripts/fetch-official-projects.js scripts/extract-mentors.js scripts/validate-mentors.js api/github.js src/js/githubAnalyzer.js src/js/skillExtractor.js src/js/recommender.js src/js/recommendation-ui.js src/js/footer.js",
         "lint:css": "stylelint src/styles.css src/landing.css",
