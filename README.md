@@ -93,7 +93,7 @@ If you want the tooling (lint and tests):
 
 ```bash
 npm ci
-npm test          # 38 tests across 10 files, node:test, no framework
+npm test          # 106 tests across 16 files, node:test, no framework
 npm run lint      # ESLint, Stylelint, HTMLHint
 npm run validate:data
 ```
@@ -223,7 +223,7 @@ The datasets are separate on purpose, because they age differently:
 npm test
 ```
 
-38 tests covering filtering, recommendation scoring, skill extraction,
+106 tests covering filtering, recommendation scoring, skill extraction,
 sanitisation, issue parsing, the modal flow, cache behaviour and the service
 worker, using `node:test` and no test framework.
 

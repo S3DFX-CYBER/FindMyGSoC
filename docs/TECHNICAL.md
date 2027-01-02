@@ -240,7 +240,7 @@ not load `src/styles.css` and does not use Tailwind.
 ## Testing
 
 ```bash
-npm test              # node:test, 38 tests, no framework
+npm test              # node:test, 106 tests, no framework
 npm run lint          # ESLint, Stylelint, HTMLHint
 npm run validate:data # generated datasets
 ```
