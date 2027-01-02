@@ -2155,7 +2155,7 @@
         {
             "type": "google-groups",
             "url": "https://groups.google.com/g/catrobat",
-            "label": "International Catrobat Association google-groups"
+            "label": "Google Groups"
         }
     ],
 
@@ -2181,7 +2181,7 @@
         {
             "type": "google-groups",
             "url": "https://groups.google.com/g/catrobat",
-            "label": "International Catrobat Association google-groups"
+            "label": "Google Groups"
         }
     ],
 
@@ -2197,7 +2197,7 @@
         {
             "type": "Slack",
             "url": "https://internetarchive.slack.com",
-            "label": "Internet Archive Slack"
+            "label": "Slack"
         }
     ],
     "mentors": [
@@ -3094,26 +3094,26 @@
       "type": "irc",
       "name": "#metabrainz",
       "url": "https://kiwiirc.com/nextclient/irc.libera.chat/#metabrainz",
-      "label": "#metabrainz"
+      "label": "IRC"
     
     },
     {
       "type": "matrix",
       "name": "#metabrainz-all:chatbrainz.org",
       "url": "https://matrix.to/#/#metabrainz-all:chatbrainz.org",
-      "label": "#metabrainz-all:chatbrainz.org"
+      "label": "Matrix"
     },
     {
       "type": "discord",
       "name": "MetaBrainz Discord",
       "url": "https://discord.gg/R4hBw972QA",
-      "label": "MetaBrainz Discord"
+      "label": "Discord"
     },
     {
       "type": "forum",
       "name": "MetaBrainz Community Discourse",
       "url": "https://community.metabrainz.org/c/metabrainz/gsoc-applications/9",
-      "label": "MetaBrainz Community Discourse"
+      "label": "Forum"
     }
   ],
   "mentors": [
