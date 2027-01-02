@@ -2154,7 +2154,8 @@
     "channels": [
         {
             "type": "google-groups",
-            "url": "https://groups.google.com/g/catrobat"
+            "url": "https://groups.google.com/g/catrobat",
+            "label": "Google Groups"
         }
     ],
 
@@ -2179,7 +2180,8 @@
     "mailingLists": [
         {
             "type": "google-groups",
-            "url": "https://groups.google.com/g/catrobat"
+            "url": "https://groups.google.com/g/catrobat",
+            "label": "Mailing list"
         }
     ],
 
@@ -2194,7 +2196,8 @@
     "channels": [
         {
             "type": "Slack",
-            "url": "https://internetarchive.slack.com"
+            "url": "https://internetarchive.slack.com",
+            "label": "Slack"
         }
     ],
     "mentors": [
@@ -2960,8 +2963,8 @@
       },
       {
         "name": "Brandon Nesterenko",
-        "github": null,
-        "githubUrl": null
+        "github": "",
+        "githubUrl": ""
       },
       {
         "name": "Oleksandr Byelkin",
@@ -2970,18 +2973,18 @@
       },
       {
         "name": "Alexander Barkov",
-        "github": null,
-        "githubUrl": null
+        "github": "",
+        "githubUrl": ""
       },
       {
         "name": "Nikita Malyavin",
-        "github": null,
-        "githubUrl": null
+        "github": "",
+        "githubUrl": ""
       },
       {
         "name": "Rucha Deodhar",
-        "github": null,
-        "githubUrl": null
+        "github": "",
+        "githubUrl": ""
       }
     ],
     "mailingLists": [
@@ -3090,29 +3093,34 @@
     {
       "type": "irc",
       "name": "#metabrainz",
-      "url": "https://kiwiirc.com/nextclient/irc.libera.chat/#metabrainz"
+      "url": "https://kiwiirc.com/nextclient/irc.libera.chat/#metabrainz",
+      "label": "IRC"
+    
     },
     {
       "type": "matrix",
       "name": "#metabrainz-all:chatbrainz.org",
-      "url": "https://matrix.to/#/#metabrainz-all:chatbrainz.org"
+      "url": "https://matrix.to/#/#metabrainz-all:chatbrainz.org",
+      "label": "Matrix"
     },
     {
       "type": "discord",
       "name": "MetaBrainz Discord",
-      "url": "https://discord.gg/R4hBw972QA"
+      "url": "https://discord.gg/R4hBw972QA",
+      "label": "Discord"
     },
     {
       "type": "forum",
       "name": "MetaBrainz Community Discourse",
-      "url": "https://community.metabrainz.org/c/metabrainz/gsoc-applications/9"
+      "url": "https://community.metabrainz.org/c/metabrainz/gsoc-applications/9",
+      "label": "Forum"
     }
   ],
   "mentors": [
-    { "name": "lucifer", "github": "lucifer" },
-    { "name": "reosarevok", "github": "reosarevok" },
-    { "name": "yvanzo", "github": "yvanzo" },
-    { "name": "bitmap", "github": "bitmap" }
+    { "name": "lucifer", "github": "amCap1712", "githubUrl": "https://github.com/amCap1712" },
+    { "name": "reosarevok", "github": "reosarevok", "githubUrl": "https://github.com/reosarevok" },
+    { "name": "yvanzo", "github": "yvanzo", "githubUrl": "https://github.com/yvanzo" },
+    { "name": "bitmap", "github": "mwiencek", "githubUrl": "https://github.com/mwiencek" }
   ],
   "mailingLists": [],
   "tip": "Join #metabrainz on IRC/Matrix/Discord. Post GSoC proposals on the forum. Do not contact mentors privately.",
@@ -3828,8 +3836,8 @@
     }
   ],
   "mailingLists": [
-    "https://groups.google.com/d/forum/openwisp",
-    "https://groups.google.com/g/openwisp-gsoc"
+    {"type": "mailing-list", "url": "https://groups.google.com/d/forum/openwisp", "label": "OpenWISP mailing list"},
+    {"type": "mailing-list", "url": "https://groups.google.com/g/openwisp-gsoc", "label": "OpenWISP GSoC mailing list"}
   ],
   "tip": "",
   "status": "ok",
