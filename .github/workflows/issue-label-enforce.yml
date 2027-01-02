@@ -61,7 +61,8 @@ jobs:
               'gssoc26',
               'nsoc',
               'nsoc26',
-              'hacktoberfest'
+              'hacktoberfest',
+              'swoc27'
             ];
 
             const hasProgramLabel =

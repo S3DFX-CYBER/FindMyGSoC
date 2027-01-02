@@ -32,6 +32,7 @@ body:
         - GSSoC26
         - NSoC26
         - Hacktoberfest
+        - SWoC27
         - Something else
     validations:
       required: true
