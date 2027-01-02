@@ -97,6 +97,7 @@ jobs:
               'gssoc26',
               'nsoc26',
               'hacktoberfest',
+              'swoc27',
 
               'bug',
               'enhancement',
